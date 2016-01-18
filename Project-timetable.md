@@ -2,7 +2,7 @@
 
 
 
-![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide4.PNG)
+![](https://www.google.fi/search?q=timetable&espv=2&biw=1920&bih=979&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjO1My0urPKAhUlvHIKHWXyBJEQ_AUIBigB#tbm=isch&q=calendar&imgrc=ooB5189PlGiBcM%3A)
 
 
 ## Important days:
