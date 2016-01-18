@@ -19,7 +19,7 @@ Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi reposi
 | [Vaatimusmääritelmä](vaatimusmaaritelma) | | | | |
 | [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
 | [Käyttöohjeet & dokumentaatio](installation-guide) | | | | |
-| [Projektin tarkistuslista]() | | | | |
+| [Projektin tarkistuslista](projektin-tarkistuslista) | | | | |
 
 
 
