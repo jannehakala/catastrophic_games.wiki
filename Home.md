@@ -4,7 +4,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 
 ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
 
-| Mitä | Kuka vastaa | Muuta | Huomiota | 
+| What | who do  | Else | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Timetable](Project timetable) | | | | |
 | [Project's review](project's review) | | | | |
