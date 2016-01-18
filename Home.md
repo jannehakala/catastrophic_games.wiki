@@ -9,7 +9,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Timetable](Project timetable) | HessuHopo | | | |
 | [Projektin tilannekatsaus](projektin-status) | MikkiHiiri | Valmiina  | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
-| [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
+| [Team presentation](team presentation) | GaruWeikko | | | |
 | [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
 | [Viestintäsuunnitelma](viestintasuunnitelma) | | | | |
