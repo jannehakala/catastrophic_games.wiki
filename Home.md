@@ -13,10 +13,10 @@ Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi reposi
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
 | [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
-| [Viestintäsuunnitelma]() | | | | |
-| [Projektin riskit]() | | | | |
-| [Projektisopimus]() | | | | |
-| [Vaatimusmääritelmä]() | | | | |
+| [Viestintäsuunnitelma](viestintasuunnitelma) | | | | |
+| [Projektin riskit](projektin-riskit) | | | | |
+| [Projektisopimus](projektisopimus) | | | | |
+| [Vaatimusmääritelmä](vaatimusmaaritelma) | | | | |
 | [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
 | [Käyttöohjeet & dokumentaatio](installation-guide) | | | | |
 | [Projektin tarkistuslista](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
