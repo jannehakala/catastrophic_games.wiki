@@ -17,7 +17,7 @@ Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi reposi
 | [Projektin riskit](projektin-riskit) | | | | |
 | [Projektisopimus](projektisopimus) | | | | |
 | [Vaatimusmääritelmä](vaatimusmaaritelma) | | | | |
-| [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
+| [Tekninen dokumentaatio](suunnittelu-ja-toteutus) | | | | |
 | [Käyttöohjeet & dokumentaatio](installation-guide) | | | | |
 | [Projektin tarkistuslista](projektin-tarkistuslista) | | | | |
 
