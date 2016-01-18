@@ -18,7 +18,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Vaatimusmääritelmä](vaatimusmaaritelma) | | | | |
 | [Tekninen dokumentaatio](suunnittelu-ja-toteutus) | | | | |
 | [Käyttöohjeet & dokumentaatio](installation-guide) | | | | |
-| [Projektin tarkistuslista](projektin-tarkistuslista) | | | | |
+| [Project's checklist](project's-checklist) | | | | |
 
 
 
