@@ -1,7 +1,6 @@
 ### Catastrophic_Games
 
-Tämä wiki sisältää esimerkin projektityöympäristöstä, jota voidaan käyttää esim. IZP2010-kurssin aikana.
-Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi repositorioonsa/ wikiin.
+This wiki contains project environment of the System Project-course in JAMK University of Applied Sciences.
 
 ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
 
