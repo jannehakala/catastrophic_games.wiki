@@ -1,8 +1,5 @@
-## 15.1.2016
-
-## 1.1.2016
-
-  * Mitä on tehty
-  * Mitä tehdään nyt 
-  * Seuraavat askeleet
-  * Ongelmat
+## 18.1.2016
+*what we have done? 
+*what we are doing?
+*next steps
+*problems
