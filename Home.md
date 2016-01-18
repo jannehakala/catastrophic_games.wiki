@@ -1,6 +1,6 @@
 ### Catastrophic_Games
 
-This wiki contains project environment of the System Project-course in JAMK University of Applied Sciences.
+This wiki contains project environment of the System Project -course in JAMK University of Applied Sciences.
 
 ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
 
