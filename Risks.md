@@ -1,15 +1,15 @@
 | RISKI ID | Kuvaus | Seuraus | Vakavuus | Kuka hoitaa | Miten toimitaan |
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | Ryhmän jäsen estynyt työskentelemään | | V3 | HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
+| RIS02 | | | | |
+| RIS03 | | | | |
+| RIS04 | | | | |
+| RIS05 | | | | |
+| RIS06 | | | | |
+| RIS07 | | | | |
+| RIS08 | | | | |
+| RIS09 | | | | |
+| RIS10 | | | | |
 
 | Vakavuusluokka | kuvaus | Muuta |
 |:----:|:----:|:----:|
