@@ -17,7 +17,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Project contract](project-contract) | | | | |
 | [Software requirements](software-requirements) | | | | |
 | [Technical documentation](technical-documentation) | | | | |
-| [Manual & documentation](manual-documentation) | | | | |
+| [Manual & documentation](manual-&-documentation) | | | | |
 | [Project's checklist](project's-checklist) | | | | |
 
 
