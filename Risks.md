@@ -5,7 +5,7 @@
 | RIS03 | Asiakastapaamisia ei saada järjestettyä | Asiakkaan toiveet eivät tule tarpeeksi hyvin selville -> puutteellinen tuote | V4 | Ryhmän vetäjä & Narsu/Matti | Yhteys Narsuun/Mattiin/asiakkaaseen |
 | RIS04 | Heroku-palvelu ei toimi riittävällä tasolla | Sovelluksen käyttäjät kärsivät | V1 | Narsu | Yhteys Narsuun |
 | RIS05 | Työmääräarviot ylittyvät merkittävästi | Projekti myöhästyy | V3 | Koko ryhmä | Priorisointi, resurssien lisääminen, vakavassa tilanteessa ominaisuuksien karsiminen |
-| RIS06 | Työtilan tietokoneet hajoavat | Työnteko viivästyy | V2 | IT-tuki | |
+| RIS06 | Työtilan tietokoneet hajoavat | Työnteko viivästyy | V2 | IT-tuki | Yhteys IT-tukeen, työnteon jatkaminen kotona |
 | RIS07 | | | | |
 | RIS08 | | | | |
 | RIS09 | | | | |
