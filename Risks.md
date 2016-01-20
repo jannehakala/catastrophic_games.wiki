@@ -1,11 +1,11 @@
 | RISKI ID | Kuvaus | Seuraus | Vakavuus | Kuka hoitaa | Miten toimitaan |
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | Ryhmän jäsen estynyt työskentelemään | Viivästyminen, ryhmän muiden jäsenten työmäärän kasvu | V3 | Koko ryhmä | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
-| RIS02 | Vaatimusmäärittely on puutteellinen | Lopputuloksesta ei saada halutunlaista | V5 | Ryhmän vetäjä | Asiakastapaaminen ja vaatimusten tarkennus |
-| RIS03 | Asiakastapaamisia ei saada järjestettyä | Asiakkaan toiveet eivät tule tarpeeksi hyvin selville -> puutteellinen tuote | V4 | Ryhmän vetäjä & Narsu/Matti | Yhteys Narsuun/Mattiin/asiakkaaseen |
-| RIS04 | Heroku-palvelu ei toimi riittävällä tasolla | Sovelluksen käyttäjät kärsivät | V1 | Narsu | Yhteys Narsuun |
+| RIS02 | Vaatimusmäärittely on puutteellinen | Lopputuloksesta ei saada halutunlaista | V1 | Ryhmän vetäjä | Asiakastapaaminen ja vaatimusten tarkennus |
+| RIS03 | Asiakastapaamisia ei saada järjestettyä | Asiakkaan toiveet eivät tule tarpeeksi hyvin selville -> puutteellinen tuote | V2 | Ryhmän vetäjä & Narsu/Matti | Yhteys Narsuun/Mattiin/asiakkaaseen |
+| RIS04 | Heroku-palvelu ei toimi riittävällä tasolla | Sovelluksen käyttäjät kärsivät | V5 | Narsu | Yhteys Narsuun |
 | RIS05 | Työmääräarviot ylittyvät merkittävästi | Projekti myöhästyy | V3 | Koko ryhmä | Priorisointi, resurssien lisääminen, vakavassa tilanteessa ominaisuuksien karsiminen |
-| RIS06 | Työtilan tietokoneet hajoavat | Työnteko viivästyy | V2 | IT-tuki | Yhteys IT-tukeen, työnteon jatkaminen kotona |
+| RIS06 | Työtilan tietokoneet hajoavat | Työnteko viivästyy | V4 | IT-tuki | Yhteys IT-tukeen, työnteon jatkaminen kotona |
 | RIS07 | | | | |
 | RIS08 | | | | |
 | RIS09 | | | | |
