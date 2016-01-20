@@ -35,10 +35,10 @@ Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
 | Schedule | :-1: | - | - |
-| Etapit kirjattuna + GANTT ? | :-1: | - | - |
-| Resurssointi / tehtävien jako  ? | :-1: | - | - |
-| Työmääräarvio ? | :-1: | - | - |
-| Linkit muuhun dokumentaation/materiaaliin ? | :-1: | - | - |
+| Stages + GANTT | :-1: | - | - |
+| Resources + work distribution | :-1: | - | - |
+| Estimated workload | :-1: | - | - |
+| Links to all documents | :+1: | - | - |
 | Karkea toimitusaikataulu "roadmap" ? Linkitä vaatimusmäärittelyyn ? | :-1: | - | - |
 | Projektisuunnitelma löytyy ? | :-1: | - | - |
 | Alkuvaiheen priorisointi  ?| :-1: | - | - |
@@ -95,10 +95,10 @@ Voidaan sisällyttää projektisuunnitelmaan..
 
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
-| Riskienhallinta löytyy ? | :-1: | - | - |
-| Tunnistettuja riskejä | :-1: | - | - |
-| Yhteystiedot asiakkaaseen ? | :-1: | - | - |
-| Prioirisoini ? | :-1: | - | - |
+| Risk management | :+1: | - | - |
+| Recognized risks | :-1: | - | - |
+| Client's contact information | :-1: | - | - |
+| Prioritization | :-1: | - | - |
 | Jos riski ilmenee selviääkö kuka/mikä tekee, mitä ja milloin ? | :-1: | - | - |
 
 
@@ -128,7 +128,7 @@ ks. esimerkki https://github.com/Opetushallitus/tor
 
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
-| Projektisuunnitelmasta löytyy linkit kaikkiin mahdollisiin dokumentteihin? | :-1: | - | - |
+| Links to all documents | :+1: | - | - |
 | Käyttöohjeet löytyy? | :-1: | - | - |
 
 
