@@ -8,7 +8,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Timetable](Project timetable) | | | | |
 | [Project's review](project's review) | | | | |
-| [Working time monitoring](working-time-monitoring) | | | | |
+| [Time management](working-time-monitoring) | | | | |
 | [Team presentation](team presentation) | | | | |
 | [Timetable & resources](projektin-aikataulu-ja-resurssointi) | | | | |
 | [Project plan](projektisuunnitelma) | | | | |
