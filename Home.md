@@ -16,7 +16,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Risks](risks) | | | | |
 | [Project contract](project-contract) | | | | |
 | [Software requirements](software-requirements) | | | | |
-| [Technical documentation](suunnittelu-ja-toteutus) | | | | |
+| [Technical documentation](technical-documentation) | | | | |
 | [Manual & documentation](manual-documentation) | | | | |
 | [Project's checklist](project's-checklist) | | | | |
 
