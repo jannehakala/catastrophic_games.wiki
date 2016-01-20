@@ -34,7 +34,7 @@ Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-
 
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
-| Aikataulu ? | :-1: | - | - |
+| Schedule | :-1: | - | - |
 | Etapit kirjattuna + GANTT ? | :-1: | - | - |
 | Resurssointi / tehtävien jako  ? | :-1: | - | - |
 | Työmääräarvio ? | :-1: | - | - |
