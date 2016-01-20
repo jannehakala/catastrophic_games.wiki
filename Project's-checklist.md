@@ -25,8 +25,8 @@ Projektiryhmä tuottaa projektin aikana ylläolevan kuvan mukaiset dokumentit. J
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
 | Project wiki similar to [Focus example](https://github.com/JAMK-IT/reference-product-line/wiki) | :+1: | - | - |
-| Ryhmä esittely | :-1: | - | - |
-| Tuntikirjaukset käytössä | :+1: | - | - |
+| Team's presentation | :-1: | - | - |
+| Time management | :+1: | - | - |
 
 ## Projektisuunnitelma
 
