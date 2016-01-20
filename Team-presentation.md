@@ -14,5 +14,5 @@ Team member
 
 
 ## Tuomela Teemu
-Second year software engineering student at Jyväskylä University of applied sciences.
+Second year software engineering student at Jyväskylä university of applied sciences.
 H8705@student.jamk.fi
