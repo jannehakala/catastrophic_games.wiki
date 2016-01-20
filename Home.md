@@ -11,8 +11,8 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Time management](time-management) | | | | |
 | [Team presentation](team presentation) | | | | |
 | [Schedule & resources](projektin-aikataulu-ja-resurssointi) | | | | |
-| [Project plan](projektisuunnitelma) | | | | |
-| [Communication plan](viestintasuunnitelma) | | | | |
+| [Project plan](project-plan) | | | | |
+| [Communication plan](communication-plan| | | | |
 | [Risks](risks) | | | | |
 | [Project contract](project-contract) | | | | |
 | [Software requirements](vaatimusmaaritelma) | | | | |
