@@ -13,7 +13,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Timetable & resources](projektin-aikataulu-ja-resurssointi) | | | | |
 | [Project plan](projektisuunnitelma) | | | | |
 | [Communication plan](viestintasuunnitelma) | | | | |
-| [Project's risks](project's-risks) | | | | |
+| [Risks](risks) | | | | |
 | [Project contract](project-contract) | | | | |
 | [Software requirements](vaatimusmaaritelma) | | | | |
 | [Technical documentation](suunnittelu-ja-toteutus) | | | | |
