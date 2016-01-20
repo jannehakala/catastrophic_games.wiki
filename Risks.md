@@ -1,6 +1,6 @@
 | RISKI ID | Kuvaus | Seuraus | Vakavuus | Kuka hoitaa | Miten toimitaan |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Ryhmän jäsen estynyt työskentelemään | | V3 | HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
+| RIS01 | Ryhmän jäsen estynyt työskentelemään | Viivästyminen, ryhmän muiden jäsenten työmäärän kasvu | V3 | HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
 | RIS02 | Vaatimusmäärittely on puutteellinen | | | |
 | RIS03 | Asiakastapaamisia ei saada järjestettyä | | | |
 | RIS04 | Sovelluksen käyttö kasvaa huomattavan suureksi | | | |
