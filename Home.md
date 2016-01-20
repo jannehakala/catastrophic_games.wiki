@@ -15,7 +15,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Communication plan](viestintasuunnitelma) | | | | |
 | [Project's risks](project's-risks) | | | | |
 | [Project contract](project-contract) | | | | |
-| [Vaatimusmääritelmä](vaatimusmaaritelma) | | | | |
+| [Software requirements](vaatimusmaaritelma) | | | | |
 | [Technical documentation](suunnittelu-ja-toteutus) | | | | |
 | [Manual & Documentation](manual-documentation) | | | | |
 | [Project's checklist](project's-checklist) | | | | |
