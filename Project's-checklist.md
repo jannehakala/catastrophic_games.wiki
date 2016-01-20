@@ -22,7 +22,7 @@ Projektiryhmä tuottaa projektin aikana ylläolevan kuvan mukaiset dokumentit. J
 
 # Tarvittavat dokumentit ja niihin liittyvät oleelliset asiat
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Subject | OK/NOK | Fixing? | Responsibility |
 |:----:|:----:|:----:|:----:| 
 | Project wiki similar to [Focus example](https://github.com/JAMK-IT/reference-product-line/wiki) | :+1: | - | - |
 | Team's presentation | :-1: | - | - |
