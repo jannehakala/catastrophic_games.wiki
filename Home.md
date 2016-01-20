@@ -10,13 +10,13 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Project's review](project's review) | | | | |
 | [Working time monitoring](working-time-monitoring) | | | | |
 | [Team presentation](team presentation) | | | | |
-| [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | | | | |
-| [Projektisuunnitelma](projektisuunnitelma) | | | | |
-| [Viestintäsuunnitelma](viestintasuunnitelma) | | | | |
+| [Timetable & resources](projektin-aikataulu-ja-resurssointi) | | | | |
+| [Project plan](projektisuunnitelma) | | | | |
+| [Communication plan](viestintasuunnitelma) | | | | |
 | [Project's risks](project's-risks) | | | | |
 | [Project contract](project-contract) | | | | |
 | [Vaatimusmääritelmä](vaatimusmaaritelma) | | | | |
-| [Tekninen dokumentaatio](suunnittelu-ja-toteutus) | | | | |
+| [Technical documentation](suunnittelu-ja-toteutus) | | | | |
 | [Manual & Documentation](manual-documentation) | | | | |
 | [Project's checklist](project's-checklist) | | | | |
 
