@@ -1,8 +1,8 @@
-### Catastrophic_Games
+![](http://student.labranet.jamk.fi/~H3298/CG.jpg)
 
 This wiki contains project environment of the System Project -course in JAMK University of Applied Sciences.
 
-![](http://student.labranet.jamk.fi/~H3298/CG.jpg)
+
 
 
 
