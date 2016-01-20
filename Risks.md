@@ -2,11 +2,11 @@
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | Ryhmän jäsen estynyt työskentelemään | | V3 | HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
 | RIS02 | Vaatimusmäärittely on puutteellinen | | | |
-| RIS03 | | | | |
-| RIS04 | | | | |
-| RIS05 | | | | |
-| RIS06 | | | | |
-| RIS07 | | | | |
+| RIS03 | Asiakastapaamisia ei saada järjestettyä | | | |
+| RIS04 | Sovelluksen käyttö kasvaa huomattavan suureksi | | | |
+| RIS05 | Työmääräarviot ylittyvät merkittävästi | | | |
+| RIS06 | Työtilan tietokoneet hajoavat | | | |
+| RIS07 |  | | | |
 | RIS08 | | | | |
 | RIS09 | | | | |
 | RIS10 | | | | |
