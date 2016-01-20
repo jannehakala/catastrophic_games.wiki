@@ -2,7 +2,7 @@
 
 This wiki contains project environment of the System Project -course in JAMK University of Applied Sciences.
 
-![](http://student.labranet.jamk.fi/~H3298/CG.jpg)
+
 | What | Responsibility  | Status | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](schedule) | | | | |
