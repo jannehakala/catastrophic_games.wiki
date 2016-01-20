@@ -10,7 +10,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Project's review](project's review) | | | | |
 | [Time management](time-management) | | | | |
 | [Team presentation](team presentation) | | | | |
-| [Timetable & resources](projektin-aikataulu-ja-resurssointi) | | | | |
+| [Schedule & resources](projektin-aikataulu-ja-resurssointi) | | | | |
 | [Project plan](projektisuunnitelma) | | | | |
 | [Communication plan](viestintasuunnitelma) | | | | |
 | [Risks](risks) | | | | |
