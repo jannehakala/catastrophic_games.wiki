@@ -4,7 +4,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 
 ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
 
-| What | Responsibility  | Else | Notes | 
+| What | Responsibility  | Status | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](schedule) | | | | |
 | [Project's review](project's review) | | | | |
