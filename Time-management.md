@@ -1,13 +1,21 @@
 ## Janne Hakala
 
-| Nimi | Päivä | Aika | Tehtävät |
-|:----:|:----:|:----:|:----:|
-| | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| | 2.1.2016 | 3 h | Projektisuunnitelman tekoa |
-| | 3.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| | 4.1.2016 | 3 h | Projektisuunnitelman tekoa |
-| | 5.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| Tuntikertymä yhteensä | =  | 15/90 h | Arvioitu kokonaistyöaika 90 h |
+| Sprint | Time | Tasks |
+|:----:|:----:|:----:|
+| 1 |  h | |
+| 2 |  h | |
+| 3 |  h | |
+| 4 |  h | |
+| 5 |  h | |
+| 5 |  h | |
+| 5 |  h | |
+| 5 |  h | |
+
+
+
+
+
+| Total hours | =  | 15/90 h | Estimated workin time h |
 
 ## Samuli Rasmus
 
