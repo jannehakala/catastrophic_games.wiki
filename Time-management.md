@@ -16,7 +16,7 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | 15/90 h | Estimated workin time h |
+| Total hours | h | Estimated workin time h |
 
 ## Samuli Rasmus
 
@@ -36,7 +36,7 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | 15/90 h | Estimated workin time h |
+| Total hours | h | Estimated workin time h |
 
 ## Teemu Tuomela
 
@@ -56,7 +56,7 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | 15/90 h | Estimated workin time h |
+| Total hours | h | Estimated workin time h |
 
 ## Vesa Kivistö
 
@@ -76,4 +76,4 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | 15/90 h | Estimated workin time h |
+| Total hours | h | Estimated workin time h |
