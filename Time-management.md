@@ -16,7 +16,7 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | =  | 15/90 h | Estimated workin time h |
+| Total hours | 15/90 h | Estimated workin time h |
 
 ## Samuli Rasmus
 
