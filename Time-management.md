@@ -2,11 +2,11 @@
 
 | Nimi | Päivä | Aika | Tehtävät |
 |:----:|:----:|:----:|:----:|
-| HessuHopo | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| HessuHopo | 2.1.2016 | 3 h | Projektisuunnitelman tekoa |
-| HessuHopo | 3.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| HessuHopo | 4.1.2016 | 3 h | Projektisuunnitelman tekoa |
-| HessuHopo | 5.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| | 2.1.2016 | 3 h | Projektisuunnitelman tekoa |
+| | 3.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| | 4.1.2016 | 3 h | Projektisuunnitelman tekoa |
+| | 5.1.2016 | 3 h | templaattin sivujen käpistelylä |
 | Tuntikertymä yhteensä | =  | 15/90 h | Arvioitu kokonaistyöaika 90 h |
 
 ## Samuli Rasmus
