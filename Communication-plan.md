@@ -10,7 +10,7 @@ Tämä on wiki muotoinen viestintäsuunnitelman esimerkki..
 Tämä viestintäsuunnitelman tarkoituksena on määritellä X projektin yhteydessä käytetyt viestintämenetelmät ja  kanavat. Selkeällä ja yhdenmukaisella viestinnällä varmistetaan informaation kulku ja vaikutetaan projektin laatutavoitteiden toteutumiseen.
 #	project sides
 
-## Projektin osapuolet voidaan jakaa viestinnän näkökulmasta neljään eri ryhmään:
+## We can separate projects sides for four different groups:
   1.	Projektiryhmän jäsenet (nn, yy, zz, ym)
   2.	Projektin ohjaajat ([hh], jj, kk)
   3.	Toimeksiantajan edustajat (aa, bb, cc)
