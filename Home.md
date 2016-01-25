@@ -21,7 +21,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Requirements analysis](requirements-analysis) | | | | |
 | [Technical documentation](technical-documentation) | | | | |
 | [Manual & documentation](manual-&-documentation) | | | | |
-| [Project's checklist](project's-checklist) | | | | |
+| [Checklist](checklist) | | | | |
 
 
 
