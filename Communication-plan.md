@@ -20,7 +20,7 @@ Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin si
 #	Usual communication channels
 
 X projektilla on käytettävissään viestintää varten: puhelin, telefax, sähköposti, LN tietokannat, posti, sisäinen posti, www, ilmoitustaulu sekä luonnollisesti erilaiset kirjallisen ja verbaalisen viestinnän muodot. 
-# Kirjallisessa viestinnässä käytettävät mallit
+# Models you use in textual communication
 Projektiin liittyvässä kirjallisessa viestinnässä käytetään Yrityksen viestintä –kirjassa (Kortetniemi, 1997) esitettyjä asiakirjamalleja / JAMKin raportointiohjetta / jotain muuta (mitä?). Dokumenttien elektroninen tallennusmuoto määritellään tarkemmin erityisessä dokumentointisuunnitelmassa. 
 #	Inside communication
 
