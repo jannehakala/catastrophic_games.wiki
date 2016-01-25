@@ -10,29 +10,29 @@ tv:NarsuMan
 
 Dokumentin versionumero X.Y
 
-### Materiaalin luokittelu
+### Material classification
 
 Salattu/Julkinen
 
-### Oikeudet
+### Permissions
 
 Kuka omistaa dokumentin?
 
 
 
-## Sisältö
+## Content
 
 Sisällysluettelo ?
 
 
-## Johdatus
+## Preface
 
   * Mikä on tämän dokumentin tehtävä? 
   * Mihin se liittyy ? 
   * Tärkeätä tietää
   * Oleellista lukijalle ?
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+### Description
 
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
   * Asiakastarina
