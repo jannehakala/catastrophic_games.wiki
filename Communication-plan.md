@@ -5,10 +5,10 @@ Alkuperäinen löytyy täältä! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 Tämä on wiki muotoinen viestintäsuunnitelman esimerkki..
 
 
-#	introduction
+#	Introduction
 
 Tämä viestintäsuunnitelman tarkoituksena on määritellä X projektin yhteydessä käytetyt viestintämenetelmät ja  kanavat. Selkeällä ja yhdenmukaisella viestinnällä varmistetaan informaation kulku ja vaikutetaan projektin laatutavoitteiden toteutumiseen.
-#	project sides
+#	Project sides
 
 ## We can separate projects sides for four different groups:
   1.	Projektiryhmän jäsenet (nn, yy, zz, ym)
