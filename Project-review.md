@@ -48,6 +48,7 @@ Done
 
 Doing now
 * Preparing for client meeting
+* Translating github wiki
 
 Next steps
 * Client meeting
