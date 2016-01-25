@@ -59,9 +59,9 @@ Sisällysluettelo ?
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
-## Palvelun/ohjelmiston sidosryhmät ja asiakkaat (Service and customers) 
+## Service and customers
 
-### Sidosryhmät (Stakeholders)
+### Stakeholders
 
 https://en.wikipedia.org/wiki/Stakeholder_analysis
 
@@ -78,14 +78,14 @@ Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuo
   * Bad Man, kiusantekijä
   * Snake Consulting Oy, kilpailija
  
-## Sidosryhmäkartta (Stakeholder map)
+## Stakeholder map
 
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
   * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
+## General Customer Journey
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
@@ -94,7 +94,7 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
   *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
-## Asiakasprofiilit (Customer Profiles)
+## Customer Profiles
 
   * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
   * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
@@ -103,11 +103,11 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   * Asiakas 5, 
   * Asiakas 6
 
-## Asiakaspolku(Customer Journey Maps)
+## Customer Journey Maps
 
   * Tarkennetaan kuvausta  ?
 
-## Palvelun osa-aluejako (Service Domain areas)
+## Service Domain areas
 
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
@@ -125,35 +125,27 @@ ohjelmiston osa-alueita/lohkoja?
   * Autentikointi ?
   * Laskutus ?
 
-## Tärkeimmät piirteet/ominaisuudet (Features)
+## Features
 
   * Kirjataan tärkeimmät ominaisuudet
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Feature 1
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 2
+### Feature 2
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 3
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 4
+### Feature 3
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
@@ -161,29 +153,37 @@ ohjelmiston osa-alueita/lohkoja?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-## Käyttötapaukset
+### Feature 4
+
+  * Kuvaus
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa
+
+## Use case
 
 ### Tärkeimmät käyttötapaukset kuvana
 
 ![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
-### Käyttötapaus 1
+### Use case 1
 
    * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 2
+### Use case 2
 
    * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 3
+### Use case 3
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 4
+### Use case 4
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-## Riskit  (Risks)
+## Risks
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
    * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
@@ -196,7 +196,7 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-## Yleiset vaatimukset (Functional Requirements)
+## Functional Requirements
 
   * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
@@ -206,7 +206,7 @@ ohjelmiston osa-alueita/lohkoja?
 |YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
 |YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+## Identified Functional Requirements
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -217,7 +217,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
+## Identified Non-Functional Requirements
 
   * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
@@ -229,22 +229,22 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-### Käytettävyys
+### Usability
 
   * Mitä on otettava huomioon ?
   * Asiakkaan toiveet ?
   * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
 
-# Käyttöliittymä prototyyppi
+# User interface prototype
 
 
-### Prototyypin esittely
+### Prototype introduction
 
    * Linkit prototyyppi ympäristöön
    * Tarvittavat tiedot prototyypin tarkasteluun
 
 
-## Palvelun/ohjelmiston arkkitehtuuri
+## Service/software architecture
 
   * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
   * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
@@ -257,7 +257,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 
 
-### Luokkaehdokkaat (Class proposal)
+### Class proposal
 
   * Yleensä osa tarkempaa suunnittelua
   * Voidaan viitata linkeillä...
@@ -266,19 +266,19 @@ ohjelmiston osa-alueita/lohkoja?
 
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
-### Luokkamalli (Class Diagram)
+### Class Diagram
 
   * Ainoastaan karkea kuvaus tarpeen ?
 
 ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
 
-### Toiminta kuvaus (Sequence Diagram)
+### Sequence Diagram
 
   * Sekvenssikuvalla on aika kätevä esittää muutakin
 
 ![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
 
-### Sijoittelunäkymä (Deployment diagram
+### Deployment diagram
 
   * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
   * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
@@ -310,13 +310,13 @@ Toiminnallisuudet ja toteuttamisjärjestys
   *     
 
 
-### Priorisointi 
+### Prioritization
 
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
-## Standardit ja lähteet
+## Standards and sources
 
   * ISTQB
   * IPMA
@@ -324,8 +324,7 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 
 
-# Lähteet
+# Sources
 
-# Lähteitä
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
