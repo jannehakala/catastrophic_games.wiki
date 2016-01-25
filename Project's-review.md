@@ -40,7 +40,7 @@ Next steps
 Problems
 * -
 
-## 20.1.2016
+## 25.1.2016
 
 Done
 * First (brief) client meeting
