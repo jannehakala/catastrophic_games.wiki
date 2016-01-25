@@ -1,30 +1,4 @@
 
-Projektisuunnitelman sisältö
-
-1. Toimeksianto
-
-tausta ja lähtökohdat, tavoitteet ja tehtävät, rajaus ja liittymät, tulos
-
-2. Projektiorganisaatio
-
-organisaation esittely, vastuut ja päätöksentekoprosessi
-
-3. Projektin vaiheet ja taloudelliset tavoitteet
-
-tehtäväkokonaisuudet, osittelu ja vaiheistus, välitulokset, aikataulut ja resurssissuunnitelmat, budjetti
-
-4. Laadun varmistus
-
-menetelmät, standardit, hyväksymismenettely, muutosten hallinta, dokumentointi, katselmoinnit, riskien hallinta, muut täydentävät suunnitelmat
-
-5. Tiedonvälitys ja projektin etenemisen seuranta
-
-projektin aloitus, työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus, projektikansio
-
-6. Projektin päättyminen
-
-luovutus, käyttöönotto, ylläpito, projektin aineiston taltiointi, arkistointi, loppuraportti, projektin virallinen päättäminen
-
 ## 1 Description of project and finished product
 
 ”Tässä dokumentissa kuvataan X-projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.”
