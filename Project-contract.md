@@ -3,7 +3,7 @@
 
 SOPIMUS OPISKELIJAPROJEKTIYHTEISTYÖSTÄ
 
-#1 SOPIMUKSEN OSAPUOLET
+#1 AGREEMENT'S SIDES
 
 Tämä projektisopimus (jäljempänä Sopimus) on tehty X Oy:n (jäljempänä 
 
@@ -15,7 +15,7 @@ sopimuksen velvoitteiden täyttämisestä omasta puolestaan (tehdään tarvittae
 
 erillinen sopimus). 
 
-#2 SOPIMUKSEN KOHDE
+#2 AGREEMENT'S TARGET
 
 Sopimuksella sovitaan IT:n ohjelmistonkehitysprojekteista (jäljempänä Projekti), joissa on 
 
@@ -23,9 +23,9 @@ mukana opiskelijoita. Kunkin projektin tavoitteet määritellään erillisessä
 
 projektisuunnitelmassa.
 
-#3 SOPIMUKSEN OSAPUOLTEN VELVOLLISUUDET
+#3 SIDES RESPONSIBILITIES IN AGREEMENT
 
-##3.1 Toimeksiantaja
+##3.1 Customer
 
 Yrityksen velvollisuutena on tarkentaa yhdessä IT:n ja Ryhmän kanssa 
 
@@ -59,9 +59,9 @@ Lisäksi kunkin ryhmän jäsenen velvollisuus on osallistua IT:n järjestämää
 
 tukevaan koulutukseen.
 
-#4 SOPIMUKSEN OSAPUOLTEN OIKEUDET
+#4 SIDES PERMISSIONS IN AGREEMENT 
 
-##4.1 Toimeksiantaja
+##4.1 customer
 
 
 Toimeksiantaja saa kaikki oikeudet sisältäen muuntelu- ja edelleenluovutusoikeudet 
@@ -84,7 +84,7 @@ Kussakin Projektissa sovitaan erikseen, millä tavoin opiskelija voi hyödyntä�
 
 tekemiään tuotoksia omissa projekteissaan.
 
-# 5 AINEETTOMAT OIKEUDET
+# 5 INTANGIBLE RIGHTS
 
 Projektissa mahdollisesti syntyvät keksinnöt, tekijänoikeuden suojaamat teokset tai 
 
@@ -98,7 +98,7 @@ kohtuullisen korvauksen; tämä korvaus sovitaan erikseen Ryhmän ja Toimeksiant
 
 kesken tehtävällä kirjallisella sopimuksella. 
 
-# 6 OIKEUS MATERIAALIIN JA AINEISTOON
+# 6 RIGHT'S FOR  MATERIAL 
 
 Projektin materiaalin ja aineiston omistus-, tekijän- ja muut oikeudet siirtyvät 
 
@@ -110,17 +110,17 @@ Projektia varten hankitut laitteet, ohjelmistot ja muut välineet saa haltuunsa 
 
 joka on hankinnan tehnyt.
 
-# 7 MAKSUT JA MAKSUAIKATAULU
+# 7 PAYMENTS AND PAYMENT TIMETABLES
 
 Maksut ja niiden aikataulu sovitaan erikseen. 
 
-# 8 MUUTOSTEN TEKEMINEN SOPIMUKSEEN
+# 8 MAKING CHANGES TO AGREEMENT
 
 Tätä Sopimusta voidaan muuttaa vain kirjallisella sopimuksella, joka on Sopimuksen 
 
 kaikkien osapuolten allekirjoitettava. 
 
-# 9 RAPORTOINTI
+# 9 REPORTAGE
 
 Ryhmä raportoi projektisuunnitelman mukaisesti Projektin edistymisestä Projektin 
 
