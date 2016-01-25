@@ -6,7 +6,7 @@ tv:NarsuMan
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## XXXXXX-software requirements analysis
 
 Dokumentin versionumero X.Y
 
@@ -163,7 +163,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Use case
 
-### Tärkeimmät käyttötapaukset kuvana
+### Most important use cases as image
 
 ![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
@@ -287,15 +287,15 @@ ohjelmiston osa-alueita/lohkoja?
 ![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 
-## Riskiperustainen esi-testaussuunnitelma
+## Pre-testing plan based on risks
 
-### Tunnistetut riskit ja testikohtee
+### Identified risks and test targets
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
 
 
-##  Julkaisusuunnitelma ja priorisointi
+##  Publicationplan and prioritization
 
 Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
 Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
