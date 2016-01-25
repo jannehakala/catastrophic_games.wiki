@@ -1,11 +1,11 @@
 | RISK ID | Description | Consequences | Severity | Responsibility | Procedures |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Ryhmän jäsen estynyt työskentelemään | Projektin viivästyminen, ryhmän muiden jäsenten työmäärän kasvu | V3 | Koko ryhmä | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Check [Communication plan](communication-plan) |
-| RIS02 | Requirements analysis if insufficient | End result will not be as wanted | V1 | Ryhmän vetäjä | Client meeting and defining requirements analysis ASAP |
-| RIS03 | Asiakastapaamisia ei saada järjestettyä | Asiakkaan toiveet eivät tule tarpeeksi hyvin selville -> puutteellinen tuote | V2 | Ryhmän vetäjä & Narsu/Matti | Yhteys Narsuun/Mattiin/asiakkaaseen |
-| RIS04 | Heroku-palvelu ei toimi riittävällä tasolla | Sovelluksen käyttäjät kärsivät | V5 | Narsu | Yhteys Narsuun |
-| RIS05 | Työmääräarviot ylittyvät merkittävästi | Projekti myöhästyy | V3 | Koko ryhmä | Priorisointi, resurssien lisääminen, vakavassa tilanteessa ominaisuuksien karsiminen |
-| RIS06 | Työtilan tietokoneet hajoavat | Työnteko viivästyy | V4 | IT-tuki | Yhteys IT-tukeen, työnteon jatkaminen kotona |
+| RIS01 | Group member prevented from working | Project will be delayed | V3 | Whole group | Inform group leader, and Narsu/Matti and client if needed. Check [Communication plan](communication-plan) |
+| RIS02 | Requirements analysis if insufficient | End result will not be as wanted | V1 | Group leader | Client meeting and defining requirements analysis ASAP |
+| RIS03 | Client meeting can't be arranged | Client's needs will be unclear -> insufficient end result | V2 | Group leader and Narsu/Matti | Contact Narsu/Matti/client |
+| RIS04 | Heroku-service won't work on a necessary level | End users might suffer | V5 | Narsu | Contact Narsu |
+| RIS05 | Estimated workloads are surpassed greatly | Project will be delayed | V3 | Whole group | Prioritizing, increasing resources, on severe cases trimming out features |
+| RIS06 | Computers in the workspace break | Project might be delayed | V4 | IT-tuki | Contact IT support, continue working at home |
 | RIS07 | | | | |
 | RIS08 | | | | |
 | RIS09 | | | | |
