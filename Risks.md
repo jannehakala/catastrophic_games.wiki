@@ -1,6 +1,6 @@
-| RISKI ID | Kuvaus | Seuraus | Vakavuus | Kuka hoitaa | Miten toimitaan |
+| RISK ID | Description | Consequences | Severity | Responsibility | Procedures |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Ryhmän jäsen estynyt työskentelemään | Viivästyminen, ryhmän muiden jäsenten työmäärän kasvu | V3 | Koko ryhmä | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
+| RIS01 | Ryhmän jäsen estynyt työskentelemään | Projektin viivästyminen, ryhmän muiden jäsenten työmäärän kasvu | V3 | Koko ryhmä | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
 | RIS02 | Vaatimusmäärittely on puutteellinen | Lopputuloksesta ei saada halutunlaista | V1 | Ryhmän vetäjä | Asiakastapaaminen ja vaatimusten tarkennus |
 | RIS03 | Asiakastapaamisia ei saada järjestettyä | Asiakkaan toiveet eivät tule tarpeeksi hyvin selville -> puutteellinen tuote | V2 | Ryhmän vetäjä & Narsu/Matti | Yhteys Narsuun/Mattiin/asiakkaaseen |
 | RIS04 | Heroku-palvelu ei toimi riittävällä tasolla | Sovelluksen käyttäjät kärsivät | V5 | Narsu | Yhteys Narsuun |
@@ -11,13 +11,13 @@
 | RIS09 | | | | |
 | RIS10 | | | | |
 
-| Vakavuusluokka | kuvaus | Muuta |
+| Severity | Description | Muuta |
 |:----:|:----:|:----:|
-| V1 | Vakava ongelma | | 
+| V1 | Serious problem | | 
 | V2 | | | 
 | V3 | | | 
 | V4 | | | 
-| V5 | Ei haittaa, mutta tarkkailaan | | 
+| V5 | Not harming, but still monitoring | | 
 
 ## Esimerkkejä todellisesta elämästä
 
