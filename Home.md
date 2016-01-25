@@ -10,7 +10,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | What | Responsibility  | Status | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](schedule) | | | | |
-| [Project's review](project's review) | | | | |
+| [Project review](project's review) | | | | |
 | [Time management](time-management) | | | | |
 | [Team introduction](team-introduction) | | | | |
 | [Schedule & resources](schedule-&-resources) | | | | |
