@@ -127,7 +127,7 @@ Ryhmä raportoi projektisuunnitelman mukaisesti Projektin edistymisestä Projekt
 johtoryhmälle.
 
 
-# 10 PROJEKTIN JOHTORYHMÄ JA SEN TEHTÄVÄT
+# 10 PROJECT'S MANAGEMENT AND MISSION
 
 Projektin johtoryhmän kokoonpano määritellään erikseen. Johtoryhmä valvoo, hyväksyy 
 
@@ -155,15 +155,14 @@ on paikalla. Sopimuksen osapuolien edustajilla on oikeus kutsua johtoryhmän
 
 kokoukseen kuultavaksi asiantuntijoita.
 
-# 11 TAKUU JA YLLÄPITO
-
+# 11 QUARANTEE AND SUPPORT
 IT ja Ryhmä eivät anna tuloksille takuuta eivätkä sitoudu millään tavalla ylläpitämään 
 
 tuloksia, ellei niistä erikseen sovita. Sen sijaan Projektin aikana tuloksissa havaitut virheet 
 
 korjataan, mikäli Projektille määritellyt resurssit sen sallivat.
 
-# 12 VAHINGONKORVAUKSET, VASTUUNRAJOITUKSET JA KIISTOJEN 
+# 12 DAMAGES, RESPONSIBILITY LINES AND DISAGREEMENTS
 
 Projektin tulosten käyttö tapahtuu Toimeksiantajan vastuulla. Sopimuksen osapuolet 
 
@@ -177,7 +176,7 @@ Mikäli näin ei päästä ratkaisuun, Sopimusta koskevat ristiriitaisuudet käs
 
 Jyväskylän/ käräjäoikeudessa.
 
-# 13 LUOTTAMUKSELLISUUS JA SALASSAPITO
+# 13 CONFIDENTIALITY AND SECRECY
 
 Sopimuksen osapuolet sitoutuvat pitämään salassa luottamukselliset tiedot siten, kuin 
 
@@ -187,7 +186,7 @@ Sopimuksen osapuolet pitävät huolta siitä, että heidän työntekijänsä sek
 
 alihankkijansa tai yhteistyökumppaninsa pitävät salassa luottamukselliset tiedot.
 
-# 14 LAUSUNNON ANTO
+# 14 STATEMENT
 
 Toimeksiantajalla ja IT:n henkilöstöllä ei ole oikeutta Projektin aikana eikä sen jälkeen 
 
@@ -200,8 +199,7 @@ opintojakson arvioinnin yhteydessä opintosuoritusrekisteriin kirjattava opiskel
 henkilökohtainen arvosana.
 
 
-# 15 HENKILÖIDEN PALKKAAMINEN JA PALKITSEMINEN
-
+# 15 HIRING AND RECOMPENSING
 Toimeksiantaja sitoutuu siihen, että se ei palkkaa Ryhmään kuuluvia henkilöitä 
 
 palvelukseensa Projektiin liittyviin työtehtäviin Sopimuksen voimassaoloaikana. 
@@ -214,13 +212,13 @@ Ryhmän jäseniä haluamallaan tavalla. Projektin aikana tavanomaisen vieraanvar
 
 suhteen ei ole rajoituksia.
 
-# 16 SOPIMUKSEN SIIRTÄMINEN
+# 16 AGREEMENT'S MOVING
 
 Sopimusta ei saa siirtää ilman Sopimuksen muiden osapuolten etukäteen antamaa 
 
 kirjallista lupaa.
 
-# 17 SOPIMUKSEN PÄÄTTÄMINEN
+# 17 AGREEMENT'S ENDING
 
 Sopimus päättyy, kun projektisuunnitelmassa kuvattu projektitehtävä on johtoryhmän 
 
@@ -234,7 +232,7 @@ osapuolille synny vahingonkorvausvelvollisuutta toisilleen eikä aiheutuneiden
 
 kustannusten takaisinmaksuvelvollisuutta.
 
-# 18 ALLEKIRJOITUKSET JA PÄIVÄYS
+# 18 SIGNATURE AND DATE
 
 Tämä Sopimus tulee voimaan, kun kaikki Sopimuksen osapuolet ovat sen 
 
