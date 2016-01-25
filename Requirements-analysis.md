@@ -37,17 +37,17 @@ Sisällysluettelo ?
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
   * Asiakastarina
 
-### Tilaaja
+### Client
 
   * Kuka on tilaaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
-### Toimittaja
+### Deliverer
 
   * Kuka on toimittaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
-### Aikataulu
+### Schedule
 
   * Mitä alustavasti tullaan tekemään ja milloin ?
   * Kannattaa viedä osaksi projektisuunnitelmaa ?
