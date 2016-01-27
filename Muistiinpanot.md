@@ -1,4 +1,5 @@
 Etiketti
+
 -Etiketistä vaikuttavan aineen etsiminen
  -> tietokannasta haetaan saman vaikuttavan aineen muut lääkkeet
  -> tietyn lääkkeen tarkastelu, mm. annostelu
