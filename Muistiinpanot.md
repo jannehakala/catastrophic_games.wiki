@@ -1,11 +1,11 @@
 Etiketti
 
--Etiketistä vaikuttavan aineen etsiminen
+- Etiketistä vaikuttavan aineen etsiminen
  -> tietokannasta haetaan saman vaikuttavan aineen muut lääkkeet
  -> tietyn lääkkeen tarkastelu, mm. annostelu
--Etiketin kuva tehdään itse valmiin kuvapankin pohjalta?
--Etiketistä kaupallinen nimi pois -> tekijänsuojattu
--Pelkästään vaikuttavan aineen nimi ja vahvuus + miten vaikuttaa(?)
+- Etiketin kuva tehdään itse valmiin kuvapankin pohjalta?
+- Etiketistä kaupallinen nimi pois -> tekijänsuojattu
+- Pelkästään vaikuttavan aineen nimi ja vahvuus + miten vaikuttaa(?)
 
 Lääkkeeen tunnistus
 -Pelkkä muoto ei riitä -> muoto voi muuttua ja olla samankaltainen eri lääkkeillä
