@@ -34,7 +34,10 @@ Sisällysluettelo ?
 
 ### Description
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
+  Asiakas haluaa että pelissä olisi sekä lääkkeiden tunnistus että lääkelaskut. Peliä pitäisi pystyä käyttämään niin yleiseen opiskeluun kuin esimerkiksi tenttiin lukemiseen. Pelissä voisi siis olla esim vaikka harjoitustentti mahdollisuus. Asiakkaat myös toivoivat että sovelluksessa olisi tiettyjä oppimistavoitteita esim pistemäärien hankkimis muodossa.
+Lisäksi asiakas haluaa että ohjelmassa on mukana mm. vaikuttavan aineen etsiminen etiketistä. Kun pelaaja löytää vaikuttavan aineen sovellus ehdottaa hänelle saman vaikuttavan aineen muita lääkkeitä. Pelaaja myös pystyisi tarkastelemaan muiden samaa vaikuttavaa ainetta sisältävien lääkkeiden vaikuttavia aineita.  Etiketistä pelaajan pitäisi löytää vain vaikuttavan aineen nimi ja vahvuus plus lisänä voisi olla vaikuttavan aineen vaikutus.
+Muita ideoita toiminnallisuuteen olisi esim. jokaiselle omat tilit joille voisi kerryttää pisteitä tms.
+
   * Asiakastarina
 
 ### Client
