@@ -8,18 +8,21 @@ Etiketti
 - Pelkästään vaikuttavan aineen nimi ja vahvuus + miten vaikuttaa(?)
 
 Lääkkeeen tunnistus
--Pelkkä muoto ei riitä -> muoto voi muuttua ja olla samankaltainen eri lääkkeillä
--Antotapa osana tunnistusta, lääkeainekohtainen annostelutapa ei muutu
+
+- Pelkkä muoto ei riitä -> muoto voi muuttua ja olla samankaltainen eri lääkkeillä
+- Antotapa osana tunnistusta, lääkeainekohtainen annostelutapa ei muutu
 
 Tietokanta
--Suomalaisessa tietokannassa kaikki Suomen markkinoille sallitut lääkkeet
--Kanadalaisessa laajempi tieto -> ei takeita kaikista tiedoista
--Harvinaisimmat lääkkeet pois
+
+- Suomalaisessa tietokannassa kaikki Suomen markkinoille sallitut lääkkeet
+- Kanadalaisessa laajempi tieto -> ei takeita kaikista tiedoista
+- Harvinaisimmat lääkkeet pois
 
 Lääkkeiden luokittelua
--Särkylääkkeet, antibiootit, reumalääkkeet, sydänsairauslääkkeet jne.
--Yleisimmin käytetyt lääkkeet
--Infuusiolääkkeet pois -> ehkä myöhemmin nämä
+
+- Särkylääkkeet, antibiootit, reumalääkkeet, sydänsairauslääkkeet jne.
+- Yleisimmin käytetyt lääkkeet
+- Infuusiolääkkeet pois -> ehkä myöhemmin nämä
  -Joillakin lääkeaineilla useampi antotapa -> kaikki antotavat tietokannassa esillä, myös infuusio -> pelkät infuusiolääkkeet pois
 
 Opeteltavien lääkkeiden rajaus
