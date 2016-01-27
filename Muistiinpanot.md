@@ -23,35 +23,41 @@ Lääkkeiden luokittelua
 - Särkylääkkeet, antibiootit, reumalääkkeet, sydänsairauslääkkeet jne.
 - Yleisimmin käytetyt lääkkeet
 - Infuusiolääkkeet pois -> ehkä myöhemmin nämä
- -Joillakin lääkeaineilla useampi antotapa -> kaikki antotavat tietokannassa esillä, myös infuusio -> pelkät infuusiolääkkeet pois
+- Joillakin lääkeaineilla useampi antotapa -> kaikki antotavat tietokannassa esillä, myös infuusio -> pelkät infuusiolääkkeet pois
 
 Opeteltavien lääkkeiden rajaus
--Suomen lääkekulutuksen mukaan
+
+- Suomen lääkekulutuksen mukaan
 
 Käyttöympäristö
--Mobiilituki
+
+- Mobiilituki
 
 Opiskelutapa
--Tenttiin valmistautuminen
- -Harjoitustentit?
--Yleinen opiskelu
--Muistipeli, korttipeli, Afrikan tähti(?)
- -Muistipeli hyvä tenttaukseen -> oppii tunnistamaan lääkeaineet
-  -Muistipelissä tunnistus miten?
--Lääkelaskuja
--Sovelluksessa oppimistavoitteita, esim. tietyn pistemäärän saaminen muistipelissä
+
+- Tenttiin valmistautuminen
+ - Harjoitustentit?
+- Yleinen opiskelu
+- Muistipeli, korttipeli, Afrikan tähti(?)
+ - Muistipeli hyvä tenttaukseen -> oppii tunnistamaan lääkeaineet
+  - Muistipelissä tunnistus miten?
+- Lääkelaskuja
+- Sovelluksessa oppimistavoitteita, esim. tietyn pistemäärän saaminen muistipelissä
 
 Rajaus opintojakson aiheen mukaan
--Mahdollisuus laajentaa aihealuetta käyttäjän kokemuksen mukaan
--Opettajalle managerointioikeus?
+
+- Mahdollisuus laajentaa aihealuetta käyttäjän kokemuksen mukaan
+- Opettajalle managerointioikeus?
 
 Oppimisen näkökulmasta lääkeaineen tunnistaminen ja lääkelaskut yhtä tärkeitä
--Tunnistaminen kuitenkin ensin
- -Lääkeaine, vahvuus, annoskoko, kuinka usein annoksia, sivuoireita
+
+- Tunnistaminen kuitenkin ensin
+ - Lääkeaine, vahvuus, annoskoko, kuinka usein annoksia, sivuoireita
 
 Loppukäyttäjäprofiilit Narsulta
 
 Sovellukseen rekisteröinti -> käyttäjätilit
--Opettajille mahdollisuus tarkastella opiskelijoiden käyttäjätilejä
+
+- Opettajille mahdollisuus tarkastella opiskelijoiden käyttäjätilejä
 
 Sovelluksen kielenä pelkästään englanti
