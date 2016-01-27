@@ -133,34 +133,62 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Feature 1
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Pystytään tarkastelemaan lääkkeiden tietoja tietokannasta
+  * Tietokanta ja siihen helposti käsiksi pääsy
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
 ### Feature 2
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Lääkkeen tunnistus
+  * Pelkkä muoto ei riitä -> muoto voi muuttua ja olla samankaltainen eri lääkkeillä. Antotapa osana tunnistusta, lääkeainekohtainen annostelutapa ei muutu
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
 ### Feature 3
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Tietokanta
+  * Suomalaisessa tietokannassa kaikki Suomen markkinoille sallitut lääkkee. 
+Kanadalaisessa laajempi tieto -> ei takeita kaikista tiedoista.
+Harvinaisimmat lääkkeet pois
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
 ### Feature 4
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Lääkkeiden luokittelua
+  * Särkylääkkeet, antibiootit, reumalääkkeet, sydänsairauslääkkeet jne. Yleisimmin käytetyt lääkkeet.
+Infuusiolääkkeet pois -> ehkä myöhemmin nämä. Suomen lääkekulutuksen mukaan
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
+### Feature 5
+
+  * Opiskelutapa
+  * Tenttiin valmistautuminen, yleinen opiskelu (harjoitustentti?), lääkelaskut, sovelluksessa oppimistavoitteita. Oppimisen näkökulmasta lääkeaineen tunnistaminen ja lääkelaskut yhtä tärkeitä, mutta Tunnistaminen kuitenkin ensin (Lääkeaine, vahvuus, annoskoko, kuinka usein annoksia, sivuoireita).
+  * UI-Näkymä ?
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa
+
+### Feature 6
+
+  * Rajaus opintojakson aiheen mukaan
+  * Mahdollisuus laajentaa aihealuetta käyttäjän kokemuksen mukaan.
+Opettajalle managerointioikeus?
+  * UI-Näkymä ?
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa
+
+### Feature 7
+
+  * Sovellukseen rekisteröinti (käyttäjätilit).
+  * Opettajille mahdollisuus tarkastella opiskelijoiden käyttäjätilejä
+Opettajalle managerointioikeus?
+  * UI-Näkymä ?
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa
 ## Use case
 
 ### Most important use cases as image
