@@ -6,7 +6,7 @@ tv:NarsuMan
 
 
 
-## XXXXXX-software requirements analysis
+## XXXXXX-software requirements specification
 
 Dokumentin versionumero 0.1
 
