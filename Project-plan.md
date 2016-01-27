@@ -1,24 +1,21 @@
 
 ## 1 Description of project and finished product
 
-”Tässä dokumentissa kuvataan X-projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.”
+”Tässä dokumentissa kuvataan IIZP2010 Järjestelmäprojekti-kurssin projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.”
 
 ## 1.1 Background and starting points
 
-<Missä ja mitä on lähdetty kehittämään?>
-”Projektin lähtökohtana on Yritys Oy:n tarve kehittää” < kohdetta>… ”Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän <ZZPP0100 Työelämäosaajaksi kasvu> ‑opintojakson puitteissa. ”
-Kohde on usein laajempi käsite kuin varsinainen projektille määriteltävä tehtävä. Kohde kuvaa selkeällä tavalla, usein graafiseen esitykseen tukeutuen, millaisesta järjestelmäkokonaisuudesta tai toiminnasta on kyse, johon ollaan tekemässä nyt projektissa jotain osakokonaisuutta/täydennystä. 
-Tässä siis kuvataan nykyjärjestelmää ja asiakkaan nykyistä toimintatapaa.
+Projektin tavoitteena on kehittää lääkeaineiden tunnistuspeli tukemaan hoitoalan opiskelijoiden oppimista. Projektin asiakas on Jyväskylän ammattikorkeakoulun hyvinvointiyksikkö. Projekti toteutetaan osana Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin IIZP2010 Järjestelmäprojekti-kurssia.
 
 ## 1.2 Goals and assignments
 
-Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtävä liittyy projektin kohteessa kuvattuun kokonaisuuteen. 
-< Mitä aiotaan tehdä?> / < Mitä toimintaa aiotaan kehittää ja miten?>
-< Visio tulevasta tilasta> / < Mikä on tuotettava lopputulos (konkreettinen)?> / < Mitkä ovat osa- tai välitulokset?>
-< Kenelle tulos tuotetaan?>
-”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
+Projektin tavoitteena on luoda hoitoalan opiskelijoiden oppimista hyvin tukeva oppimispeli. Peli toteutetaan verkkoympäristössä toimivaksi ja on näin pelattavissa käyttäjän verkkoselaimella.
 
-## 1.3 Restricting and extensions
+Projektissa pyritään huomioimaan jatkokehitys siten, että peliin voidaan lisätä vaikeusastetta tukemaan myös pidemmällä opinnoissaan olevaa opiskelijaa.
+
+Projektiryhmä on vuorovaikutuksessa asiakkaan ja ohjausryhmän kanssa ja pitää nämä tahot ajan tasalla projektin tilanteesta. Projektin aikana noudatetaan ennalta määrättyä aikataulua ja sen mukaisia tehtäviä. Kukin projektiryhmän pitää kirjaa projektiin käyttämästään ajasta.
+
+## 1.3 Project scope and extensions
 
 Täsmennetään projektin tehtävää rajaamalla ulkopuolelle jäävät osat kohteena olevasta järjestelmästä tai kokonaishankkeesta. Erikseen on syytä kuvata myös tehtävän suorittamista merkittävästi rajoittavat ulkoiset tekijät.
 Tässä myös täsmennetään ne tehtäväkokonaisuudet, jotka nyt tehtävään osioon tulevat vielä todennäköisesti jossain vaiheessa liittymään, mutta joita ei tämän projektin puitteissa kuitenkaan tulla toteuttamaan. Tyypillisiä tällaisia tehtäviä voisivat olla mm. käyttöympäristön rakentaminen ja koulutus. Muina rajauksina voisi olla esim. ohjelmiston käyttöliittymässä käytettävä kieli.
@@ -26,7 +23,7 @@ Huom.: Projektiopintojakson aikana toteutettavalla projektilla ei saisi olla tiu
 
 ## 1.4 License
 
-”Eri osapuolten oikeudet on määritelty projektisopimuksessa.” Ellei erillisessä sopimuksessa ole kerrottu oikeuksista työn tuloksiin, tulee ne ilmaista esim. tässä projektisuunnitelmassa. 
+Eri osapuolten oikeudet on määritelty projektisopimuksessa.
 
 ## 1.5 Terms and definitions
 
@@ -36,17 +33,20 @@ Tässä kappaleessa esitellään projektisuunnitelmassa esiintyvät määritelm�
 
 ## 2.1 Presentation of organization
 
+Projektiin kuuluu neljä Jyväskylän ammattikorkeakoulun IT-instituutin ohjelmistotekniikan opiskelijaa, projektiryhmän ohjaajat sekä toimeksiantajan edustajat.
 ”Projektin organisaation kuuluu” <kolme> ”Jyväskylän ammattikorkeakoulun IT-instituutin opiskelijaa, projektiryhmän ohjaajat sekä toimeksiantajan edustajat. Organisaatiokaavio on esitetty liitteessä 1.”
-Projektiryhmä
 
-Tässä kappaleessa esitellään varsinaisen projektiryhmän jäsenet ja yhteystiedot liitteenä (esimerkiksi sähköposti ja puhelinnumero) sekä projektipäällikön ja sihteerin toimikaudet.
-”Projektiryhmä suorittaa johtoryhmän projektille asettamat tehtävät käytettävissä olevien resurssien puitteissa. Projektin aikana ryhmän päällikön ja sihteerin roolit kiertävät ryhmän sisällä siten, että jokainen ryhmän jäsen toimii kerran kummassakin roolissa.”
+### Project group
 
-Executive committee
+Projektiryhmän jäsenet on esitelty projektiwikin sivulla "Ryhmän jäsenet". Ryhmän päällikkö toimii virassaan koko projektin elinkaaren. Sihteerin virka kiertää jäsenten välillä.
 
-”Johtoryhmän muodostavat siihen valitut projektiryhmän, ohjaajien ja toimeksiantajan edustajat. Johtoryhmän kokouksiin voidaan tarvittaessa kutsua myös muita henkilöitä, esim. asiantuntijoita. Johtoryhmän kokoonpano on esitelty projektisopimuksen liitteessä <X>.” 
-Tukiryhmä
-Tukiryhmän tehtävänä on antaa projektiryhmälle sisällöllistä opastusta tehtävän suorittamiseksi. Kappaleessa tulee esitellä projektin muut sidosryhmät (asiakas, ulkopuoliset konsultit, jne.) henkilötasolla. Asiakkaan mukana olevista henkilöistä tulee mainita ainakin nimi, yhteystiedot, toimenkuva sekä rooli projektissa.
+### Executive committee
+
+Johtoryhmän muodostavat ohjaajat Rintämäki Marko, Mieskolainen Matti, toimeksiantajan edustajat sekä kunkin projektiryhmän johtajat. Johtoryhmän kokouksiin voidaan kutsua myös muita henkilöitä kuten eri alojen asiantuntijoita.
+
+### Support group
+
+??? TODO
 
 ## 2.2 Responsibilities and decision making process
 
@@ -78,16 +78,23 @@ Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja s
 Opintojakso asettaa siis tietyt vaatimukset projektin seurantatyökaluille ja raportoinnille, jotka tulee ottaa huomioon. Opintojaksolla ei kuitenkaan pakoteta tiettyä tapaa käyttää työkaluja, joten niiden käytöstä on syytä tehdä suunnitelma tähän kohtaan.
 Projektin tiedon- ja versionhallinnan perusteet tulee selvittää, jotta kaikki projektin sidosryhmät tietävät dokumenttien uusimpien versioiden sijainnin. Projektisuunnitelmasta ja kaikista muistakin projektin keskeisistä dokumenteista tulee useita versioita, joihin pitää lisätä versiohistoria, jotta projektin kehityksen seuraaminen jälkikäteen on mahdollista. Mikäli jokin yksittäinen laite tai ohjelmisto nousee projektin toteutuksen kannalta kriittiseen asemaan, on tälle hyvä nimetä vastuuhenkilö, joka tuntee ko. laitteen tai ohjelmiston ryhmästä parhaiten. Ohessa on lista asioista, jotka kannattaa suunnitella ja dokumentoida: 
 
-## 4.1 Acceptance procedure of intermediate and end results
+## 4.1 Acceptance procedure of mid-term and end results
 
-Tähän kirjataan se hyväksymismenettely, mikä projektissa on sovittu.
+??? TODO
+
 ## 4.2 Modification management
 
 Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tuloksiin liittyvien muutosten osalta. 
 
 ## 4.3 Documentation
+Kaikki projektin dokumentaatio tallennetaan projektin github repositorion wiki-sivuille.
 
-Kirjataan minne dokumentit tallennetaan/arkistoidaan, miten ne jaetaan ja kuka on vastuussa eri dokumenteista.
+### Vastuut dokumenttien käännöksistä
+Projektisuunnitelma - Teemu Tuomela
+Vaatimusmäärittely - Janne Hakala
+Viestintäsuunnitelma - Samuli Rasmus
+Riskienhallintasuunnitelma - Vesa Kivistö
+Projektisopimus - Kaikki ryhmän jäsenet
 
 ## 4.4 Risk management
 
