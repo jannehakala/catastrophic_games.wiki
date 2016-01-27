@@ -40,7 +40,7 @@ Opiskelutapa
 - Yleinen opiskelu
 - Muistipeli, korttipeli, Afrikan tähti(?)
  - Muistipeli hyvä tenttaukseen -> oppii tunnistamaan lääkeaineet
-  - Muistipelissä tunnistus miten?
+   - Muistipelissä tunnistus miten?
 - Lääkelaskuja
 - Sovelluksessa oppimistavoitteita, esim. tietyn pistemäärän saaminen muistipelissä
 
