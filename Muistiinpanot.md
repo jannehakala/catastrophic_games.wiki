@@ -23,7 +23,7 @@ Lääkkeiden luokittelua
 - Särkylääkkeet, antibiootit, reumalääkkeet, sydänsairauslääkkeet jne.
 - Yleisimmin käytetyt lääkkeet
 - Infuusiolääkkeet pois -> ehkä myöhemmin nämä
-- Joillakin lääkeaineilla useampi antotapa -> kaikki antotavat tietokannassa esillä, myös infuusio -> pelkät infuusiolääkkeet pois
+ - Joillakin lääkeaineilla useampi antotapa -> kaikki antotavat tietokannassa esillä, myös infuusio -> pelkät infuusiolääkkeet pois
 
 Opeteltavien lääkkeiden rajaus
 
