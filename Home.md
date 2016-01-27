@@ -18,7 +18,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Communication plan](communication-plan)| | | | |
 | [Risks](risks) | | | | |
 | [Project contract](project-contract) | | | | |
-| [Requirements analysis](requirements-analysis) | | | | |
+| [Requirements specification](requirements-specification) | | | | |
 | [Technical documentation](technical-documentation) | | | | |
 | [Manual & documentation](manual-&-documentation) | | | | |
 | [Checklist](checklist) | | | | |
