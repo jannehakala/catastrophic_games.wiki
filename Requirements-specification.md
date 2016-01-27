@@ -8,7 +8,7 @@ tv:NarsuMan
 
 ## XXXXXX-software requirements analysis
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 0.1
 
 ### Material classification
 
@@ -38,11 +38,11 @@ Sisällysluettelo ?
 Lisäksi asiakas haluaa että ohjelmassa on mukana mm. vaikuttavan aineen etsiminen etiketistä. Kun pelaaja löytää vaikuttavan aineen sovellus ehdottaa hänelle saman vaikuttavan aineen muita lääkkeitä. Pelaaja myös pystyisi tarkastelemaan muiden samaa vaikuttavaa ainetta sisältävien lääkkeiden vaikuttavia aineita.  Etiketistä pelaajan pitäisi löytää vain vaikuttavan aineen nimi ja vahvuus plus lisänä voisi olla vaikuttavan aineen vaikutus.
 Muita ideoita toiminnallisuuteen olisi esim. jokaiselle omat tilit joille voisi kerryttää pisteitä tms.
 
-  * Asiakastarina
+
 
 ### Client
 
-  * Kuka on tilaaja, yhteistiedot ?
+  * Tilaajat: Niilo Kuokkanen, Eila Joku
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Deliverer
