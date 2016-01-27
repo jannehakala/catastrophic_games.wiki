@@ -112,9 +112,9 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Service Domain areas
 
-#Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+###Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
-#Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+###Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 Asiakas haluaa että peli toimisi mahdollisimman monessa ympäristössä, mutta mieluiten vähimmillään selaimella. Myös mobiili liittymä olisi tärkeä.  Asiakas myös antoi melko vapaat kädet projektiryhmälle toteuttaa työ parhaaksi näkemilleen selaimille.
 
 ohjelmiston osa-alueita/lohkoja?
