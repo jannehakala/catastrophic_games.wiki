@@ -91,9 +91,13 @@ Kaikki projektin dokumentaatio tallennetaan projektin github repositorion wiki-s
 
 ### Vastuut dokumenttien käännöksistä
 Projektisuunnitelma - Teemu Tuomela
+
 Vaatimusmäärittely - Janne Hakala
+
 Viestintäsuunnitelma - Samuli Rasmus
+
 Riskienhallintasuunnitelma - Vesa Kivistö
+
 Projektisopimus - Kaikki ryhmän jäsenet
 
 ## 4.4 Risk management
