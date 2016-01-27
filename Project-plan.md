@@ -1,7 +1,7 @@
 
 ## 1 Description of project and finished product
 
-”Tässä dokumentissa kuvataan IIZP2010 Järjestelmäprojekti-kurssin projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.”
+Tässä dokumentissa kuvataan IIZP2010 Järjestelmäprojekti-kurssin projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.
 
 ## 1.1 Background and starting points
 
@@ -38,7 +38,7 @@ Projektiin kuuluu neljä Jyväskylän ammattikorkeakoulun IT-instituutin ohjelmi
 
 ### Project group
 
-Projektiryhmän jäsenet on esitelty projektiwikin sivulla "Ryhmän jäsenet". Ryhmän päällikkö toimii virassaan koko projektin elinkaaren. Sihteerin virka kiertää jäsenten välillä.
+Projektiryhmän jäsenet on esitelty projektiwikin sivulla [ryhmän jäsenet](https://github.com/jannehakala/catastrophic_games/wiki/Team-introduction). Ryhmän päällikkö toimii virassaan koko projektin elinkaaren. Sihteerin virka kiertää jäsenten välillä.
 
 ### Executive committee
 
@@ -46,7 +46,6 @@ Johtoryhmän muodostavat ohjaajat Rintämäki Marko, Mieskolainen Matti, toimeks
 
 ### Support group
 
-??? TODO
 
 ## 2.2 Responsibilities and decision making process
 
@@ -80,7 +79,6 @@ Projektin tiedon- ja versionhallinnan perusteet tulee selvittää, jotta kaikki 
 
 ## 4.1 Acceptance procedure of mid-term and end results
 
-??? TODO
 
 ## 4.2 Modification management
 
@@ -102,31 +100,34 @@ Projektisopimus - Kaikki ryhmän jäsenet
 
 ## 4.4 Risk management
 
-Listataan riskit, arvioidaan niiden vakavuus ja todennäköisyys ja koetetaan miettiä toimenpiteet kuinka vakavimmat/todennäköisimmät riskit voitaisiin ehkäistä jo ennalta. Lisäksi olisi hyvä olla suunnitelma kuinka toimitaan, jos riski toteutuu.
-
-Liitä seuraava osio tähän mukaan: [Riskienhallinta taulukko](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md)
-
+Projektin riskit on kuvattu [riskienhallintatalukossa](https://github.com/jannehakala/catastrophic_games/wiki/risks)
 
 ## 4.5 Review procedure
 
 Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
 
 ## 4.6 Reinforcing plans for project plan
+Projektin tukena on seuraavat suunnitelmat:
 
-Tässä kohdassa mainitaan, mitä täydentäviä suunnitelmia on käytettävissä tai aiotaan projektin kuluessa laatia (esim. viestintä-, riskienhallinta-, testaus- ja käyttöönottosuunnitelma).
+[Communication plan](https://github.com/jannehakala/catastrophic_games/wiki/Communication-plan)
+
+[Requirements specification plan](https://github.com/jannehakala/catastrophic_games/wiki/Requirements-specification)
+
+[Risk management plan](https://github.com/jannehakala/catastrophic_games/wiki/Risks)
 
 ##4.7 Plan inspection and update points
 
 Projektisuunnitelman avulla reagoidaan poikkeamiin ja ympäristömuutoksiin, joten sitä päivitetään projektin aikana. Tähän kohtaan kirjataan ne ajankohdat, jolloin suunnitelman ajantasaisuus ainakin on tarkistettava.
 
-## 4.8 Project abortion criteria
+## 4.8 Project termination criteria
 
 Oikeaoppiseen projektisuunnitelmaan kuuluu myös projektin keskeyttämiskriteerit. Näitä ei kuitenkaan opiskelijaprojekteissa käytetä, koska projekteissa käytetään tietty tuntimäärä tuloksen tekoon ja tulos luovutetaan sellaisena, kun se opintojakson päättyessä on. Projektiryhmä tekee kuitenkin jatkokehityssuunnitelman, josta mahdollinen uusi projekti jatkaa.
 
 # 5. Communication and project progression monitoring (Communication plan)
 
 Listaa projektissa sovitut työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus.
-# 6. Projektin päättyminen Finishing the project
+
+# 6. Project conclusion
 
 ## 6.1 Transfer of end product, deployment
 
