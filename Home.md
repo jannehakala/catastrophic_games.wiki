@@ -16,7 +16,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Schedule & resources](schedule-&-resources) | | | | |
 | [Project plan](project-plan) | | | | |
 | [Communication plan](communication-plan)| | | | |
-| [Risks](risks) | | | | |
+| [Risk management plan](risks-management-plan) | | | | |
 | [Project contract](project-contract) | | | | |
 | [Requirements specification](requirements-specification) | | | | |
 | [Technical documentation](technical-documentation) | | | | |
