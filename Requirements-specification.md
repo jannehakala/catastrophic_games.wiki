@@ -225,6 +225,8 @@ Opettajalle managerointioikeus?
 |FR002| Mobile support | Technical | Everyone | P1 |
 |FR003| | | | |
 
+* P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
+
 ## Identified Functional Requirements
 
 | Requirement ID | Description | Type | Responsibility | Severity | Priority | 
@@ -233,8 +235,7 @@ Opettajalle managerointioikeus?
 |IFR002| The user can change their account password if needed | Functional |  Everyone | P3 |
 |IFR003| | | | |
 
-  * P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
-
+* P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
 
 ## Identified Non-Functional Requirements
 
