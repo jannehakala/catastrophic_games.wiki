@@ -12,17 +12,17 @@ Document owners, individuals given permission to use the document
 
 ## Table of contents
 
-[1 Preface](requirements-specification#1-preface)
+*[1 Preface](requirements-specification#1-preface)
 
-[1.1 Description](requirements-specification#11-description)
+**[1.1 Description](requirements-specification#11-description)
 
-[1.2 Client](requirements-specification#12-client)
+**[1.2 Client](requirements-specification#12-client)
 
-[1.3 Deliverer](requirements-specification#13-deliverer)
+**[1.3 Deliverer](requirements-specification#13-deliverer)
 
-[1.4 Schedule](requirements-specification#14-schedule)
+**[1.4 Schedule](requirements-specification#14-schedule)
 
-[2 Service and customers](requirements-specification#2-service-and-customers)
+*[2 Service and customers](requirements-specification#2-service-and-customers)
 
 [2.1 Stakeholders](requirements-specification#21-stakeholders)
 
