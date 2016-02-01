@@ -259,7 +259,7 @@ Opettajalle managerointioikeus?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-## 4 Use case
+## 4 Use cases
 
 ### 4.1 Most important use cases as image
 
