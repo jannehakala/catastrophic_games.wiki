@@ -8,7 +8,7 @@ Secret/public(?)
 
 ### Permissions
 
-Document owners, individuals given permission to use the document
+Document owners, individuals given permissions to the document.
 
 ## Table of contents
 
