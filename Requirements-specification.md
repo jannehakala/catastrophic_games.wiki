@@ -4,7 +4,7 @@ Document version 0.1.
 
 ### Material classification
 
-Secret/public(?)
+Private/public(?)
 
 ### Permissions
 
