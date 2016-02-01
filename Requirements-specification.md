@@ -224,7 +224,7 @@ Harvinaisimmat lääkkeet pois
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### 3.3 Feature 4
+### 3.4 Feature 4
 
   * Lääkkeiden luokittelua
   * Särkylääkkeet, antibiootit, reumalääkkeet, sydänsairauslääkkeet jne. Yleisimmin käytetyt lääkkeet.
@@ -233,7 +233,7 @@ Infuusiolääkkeet pois -> ehkä myöhemmin nämä. Suomen lääkekulutuksen muk
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### 3.4 Feature 5
+### 3.5 Feature 5
 
   * Opiskelutapa
   * Tenttiin valmistautuminen, yleinen opiskelu (harjoitustentti?), lääkelaskut, sovelluksessa oppimistavoitteita. Oppimisen näkökulmasta lääkeaineen tunnistaminen ja lääkelaskut yhtä tärkeitä, mutta Tunnistaminen kuitenkin ensin (Lääkeaine, vahvuus, annoskoko, kuinka usein annoksia, sivuoireita).
@@ -241,7 +241,7 @@ Infuusiolääkkeet pois -> ehkä myöhemmin nämä. Suomen lääkekulutuksen muk
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### 3.5 Feature 6
+### 3.6 Feature 6
 
   * Rajaus opintojakson aiheen mukaan
   * Mahdollisuus laajentaa aihealuetta käyttäjän kokemuksen mukaan.
@@ -250,7 +250,7 @@ Opettajalle managerointioikeus?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### 3.6 Feature 7
+### 3.7 Feature 7
 
   * Sovellukseen rekisteröinti (käyttäjätilit).
   * Opettajille mahdollisuus tarkastella opiskelijoiden käyttäjätilejä
