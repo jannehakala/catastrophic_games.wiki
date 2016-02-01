@@ -335,7 +335,7 @@ Opettajalle managerointioikeus?
   * Vaatimus -> Testaustarve
 
 
-## 8  Publication plan and prioritization
+## 8 Publication plan and prioritization
 
 Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
 Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
