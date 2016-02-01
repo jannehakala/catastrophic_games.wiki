@@ -14,7 +14,7 @@ Document owners, individuals given permission to use the document
 
 * [1 Preface](requirements-specification#1-preface)
 
-** [1.1 Description](requirements-specification#11-description)
+*  [1.1 Description](requirements-specification#11-description)
 
 ** [1.2 Client](requirements-specification#12-client)
 
