@@ -1,3 +1,5 @@
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
 ## XXXXXX-software requirements specification
 
 Document version 0.1.
