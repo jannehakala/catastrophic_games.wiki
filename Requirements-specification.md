@@ -214,7 +214,7 @@ Opettajalle managerointioikeus?
 ## Risks
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
+   * [Risk management plan](https://github.com/jannehakala/catastrophic_games/wiki/risk-management-plan)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
