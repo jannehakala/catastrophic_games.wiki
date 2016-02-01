@@ -12,7 +12,7 @@ Document owners, individuals given permission to use the document
 
 ## Table of contents
 
-*[1 Preface](requirements-specification#1-preface)
+* [1 Preface](requirements-specification#1-preface)
 
 **[1.1 Description](requirements-specification#11-description)
 
