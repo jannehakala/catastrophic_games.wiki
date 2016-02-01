@@ -1,24 +1,14 @@
-# About
-
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-tv:NarsuMan
-
-
-
 ## XXXXXX-software requirements specification
 
-Dokumentin versionumero 0.1
+Document version 0.1.
 
 ### Material classification
 
-Salattu/Julkinen
+Secret/public(?)
 
 ### Permissions
 
-Kuka omistaa dokumentin?
-
-
+Document owners, individuals given permission to use the document
 
 ## Content
 
