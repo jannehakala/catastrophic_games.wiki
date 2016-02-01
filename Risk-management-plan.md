@@ -19,6 +19,3 @@
 | V4 | | | 
 | V5 | Not harming, but still monitoring | | 
 
-## Esimerkkejä todellisesta elämästä
-
-  * [Esimerkki 1](https://confluence.csc.fi/download/attachments/41157778/2014_04_08+Riskienhallintasuunnitelma+Oppijan+ehops.xls?version=1&modificationDate=1397471961223)
