@@ -13,6 +13,15 @@ Document owners, individuals given permission to use the document
 ## Content
 
 [1 Preface](requirements-specification#1-preface)
+[1.1 Description](requirements-specification#1-1-Description)
+[1 Preface](requirements-specification#1-preface)
+[1 Preface](requirements-specification#1-preface)
+[1 Preface](requirements-specification#1-preface)
+[1 Preface](requirements-specification#1-preface)
+[1 Preface](requirements-specification#1-preface)
+[1 Preface](requirements-specification#1-preface)
+[1 Preface](requirements-specification#1-preface)
+[1 Preface](requirements-specification#1-preface)
 
 ## 1 Preface
 
@@ -21,25 +30,23 @@ Document owners, individuals given permission to use the document
   * Tärkeätä tietää
   * Oleellista lukijalle ?
 
-### Description
+### 1.1 Description
 
-  Asiakas haluaa että pelissä olisi sekä lääkkeiden tunnistus että lääkelaskut. Peliä pitäisi pystyä käyttämään niin yleiseen opiskeluun kuin esimerkiksi tenttiin lukemiseen. Pelissä voisi siis olla esim vaikka harjoitustentti mahdollisuus. Asiakkaat myös toivoivat että sovelluksessa olisi tiettyjä oppimistavoitteita esim pistemäärien hankkimis muodossa.
+Asiakas haluaa että pelissä olisi sekä lääkkeiden tunnistus että lääkelaskut. Peliä pitäisi pystyä käyttämään niin yleiseen opiskeluun kuin esimerkiksi tenttiin lukemiseen. Pelissä voisi siis olla esim vaikka harjoitustentti mahdollisuus. Asiakkaat myös toivoivat että sovelluksessa olisi tiettyjä oppimistavoitteita esim pistemäärien hankkimis muodossa.
 Lisäksi asiakas haluaa että ohjelmassa on mukana mm. vaikuttavan aineen etsiminen etiketistä. Kun pelaaja löytää vaikuttavan aineen sovellus ehdottaa hänelle saman vaikuttavan aineen muita lääkkeitä. Pelaaja myös pystyisi tarkastelemaan muiden samaa vaikuttavaa ainetta sisältävien lääkkeiden vaikuttavia aineita.  Etiketistä pelaajan pitäisi löytää vain vaikuttavan aineen nimi ja vahvuus plus lisänä voisi olla vaikuttavan aineen vaikutus.
 Muita ideoita toiminnallisuuteen olisi esim. jokaiselle omat tilit joille voisi kerryttää pisteitä tms.
 
-
-
-### Client
+### 1.2 Client
 
   * Tilaajat: Niilo Kuokkanen, Eila Joku
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
-### Deliverer
+### 1.3 Deliverer
 
   * Kuka on toimittaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
-### Schedule
+### 1.4 Schedule
 
   * Mitä alustavasti tullaan tekemään ja milloin ?
   * Kannattaa viedä osaksi projektisuunnitelmaa ?
@@ -51,9 +58,9 @@ Muita ideoita toiminnallisuuteen olisi esim. jokaiselle omat tilit joille voisi 
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
-## Service and customers
+## 2 Service and customers
 
-### Stakeholders
+### 2.1 Stakeholders
 
 https://en.wikipedia.org/wiki/Stakeholder_analysis
 
@@ -70,14 +77,14 @@ Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuo
   * Bad Man, kiusantekijä
   * Snake Consulting Oy, kilpailija
  
-## Stakeholder map
+### 2.2 Stakeholder map
 
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
   * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
 
-## General Customer Journey
+### 2.3 General Customer Journey
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
@@ -86,7 +93,7 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
   *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
-## Customer Profiles
+### 2.4 Customer Profiles
 
   * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
   * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
@@ -95,11 +102,11 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   * Asiakas 5, 
   * Asiakas 6
 
-## Customer Journey Maps
+### 2.5 Customer Journey Maps
 
   * Tarkennetaan kuvausta  ?
 
-## Service Domain areas
+### 2.6 Service Domain areas
 
 **Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa ja onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?**
 
@@ -114,27 +121,27 @@ ohjelmiston osa-alueita/lohkoja?
   * Autentikointi ?
   * Laskutus ?
 
-## Features
+## 3 Features
 
   * Kirjataan tärkeimmät ominaisuudet
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Feature 1
+### 3.1 Feature 1
 
   * Pystytään tarkastelemaan lääkkeiden tietoja tietokannasta
   * Tietokanta ja siihen helposti käsiksi pääsy
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Feature 2
+### 3.2 Feature 2
 
   * Lääkkeen tunnistus
   * Pelkkä muoto ei riitä -> muoto voi muuttua ja olla samankaltainen eri lääkkeillä. Antotapa osana tunnistusta, lääkeainekohtainen annostelutapa ei muutu
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Feature 3
+### 3.3 Feature 3
 
   * Tietokanta
   * Suomalaisessa tietokannassa kaikki Suomen markkinoille sallitut lääkkee. 
@@ -144,7 +151,7 @@ Harvinaisimmat lääkkeet pois
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Feature 4
+### 3.3 Feature 4
 
   * Lääkkeiden luokittelua
   * Särkylääkkeet, antibiootit, reumalääkkeet, sydänsairauslääkkeet jne. Yleisimmin käytetyt lääkkeet.
@@ -153,7 +160,7 @@ Infuusiolääkkeet pois -> ehkä myöhemmin nämä. Suomen lääkekulutuksen muk
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Feature 5
+### 3.4 Feature 5
 
   * Opiskelutapa
   * Tenttiin valmistautuminen, yleinen opiskelu (harjoitustentti?), lääkelaskut, sovelluksessa oppimistavoitteita. Oppimisen näkökulmasta lääkeaineen tunnistaminen ja lääkelaskut yhtä tärkeitä, mutta Tunnistaminen kuitenkin ensin (Lääkeaine, vahvuus, annoskoko, kuinka usein annoksia, sivuoireita).
@@ -161,7 +168,7 @@ Infuusiolääkkeet pois -> ehkä myöhemmin nämä. Suomen lääkekulutuksen muk
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Feature 6
+### 3.5 Feature 6
 
   * Rajaus opintojakson aiheen mukaan
   * Mahdollisuus laajentaa aihealuetta käyttäjän kokemuksen mukaan.
@@ -170,7 +177,7 @@ Opettajalle managerointioikeus?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Feature 7
+### 3.6 Feature 7
 
   * Sovellukseen rekisteröinti (käyttäjätilit).
   * Opettajille mahdollisuus tarkastella opiskelijoiden käyttäjätilejä
@@ -178,33 +185,36 @@ Opettajalle managerointioikeus?
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
-## Use case
 
-### Most important use cases as image
+## 4 Use case
+
+### 4.1 Most important use cases as image
 
 ![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
-### Use case 1
+### 4.2 Use case 1
 
    * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Use case 2
+### 4.3 Use case 2
 
    * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Use case 3
+### 4.4 Use case 3
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Use case 4
+### 4.5 Use case 4
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-## Risks
+## 5. Risks & requirements
+
+### 5.1 Risk management plan
 
    * [Risk management plan](https://github.com/jannehakala/catastrophic_games/wiki/risk-management-plan)
 
-## Functional Requirements
+### 5.2 Functional Requirements
 
   * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
@@ -216,7 +226,7 @@ Opettajalle managerointioikeus?
 
 * P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
 
-## Identified Functional Requirements
+### 5.3 Identified Functional Requirements
 
 | Requirement ID | Description | Type | Responsibility | Severity | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -226,7 +236,7 @@ Opettajalle managerointioikeus?
 
 * P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
 
-## Identified Non-Functional Requirements
+### 5.4 Identified Non-Functional Requirements
 
   * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
@@ -238,22 +248,22 @@ Opettajalle managerointioikeus?
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-### Usability
+### 5.5 Usability
 
   * Mitä on otettava huomioon ?
   * Asiakkaan toiveet ?
   * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
 
-# User interface prototype
+## 6 User interface prototype
 
 
-### Prototype introduction
+### 6.1 Prototype introduction
 
    * Linkit prototyyppi ympäristöön
    * Tarvittavat tiedot prototyypin tarkasteluun
 
 
-## Service/software architecture
+### 6.2 Service/software architecture
 
   * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
   * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
@@ -266,7 +276,7 @@ Opettajalle managerointioikeus?
 
 
 
-### Class proposal
+### 6.3 Class proposal
 
   * Yleensä osa tarkempaa suunnittelua
   * Voidaan viitata linkeillä...
@@ -275,19 +285,19 @@ Opettajalle managerointioikeus?
 
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
-### Class Diagram
+### 6.4 Class Diagram
 
   * Ainoastaan karkea kuvaus tarpeen ?
 
 ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
 
-### Sequence Diagram
+### 6.5 Sequence Diagram
 
   * Sekvenssikuvalla on aika kätevä esittää muutakin
 
 ![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
 
-### Deployment diagram
+### 6.6 Deployment diagram
 
   * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
   * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
@@ -296,19 +306,18 @@ Opettajalle managerointioikeus?
 ![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 
-## Pre-testing plan based on risks
+## 7 Pre-testing plan based on risks
 
-### Identified risks and test targets
+### 7.1 Identified risks and test targets
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
 
 
-##  Publicationplan and prioritization
+## 8  Publication plan and prioritization
 
 Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
 Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
-
 
 Toiminnallisuudet ja toteuttamisjärjestys
 
@@ -316,24 +325,7 @@ Toiminnallisuudet ja toteuttamisjärjestys
   * Ominaisuus 3 - Huhtikuu 2019
   * Ominaisuus 5 - Toukokuu 2019
   * Ominaisuus 2 - Syyskuu 2019
-  *     
 
-
-### Prioritization
-
+### 8.1 Prioritization
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Standards and sources
-
-  * ISTQB
-  * IPMA
-  * etc..
-
-
-
-# Sources
-
-
-  * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
