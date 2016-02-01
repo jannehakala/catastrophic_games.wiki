@@ -179,10 +179,9 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ### 2.6 Service Domain areas
 
+The client wants the product to work on as many environments as possible. The product should work at least on the most popular internet browsers, and mobile support is important as well. The client gave somewhat free will to implement the product in the way as the project team sees the best.
+
 **Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa ja onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?**
-
-
-Asiakas haluaa että peli toimisi mahdollisimman monessa ympäristössä, mutta mieluiten vähimmillään selaimella. Myös mobiili liittymä olisi tärkeä.  Asiakas myös antoi melko vapaat kädet projektiryhmälle toteuttaa työ parhaaksi näkemilleen selaimille.
 
 ohjelmiston osa-alueita/lohkoja?
 
