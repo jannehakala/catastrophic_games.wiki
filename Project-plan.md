@@ -106,6 +106,7 @@ Projektin tuotos luovutetaan asiakkaalle 25.4.2016. Projekti päättyy arvioinni
 ## 6.5 Project final report
 
 Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä.
-Liitteet
+
+## Liitteet
 Projektisuunnitelmaa täydentävät suunnitelmat esitetään liitteenä.
 
