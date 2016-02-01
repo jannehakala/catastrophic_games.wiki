@@ -28,9 +28,21 @@ Document owners, individuals given permission to use the document
 
 [2.2 Stakeholder map](requirements-specification#22-stakeholder-map)
 
-[1 Preface](requirements-specification#1-preface)
+[2.3 General Customer Journey](requirements-specification#22-general-customer-journey)
 
-[1 Preface](requirements-specification#1-preface)
+[2.4 Customer Profiles](requirements-specification#24-customer-profiles)
+
+[3 Features](requirements-specification#3-features)
+
+[4 Use cases](requirements-specification#4-use-cases)
+
+[5 Risks & requirements](requirements-specification#5-risks-&-requirements)
+
+[6 User interface prototype](requirements-specification#6-user-interface-prototype)
+
+[7 Pre-testing plan based on risks](requirements-specification#7-pre-testing-plan-based-on-risks)
+
+[8 Publication plan and prioritization](requirements-specification#8-publication-plan-and-prioritization)
 
 ## 1 Preface
 
@@ -217,7 +229,7 @@ Opettajalle managerointioikeus?
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-## 5. Risks & requirements
+## 5 Risks & requirements
 
 ### 5.1 Risk management plan
 
