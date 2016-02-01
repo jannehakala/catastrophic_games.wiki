@@ -12,7 +12,7 @@ Document owners, individuals given permission to use the document
 
 ## Content
 
-[1 Preface](#preface)
+[1 Preface](https://github.com/jannehakala/catastrophic_games/wiki/Requirements-specification#1-preface)
 
 ## 1 Preface
 
