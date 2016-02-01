@@ -56,11 +56,11 @@ Document owners, individuals given permission to use the document
 
 [4.2 Use case 1](requirements-specification#42-use-case-1)
 
-[4.3 Use case 2](requirements-specification#42-use-case-2)
+[4.3 Use case 2](requirements-specification#43-use-case-2)
 
-[4.4 Use case 3](requirements-specification#42-use-case-3)
+[4.4 Use case 3](requirements-specification#44-use-case-3)
 
-[4.5 Use case 4](requirements-specification#42-use-case-4)
+[4.5 Use case 4](requirements-specification#45-use-case-4)
 
 [5 Risks & requirements](requirements-specification#5-risks-&-requirements)
 
