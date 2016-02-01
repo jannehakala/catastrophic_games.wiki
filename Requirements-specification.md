@@ -229,11 +229,11 @@ Opettajalle managerointioikeus?
 
 | Requirement ID | Description | Type | Responsibility | Severity | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|IFR001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|IFR002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|IFR003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|IFR001| The user can register to the service | Functional | Everyone | P1 |
+|IFR002| The user can change their account password if needed | Functional |  Everyone | P3 |
+|IFR003| | | | |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
 
 
 ## Identified Non-Functional Requirements
