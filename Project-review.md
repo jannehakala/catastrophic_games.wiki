@@ -55,3 +55,38 @@ Next steps
 
 Problems
 * -
+
+## 27.1.2016
+
+Done
+* Meeting with client (questions)
+* Define requirements for the game
+
+Doing now
+* Translating documents
+* Writing requirements specification
+
+Next steps
+* Gantt-diagram
+* Writing documents
+* Design game idea
+
+Problems
+* -
+
+## 1.2.2016
+
+Done
+* 
+* 
+
+Doing now
+* 
+* 
+
+Next steps
+* 
+* 
+
+Problems
+* -
