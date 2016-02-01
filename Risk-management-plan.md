@@ -5,7 +5,7 @@
 | RIS03 | Client meeting can't be arranged | Client's needs will be unclear -> insufficient end result | V2 | Group leader and Narsu/Matti | Contact Narsu/Matti/client |
 | RIS04 | Heroku-service won't work on a necessary level | End users might suffer | V5 | Narsu | Contact Narsu |
 | RIS05 | Estimated workloads are surpassed greatly | Project will be delayed | V3 | Whole group | Prioritizing, increasing resources, on severe cases trimming out features |
-| RIS06 | Computers in the workspace break | Project might be delayed | V4 | IT-tuki | Contact IT support, continue working at home |
+| RIS06 | Computers in the workspace break | Project might be delayed | V4 | IT support | Contact IT support, continue working at home |
 | RIS07 | | | | |
 | RIS08 | | | | |
 | RIS09 | | | | |
