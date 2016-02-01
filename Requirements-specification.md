@@ -22,13 +22,13 @@ Document owners, individuals given permission to use the document
 
 [1.4 Schedule](requirements-specification#14-schedule)
 
-[2 Service and customers](requirements-specification#1-service-and-customers)
+[2 Service and customers](requirements-specification#2-service-and-customers)
 
 [2.1 Stakeholders](requirements-specification#21-stakeholders)
 
 [2.2 Stakeholder map](requirements-specification#22-stakeholder-map)
 
-[2.3 General Customer Journey](requirements-specification#22-general-customer-journey)
+[2.3 General Customer Journey](requirements-specification#23-general-customer-journey)
 
 [2.4 Customer Profiles](requirements-specification#24-customer-profiles)
 
@@ -40,15 +40,15 @@ Document owners, individuals given permission to use the document
 
 [3.1 Feature 1](requirements-specification#31-feature-1)
 
-[3.2 Feature 2](requirements-specification#31-feature-2)
+[3.2 Feature 2](requirements-specification#32-feature-2)
 
-[3.3 Feature 3](requirements-specification#31-feature-3)
+[3.3 Feature 3](requirements-specification#33-feature-3)
 
-[3.4 Feature 4](requirements-specification#31-feature-4)
+[3.4 Feature 4](requirements-specification#34-feature-4)
 
-[3.5 Feature 5](requirements-specification#31-feature-5)
+[3.5 Feature 5](requirements-specification#35-feature-5)
 
-[3.6 Feature 6](requirements-specification#31-feature-6)
+[3.6 Feature 6](requirements-specification#36-feature-6)
 
 [4 Use cases](requirements-specification#4-use-cases)
 
