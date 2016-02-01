@@ -62,7 +62,7 @@ Document owners, individuals given permission to use the document
 
 [4.5 Use case 4](requirements-specification#45-use-case-4)
 
-[5 Risks & requirements](requirements-specification#5-risks-&-requirements)
+[5 Risks & requirements](requirements-specification#5-risks--requirements)
 
 [5.1 Risk management plan](requirements-specification#51-risk-management-plan)
 
