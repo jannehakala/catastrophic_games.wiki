@@ -12,10 +12,9 @@ Document owners, individuals given permission to use the document
 
 ## Content
 
-Sisällysluettelo ?
+[1 Preface](#preface)
 
-
-## Preface
+## 1 Preface
 
   * Mikä on tämän dokumentin tehtävä? 
   * Mihin se liittyy ? 
