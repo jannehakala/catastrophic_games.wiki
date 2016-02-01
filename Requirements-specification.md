@@ -105,9 +105,7 @@ Document owners, individuals given permissions to the document.
 
 ### 1.1 Description
 
-Asiakas haluaa että pelissä olisi sekä lääkkeiden tunnistus että lääkelaskut. Peliä pitäisi pystyä käyttämään niin yleiseen opiskeluun kuin esimerkiksi tenttiin lukemiseen. Pelissä voisi siis olla esim vaikka harjoitustentti mahdollisuus. Asiakkaat myös toivoivat että sovelluksessa olisi tiettyjä oppimistavoitteita esim pistemäärien hankkimis muodossa.
-Lisäksi asiakas haluaa että ohjelmassa on mukana mm. vaikuttavan aineen etsiminen etiketistä. Kun pelaaja löytää vaikuttavan aineen sovellus ehdottaa hänelle saman vaikuttavan aineen muita lääkkeitä. Pelaaja myös pystyisi tarkastelemaan muiden samaa vaikuttavaa ainetta sisältävien lääkkeiden vaikuttavia aineita.  Etiketistä pelaajan pitäisi löytää vain vaikuttavan aineen nimi ja vahvuus plus lisänä voisi olla vaikuttavan aineen vaikutus.
-Muita ideoita toiminnallisuuteen olisi esim. jokaiselle omat tilit joille voisi kerryttää pisteitä tms.
+The client wants the product to have both pharmaceutical arithmetics and medicine identification. The product should be able to be used in everyday studies as well as practising for exercises. The product should have, for example, quizzes or practise exams. Medicine identification should comprehend proper medicine dosage, side effects and how the medicine effects, as in for which symptoms it is given. An user should be able to register and view their profile where their success with the quizzes and practise exams should be visible. Their profile should also have options to edit their information or change password or email.
 
 ### 1.2 Client
 
