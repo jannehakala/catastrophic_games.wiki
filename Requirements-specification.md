@@ -10,23 +10,23 @@ Secret/public(?)
 
 Document owners, individuals given permission to use the document
 
-## Content
+## Table of contents
 
 [1 Preface](requirements-specification#1-preface)
 
 [1.1 Description](requirements-specification#11-description)
 
-[1 Preface](requirements-specification#1-preface)
+[1.2 Client](requirements-specification#12-client)
 
-[1 Preface](requirements-specification#1-preface)
+[1.3 Deliverer](requirements-specification#13-deliverer)
 
-[1 Preface](requirements-specification#1-preface)
+[1.4 Schedule](requirements-specification#14-schedule)
 
-[1 Preface](requirements-specification#1-preface)
+[2 Service and customers](requirements-specification#1-service-and-customers)
 
-[1 Preface](requirements-specification#1-preface)
+[2.1 Stakeholders](requirements-specification#21-stakeholders)
 
-[1 Preface](requirements-specification#1-preface)
+[2.2 Stakeholder map](requirements-specification#22-stakeholder-map)
 
 [1 Preface](requirements-specification#1-preface)
 
