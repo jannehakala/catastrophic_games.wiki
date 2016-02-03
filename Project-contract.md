@@ -38,20 +38,13 @@ IT has a responsibility to provide environment for the Project, computer equipme
 
 ##3.3 Group
 
-The Group's task is to accomplish the Project within the terms of project plan and applying the changes agreed in the Management Team. Additionally each member of the Group has a responsibility to participate on the IT's organized guidance for the Project.
+The Group's task is to accomplish the Project within the terms of the project plan and applying the changes agreed in the Management Team. Additionally each member of the Group has a responsibility to participate on the IT's organized guidance for the Project.
 
 #4 Parties permissions in contract 
 
 ##4.1 Client
 
-
-Toimeksiantaja saa kaikki oikeudet sisältäen muuntelu- ja edelleenluovutusoikeudet 
-
-Projektin projektisuunnitelmassa määriteltyihin tuloksiin mukaan lukien omistusoikeuden 
-
-Ryhmän Toimeksiantajalle Projektin tuloksina luovuttamiin raportteihin, muihin 
-
-dokumentteihin ja aineistoihin, ellei erikseen toisin sovita.
+Unless otherwise agreed, the Client will have all the rights including modification - and forwarding rights, the results defined in the project plan and as a result the ownership to those and Group's documents and reports declared as results of the Project. 
 
 ##4.2 IT
 
