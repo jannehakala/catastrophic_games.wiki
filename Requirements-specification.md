@@ -114,8 +114,8 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 
 ### 1.3 Deliverer
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * JAMK ICT students
+  
 
 ### 1.4 Schedule
 
