@@ -53,6 +53,8 @@ koulutusta projektin tavoitteiden saavuttamiseksi. Yrityksen velvollisuutena on 
 
 maksaa sille kuuluvat maksut erillisen sopimuksen mukaisesti.
 
+##3.2 IT
+
 IT:n velvollisuutena on tarjota Projektille työtila, olemassa olevia tietokonelaitteita, 
 
 ohjelmistoja sekä muita Projektia varten varattuja välineitä ja tarvikkeita. IT tarjoaa myös 
@@ -63,6 +65,8 @@ Jos Projekti kuuluu IT:n opetusohjelmaan ja sillä on IT:n näkökulmasta opetuk
 
 tavoitteet, niin IT ei vastaa Projektin sisällöllisistä tavoitteista eikä niiden saavuttamisesta.
 
+##3.3 Group
+
 Ryhmän tehtävänä on toteuttaa Projekti projektisuunnitelman ja siihen myöhemmin 
 
 johtoryhmässä tehtyjen tarkennusten ja sovittujen mahdollisten muutosten mukaisesti. 
@@ -71,7 +75,7 @@ Lisäksi kunkin ryhmän jäsenen velvollisuus on osallistua IT:n järjestämää
 
 tukevaan koulutukseen.
 
-#4 SIDES PERMISSIONS IN AGREEMENT 
+#4 Parties permissions in contract 
 
 ##4.1 Client
 
@@ -84,11 +88,15 @@ Ryhmän Toimeksiantajalle Projektin tuloksina luovuttamiin raportteihin, muihin
 
 dokumentteihin ja aineistoihin, ellei erikseen toisin sovita.
 
+##4.2 IT
+
 IT on oikeus käyttää projektin tuotoksia rajoitetusti opetustarkoituksiin. Yrityksellä on 
 
 kuitenkin halutessaan oikeus ennen sopimuksen päättymistä tarkastaa ja rajata IT:lle 
 
 jäävä materiaali. IT:llä on oikeus käyttää Projektia referenssinään.
+
+##4.3 Group
 
 Ryhmään kuuluvalla opiskelijalla on oikeus halutessaan käyttää Projektia referenssinään. 
 
@@ -110,7 +118,7 @@ kohtuullisen korvauksen; tämä korvaus sovitaan erikseen Ryhmän ja Toimeksiant
 
 kesken tehtävällä kirjallisella sopimuksella. 
 
-# 6 RIGHT'S FOR  MATERIAL 
+# 6 Material's rights
 
 Projektin materiaalin ja aineiston omistus-, tekijän- ja muut oikeudet siirtyvät 
 
@@ -122,24 +130,24 @@ Projektia varten hankitut laitteet, ohjelmistot ja muut välineet saa haltuunsa 
 
 joka on hankinnan tehnyt.
 
-# 7 PAYMENTS AND PAYMENT TIMETABLES
+# 7 Payments AND Payment Timetables
 
 Maksut ja niiden aikataulu sovitaan erikseen. 
 
-# 8 MAKING CHANGES TO AGREEMENT
+# 8 Making Changes To Contract
 
 Tätä Sopimusta voidaan muuttaa vain kirjallisella sopimuksella, joka on Sopimuksen 
 
 kaikkien osapuolten allekirjoitettava. 
 
-# 9 REPORTAGE
+# 9 Reporting
 
 Ryhmä raportoi projektisuunnitelman mukaisesti Projektin edistymisestä Projektin 
 
 johtoryhmälle.
 
 
-# 10 PROJECT'S MANAGEMENT AND MISSION
+# 10 Project's management and mission
 
 Projektin johtoryhmän kokoonpano määritellään erikseen. Johtoryhmä valvoo, hyväksyy 
 
