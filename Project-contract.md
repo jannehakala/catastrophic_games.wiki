@@ -38,13 +38,7 @@ IT has a responsibility to provide environment for the Project, computer equipme
 
 ##3.3 Group
 
-Ryhmän tehtävänä on toteuttaa Projekti projektisuunnitelman ja siihen myöhemmin 
-
-johtoryhmässä tehtyjen tarkennusten ja sovittujen mahdollisten muutosten mukaisesti. 
-
-Lisäksi kunkin ryhmän jäsenen velvollisuus on osallistua IT:n järjestämään Projektia 
-
-tukevaan koulutukseen.
+The Group's task is to accomplish the Project within the terms of project plan and applying the changes agreed in the Management Team. Additionally each member of the Group has a responsibility to participate on the IT's organized guidance for the Project.
 
 #4 Parties permissions in contract 
 
