@@ -44,9 +44,24 @@ Johtoryhmän muodostavat ohjaajat Rintämäki Marko, Mieskolainen Matti, toimeks
 
 ## 3.1 Partition and phasing
 
+Projekti on jaettu vaiheisiin seuraavasti:
+
+### Käynnistys
+Käynnistysvaiheessa muodostetaan toimiva projektiryhmä. Projektiryhmä luo projektilleen github repositorion, johon lopputuotteen lähdekoodit sekä dokumentaatio tallennetaan.
+
+### Suunnittelu
+Suunniteluvaiheessa tutustutaan tehtävänantoon sekä tehdään taustatutkimusta. Asiakasta haastatellaan ja haastattelun pohjalta luodaan vaatimusmäärittely. Muita luotavia dokumentteja ovat projektisuunnitelma, riskienhallintasuunnitelma, viestintäsuunnitelma ja projektisopimus.
+
+### Tuotanto
+Tuotantovaiheessa aloitetaan ohjelman teko vaatimusmäärittelyn pohjalta. Testausta suoritetaan koko tuotantovaiheen ajan. Vaatimusmäärittelyä voidaan päivittää asiakashaastattelujen ja testitulosten mukaan.
+
+### Käyttöönotto
+Käyttöönottovaiheessa suoritetaan viimeiset testaukset ja korjaukset. Vaiheen aikana luodaan loppudokumentaatio sekä mahdolliset lopputuotteen käyttöohjeet. Lopputuote esitellään lopetustilaisuudessa ja luovutetaan asiakkaan käytettäväksi.
+
+### Lopetus
+Puretaan projektiryhmä.
 
 # 4. Quality assurance
-
 
 ## 4.1 Acceptance procedure of mid-term and end results
 
