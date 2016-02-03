@@ -48,15 +48,11 @@ Unless otherwise agreed, the Client will have all the rights including modificat
 
 ##4.2 IT
 
-IT has a right to use limitedly Project's output as teaching purpose. However the Client has right to define and check the material that will be handed over to IT before ending the contract. IT has a right to use Project as reference. 
+IT has a right to use limitedly Project's output as teaching purpose. However the Client has a right to define and check the material that will be handed over to IT before ending the contract. IT has a right to use the Project as a reference. 
 
 ##4.3 Group
 
-Ryhmään kuuluvalla opiskelijalla on oikeus halutessaan käyttää Projektia referenssinään. 
-
-Kussakin Projektissa sovitaan erikseen, millä tavoin opiskelija voi hyödyntää projektissa 
-
-tekemiään tuotoksia omissa projekteissaan.
+Student who belongs to the Group has a right to use the Project as a reference. There will be in each Project defined how the Student can benefit Project's yield in its own project's.
 
 # 5 Intangible rights
 
