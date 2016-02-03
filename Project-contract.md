@@ -104,7 +104,7 @@ Kussakin Projektissa sovitaan erikseen, millä tavoin opiskelija voi hyödyntä�
 
 tekemiään tuotoksia omissa projekteissaan.
 
-# 5 INTANGIBLE RIGHTS
+# 5 Intangible rights
 
 Projektissa mahdollisesti syntyvät keksinnöt, tekijänoikeuden suojaamat teokset tai 
 
@@ -130,11 +130,11 @@ Projektia varten hankitut laitteet, ohjelmistot ja muut välineet saa haltuunsa 
 
 joka on hankinnan tehnyt.
 
-# 7 Payments AND Payment Timetables
+# 7 Payments and payment timetables
 
 Maksut ja niiden aikataulu sovitaan erikseen. 
 
-# 8 Making Changes To Contract
+# 8 Making changes to Contract
 
 Tätä Sopimusta voidaan muuttaa vain kirjallisella sopimuksella, joka on Sopimuksen 
 
@@ -175,14 +175,14 @@ on paikalla. Sopimuksen osapuolien edustajilla on oikeus kutsua johtoryhmän
 
 kokoukseen kuultavaksi asiantuntijoita.
 
-# 11 QUARANTEE AND SUPPORT
+# 11 Quarentee and support
 IT ja Ryhmä eivät anna tuloksille takuuta eivätkä sitoudu millään tavalla ylläpitämään 
 
 tuloksia, ellei niistä erikseen sovita. Sen sijaan Projektin aikana tuloksissa havaitut virheet 
 
 korjataan, mikäli Projektille määritellyt resurssit sen sallivat.
 
-# 12 DAMAGES, RESPONSIBILITY LINES AND DISAGREEMENTS
+# 12 Damages, Responsibility lines and disagreements
 
 Projektin tulosten käyttö tapahtuu Toimeksiantajan vastuulla. Sopimuksen osapuolet 
 
@@ -196,7 +196,7 @@ Mikäli näin ei päästä ratkaisuun, Sopimusta koskevat ristiriitaisuudet käs
 
 Jyväskylän/ käräjäoikeudessa.
 
-# 13 CONFIDENTIALITY AND SECRECY
+# 13 Confidentiality and secrecy
 
 Sopimuksen osapuolet sitoutuvat pitämään salassa luottamukselliset tiedot siten, kuin 
 
@@ -206,7 +206,7 @@ Sopimuksen osapuolet pitävät huolta siitä, että heidän työntekijänsä sek
 
 alihankkijansa tai yhteistyökumppaninsa pitävät salassa luottamukselliset tiedot.
 
-# 14 STATEMENT
+# 14 Statement output
 
 Toimeksiantajalla ja IT:n henkilöstöllä ei ole oikeutta Projektin aikana eikä sen jälkeen 
 
@@ -219,7 +219,7 @@ opintojakson arvioinnin yhteydessä opintosuoritusrekisteriin kirjattava opiskel
 henkilökohtainen arvosana.
 
 
-# 15 HIRING AND RECOMPENSING
+# 15 Hiring and recompensing
 Toimeksiantaja sitoutuu siihen, että se ei palkkaa Ryhmään kuuluvia henkilöitä 
 
 palvelukseensa Projektiin liittyviin työtehtäviin Sopimuksen voimassaoloaikana. 
@@ -232,7 +232,7 @@ Ryhmän jäseniä haluamallaan tavalla. Projektin aikana tavanomaisen vieraanvar
 
 suhteen ei ole rajoituksia.
 
-# 16 AGREEMENT'S MOVING
+# 16 Contract's transfer
 
 Sopimusta ei saa siirtää ilman Sopimuksen muiden osapuolten etukäteen antamaa 
 
