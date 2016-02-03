@@ -109,7 +109,7 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 
 ### 1.2 Client
 
-  * Tilaajat: Niilo Kuokkanen, Eila Joku
+  * Tilaajat: Niilo Kuokkanen, Eila Rahunen
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### 1.3 Deliverer
