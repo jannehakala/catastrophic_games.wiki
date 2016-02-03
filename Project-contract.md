@@ -1,6 +1,14 @@
 
 [Alkuperäinen lähde](https://drive.google.com/open?id=0B-hPgXTXfK9ENkJjRFFDa2N1NVU)
 
+
+Janne 1-4
+Teemu 5-10
+Vesa 11-14
+Samuli 15-18
+ 
+
+
 SOPIMUS OPISKELIJAPROJEKTIYHTEISTYÖSTÄ
 
 #1 AGREEMENT'S SIDES
