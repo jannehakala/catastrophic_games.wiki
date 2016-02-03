@@ -23,11 +23,7 @@ contractual obligations on its own behalf (in case making separate contract).
 
 #2 Contract's target
 
-Sopimuksella sovitaan IT:n ohjelmistonkehitysprojekteista (jäljempänä Projekti), joissa on 
-
-mukana opiskelijoita. Kunkin projektin tavoitteet määritellään erillisessä 
-
-projektisuunnitelmassa.
+With this contract is agreed IT's program development projects (later Project), which students takes part. Each project's goals are defined in a separated Project plan. 
 
 #3 Parties responsibilities in contract
 
