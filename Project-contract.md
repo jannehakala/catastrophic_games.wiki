@@ -33,15 +33,8 @@ Company's obligation with IT and Group is to specify Project plan concerning par
 
 ##3.2 IT
 
-IT:n velvollisuutena on tarjota Projektille työtila, olemassa olevia tietokonelaitteita, 
 
-ohjelmistoja sekä muita Projektia varten varattuja välineitä ja tarvikkeita. IT tarjoaa myös 
-
-Ryhmälle projektiprosessin läpivientiä tukevaa ohjausta ja koulutusta Projektin aikana. 
-
-Jos Projekti kuuluu IT:n opetusohjelmaan ja sillä on IT:n näkökulmasta opetukselliset 
-
-tavoitteet, niin IT ei vastaa Projektin sisällöllisistä tavoitteista eikä niiden saavuttamisesta.
+IT has a responsibility to provide environment for the Project, computer equipment, software as well as other tools and supplies for the Project. IT also provides supportive guidance and training for Group throughout the Project. If Project is part of the IT's curriculum and if it has objectives of teaching from the scope of IT, IT is not responsible for Project's content objectives and therefore gaining to accomplish them. 
 
 ##3.3 Group
 
