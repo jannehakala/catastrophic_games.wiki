@@ -39,8 +39,6 @@ Projektiryhmän jäsenet on esitelty projektiwikin sivulla [ryhmän jäsenet](ht
 
 Johtoryhmän muodostavat ohjaajat Rintämäki Marko, Mieskolainen Matti, toimeksiantajan edustajat sekä kunkin projektiryhmän johtajat. Johtoryhmän kokouksiin voidaan kutsua myös muita henkilöitä kuten eri alojen asiantuntijoita.
 
-### Support group
-
 
 ## 2.2 Responsibilities and decision making process
 
@@ -49,8 +47,10 @@ Johtoryhmän muodostavat ohjaajat Rintämäki Marko, Mieskolainen Matti, toimeks
 
 ## 3.1 Partition and phasing
 
+Projekti on vaiheistettu neljään etappiin sekä 15 sprint-jaksoon. Etapeilla on tietyt vaatimukset jotka täytyy täyttää etapin hyväksyttävään suoritukseen. Jokaisen sprintin jälkeen tarkastellaan, mitkä tehtävät tuli suoritettua ja mitkä jatkuvat seuraavaan sprinttiin.
 
 # 4. Quality assurance
+
 
 ## 4.1 Acceptance procedure of mid-term and end results
 
@@ -85,28 +85,30 @@ Projektin tukena on seuraavat suunnitelmat:
 
 [Risk management plan](https://github.com/jannehakala/catastrophic_games/wiki/Risks)
 
-##4.7 Plan inspection and update points
+## 4.7 Plan update and inspection dates
 
-## 4.8 Project termination criteria
 
-# 5. Communication and project progression monitoring (Communication plan)
+# 5. Communication and project progress monitoring (Communication plan)
+
+[See communication plan](https://github.com/jannehakala/catastrophic_games/wiki/Communication-plan)
 
 # 6. Project conclusion
 
 ## 6.1 Transfer of end product, deployment
 
+Lopputuote on valmistuttuaan käytettävissä verkon kautta eikä vaadi asiakkaalta asennustoimenpiteitä. Käyttöohjeet ja loppudokumentaatio löytyy projektin wiki-sivuilta. 
+
 ## 6.2 Capturing, archiving and preservation of material produced by the project
+Kaikki projektin tuottama materiaali on tallennettuna projektin github repositorioon.
 
 ## 6.3 Official conclusion of the project
 
 Projektin tuotos luovutetaan asiakkaalle 25.4.2016. Projekti päättyy arvioinnin ja palautteen jälkeen 27-28.4.2016.
 
 ## 6.4 Conclusion event
+Projektin päätöstilaisuus on 25.4.2016 projektin tuotoksen luovutuksen yhteydessä. Tähän osallistuvat koko projektiryhmä, asiakkaan edustaja sekä johtoryhmä. 
 
 ## 6.5 Project final report
-
 Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä.
 
-## Liitteet
-Projektisuunnitelmaa täydentävät suunnitelmat esitetään liitteenä.
 
