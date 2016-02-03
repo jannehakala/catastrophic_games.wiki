@@ -13,9 +13,9 @@ Samuli 15-18
  
 
 
-SOPIMUS OPISKELIJAPROJEKTIYHTEISTYÖSTÄ
+Contract of student project collaboration 
 
-#1 AGREEMENT'S SIDES
+#1 Contract's parties
 
 Tämä projektisopimus (jäljempänä Sopimus) on tehty X Oy:n (jäljempänä 
 
@@ -27,7 +27,7 @@ sopimuksen velvoitteiden täyttämisestä omasta puolestaan (tehdään tarvittae
 
 erillinen sopimus). 
 
-#2 AGREEMENT'S TARGET
+#2 Contract's target
 
 Sopimuksella sovitaan IT:n ohjelmistonkehitysprojekteista (jäljempänä Projekti), joissa on 
 
@@ -35,9 +35,9 @@ mukana opiskelijoita. Kunkin projektin tavoitteet määritellään erillisessä
 
 projektisuunnitelmassa.
 
-#3 SIDES RESPONSIBILITIES IN AGREEMENT
+#3 Parties responsibilities in contract
 
-##3.1 Customer
+##3.1 Client
 
 Yrityksen velvollisuutena on tarkentaa yhdessä IT:n ja Ryhmän kanssa 
 
@@ -73,7 +73,7 @@ tukevaan koulutukseen.
 
 #4 SIDES PERMISSIONS IN AGREEMENT 
 
-##4.1 customer
+##4.1 Client
 
 
 Toimeksiantaja saa kaikki oikeudet sisältäen muuntelu- ja edelleenluovutusoikeudet 
