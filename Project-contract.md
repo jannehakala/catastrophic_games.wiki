@@ -13,7 +13,7 @@ Samuli 15-18
  
 
 
-Contract of student project collaboration 
+#Contract of student project collaboration 
 
 #1 Contract's parties
 
