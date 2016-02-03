@@ -59,7 +59,7 @@ will provide adequate compensation to the group members for inventions related t
 This compensation will be agreed on separately with a written contract between the project group and
 the client.
 
-# 6 Material's rights
+# 6 Material rights
 All rights to the material of the project will be transferred to the client as mentioned in section 4
 when the project is concluded and the client has carried out all payments agreed on a separate
 document. Hardware, software and other tools are handed to the party which purchased them.
