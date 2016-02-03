@@ -133,10 +133,6 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 
 ### 2.1 Stakeholders
 
-https://en.wikipedia.org/wiki/Stakeholder_analysis
-
-Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
-
   * Employer1, Niilo Kuokkanen
   * Employer2, Eila Rahunen
   * financier, JAMK
