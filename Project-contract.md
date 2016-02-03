@@ -68,7 +68,7 @@ document. Hardware, software and other tools are handed to the party which purch
 Payments and their schedules will be agreed on separately.
 
 # 8 Altering the contract
-This contract can only be altered by a written contract, which is signed by all parties.
+This contract can only be altered by a written agreement, which is signed by all parties.
 
 # 9 Reporting
 The team reports about the projects progress to the management team as is agreed in the 
