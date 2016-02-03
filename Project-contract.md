@@ -182,7 +182,7 @@ tuloksia, ellei niistä erikseen sovita. Sen sijaan Projektin aikana tuloksissa 
 
 korjataan, mikäli Projektille määritellyt resurssit sen sallivat.
 
-# 12 Damages, Responsibility lines and disagreements
+# 12 Damages, responsibility lines and disagreements
 
 Projektin tulosten käyttö tapahtuu Toimeksiantajan vastuulla. Sopimuksen osapuolet 
 
@@ -238,7 +238,7 @@ Sopimusta ei saa siirtää ilman Sopimuksen muiden osapuolten etukäteen antamaa
 
 kirjallista lupaa.
 
-# 17 AGREEMENT'S ENDING
+# 17 Contract's closing
 
 Sopimus päättyy, kun projektisuunnitelmassa kuvattu projektitehtävä on johtoryhmän 
 
@@ -252,7 +252,7 @@ osapuolille synny vahingonkorvausvelvollisuutta toisilleen eikä aiheutuneiden
 
 kustannusten takaisinmaksuvelvollisuutta.
 
-# 18 SIGNATURE AND DATE
+# 18 Signature and date
 
 Tämä Sopimus tulee voimaan, kun kaikki Sopimuksen osapuolet ovat sen 
 
