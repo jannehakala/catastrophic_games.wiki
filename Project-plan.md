@@ -39,22 +39,23 @@ The members of the executive committee are Rintamäki Marko, Mieskolainen Matti,
 
 ## 3.1 Partition and phasing
 
-Projekti on jaettu vaiheisiin seuraavasti:
+The project is divided in stages as follows:
 
-### Käynnistys
-Käynnistysvaiheessa muodostetaan toimiva projektiryhmä. Projektiryhmä luo projektilleen github repositorion, johon lopputuotteen lähdekoodit sekä dokumentaatio tallennetaan.
 
-### Suunnittelu
-Suunniteluvaiheessa tutustutaan tehtävänantoon sekä tehdään taustatutkimusta. Asiakasta haastatellaan ja haastattelun pohjalta luodaan vaatimusmäärittely. Muita luotavia dokumentteja ovat projektisuunnitelma, riskienhallintasuunnitelma, viestintäsuunnitelma ja projektisopimus.
+### Founding
+Establish a working group. The group creates a github repository, which will contain the source codes and documentation of the project.
 
-### Tuotanto
-Tuotantovaiheessa aloitetaan ohjelman teko vaatimusmäärittelyn pohjalta. Testausta suoritetaan koko tuotantovaiheen ajan. Vaatimusmäärittelyä voidaan päivittää asiakashaastattelujen ja testitulosten mukaan.
+### Design
+The group gets familiar with the given assignment and carries out background research on the subject. The requirements specification plan is written based on client interviews. Other created documents are project plan, risk management plan, communication plan and project contract.
 
-### Käyttöönotto
-Käyttöönottovaiheessa suoritetaan viimeiset testaukset ja korjaukset. Vaiheen aikana luodaan loppudokumentaatio sekä mahdolliset lopputuotteen käyttöohjeet. Lopputuote esitellään lopetustilaisuudessa ja luovutetaan asiakkaan käytettäväksi.
+### Production
+Start developing the product based on the requirements specification. Testing will be conducted during the production phase. The requirements specification can be altered based on client interviews and testing.
 
-### Lopetus
-Puretaan projektiryhmä.
+### Deployment
+Last tests and modifications will be made. The final documentation and possible manuals will be written during this phase. The end product is presented and handed over to the client for use.
+
+### Conclusion
+Disband the project group.
 
 # 4. Quality assurance
 
@@ -63,27 +64,26 @@ Puretaan projektiryhmä.
 ## 4.2 Modification management
 
 ## 4.3 Documentation
-Kaikki projektin dokumentaatio tallennetaan projektin github repositorion wiki-sivuille.
+All documentation of the project will be saved on the wiki-pages of the github repository.
 
-### Vastuut dokumenttien käännöksistä
-Projektisuunnitelma - Teemu Tuomela
+### Responsibilities for document translations
+Project plan - Teemu Tuomela
 
-Vaatimusmäärittely - Janne Hakala
+Requirements specification - Janne Hakala
 
-Viestintäsuunnitelma - Samuli Rasmus
+Communication plan - Samuli Rasmus
 
-Riskienhallintasuunnitelma - Vesa Kivistö
+Risk management plan - Vesa Kivistö
 
-Projektisopimus - Kaikki ryhmän jäsenet
+Project contract - All members of the team
 
 ## 4.4 Risk management
-
-Projektin riskit on kuvattu [riskienhallintatalukossa](https://github.com/jannehakala/catastrophic_games/wiki/risks)
+The risks of the project are described in the [risk management table](https://github.com/jannehakala/catastrophic_games/wiki/risks)
 
 ## 4.5 Review procedure
 
 ## 4.6 Reinforcing plans for project plan
-Projektin tukena on seuraavat suunnitelmat:
+The project has the following reinforcing plans:
 
 [Communication plan](https://github.com/jannehakala/catastrophic_games/wiki/Communication-plan)
 
@@ -101,20 +101,19 @@ Projektin tukena on seuraavat suunnitelmat:
 # 6. Project conclusion
 
 ## 6.1 Transfer of end product, deployment
-
-Lopputuote on valmistuttuaan käytettävissä verkon kautta eikä vaadi asiakkaalta asennustoimenpiteitä. Käyttöohjeet ja loppudokumentaatio löytyy projektin wiki-sivuilta. 
+The end product will be usable online and doesn't require installation from the client. Manuals and the final documentation can be found at the project wiki-pages.
 
 ## 6.2 Capturing, archiving and preservation of material produced by the project
-Kaikki projektin tuottama materiaali on tallennettuna projektin github repositorioon.
+All material of the project will be saved on the github repository.
 
 ## 6.3 Official conclusion of the project
 
-Projektin tuotos luovutetaan asiakkaalle 25.4.2016. Projekti päättyy arvioinnin ja palautteen jälkeen 27-28.4.2016.
+The end product is handed over to the client on 25.4.2016. The project end after review and feedback on 27-28.4.2016.
 
 ## 6.4 Conclusion event
-Projektin päätöstilaisuus on 25.4.2016 projektin tuotoksen luovutuksen yhteydessä. Tähän osallistuvat koko projektiryhmä, asiakkaan edustaja sekä johtoryhmä. 
+The conclusion event of the project will be held on 25.4.2016. The client, executive committee and all members of the project attend this event.
 
 ## 6.5 Project final report
-Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä.
+The final report will be written before the last executive committee meeting.
 
 
