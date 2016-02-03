@@ -17,8 +17,7 @@ Samuli 15-18
 
 #1 Contract's parties
 
-This project contract (later Contract) is made between X (later Client) and Jyvaskyla University of Applied Sciences
-technology unit as known IT-institute (later IT). Each project group's (later Group) member is responsible for fulfilling 
+This project contract (later referred as Contract) is made between the University of Applied Sciences Health Care (later referred as Client) and Jyvaskyla University of Applied Sciences technology unit as known IT-institute (later IT). Each project group's (later referred as Group) member is responsible for fulfilling 
 contractual obligations on its own behalf (in case making separate contract). 
 
 #2 Contract's target
@@ -29,19 +28,8 @@ With this contract is agreed IT's program development projects (later Project), 
 
 ##3.1 Client
 
-Yrityksen velvollisuutena on tarkentaa yhdessä IT:n ja Ryhmän kanssa 
+Company's obligation with IT and Group is to specify Project plan concerning particulars, assign special equipment,  software or other equipment and supplies needed for the Project to the Group for the duration of the Project.The Client is also obliged to provide the Team with the necessary resources, substantive guidance and training in order to achieve the Project objectives. The Client also has a duty to pay the contributions allocated to it under a separate agreement.
 
-projektisuunnitelmaa yksityiskohtien osalta, luovuttaa projektin ajaksi Ryhmän käyttöön 
-
-ne erikoislaitteet, ohjelmistot tai muut välineet ja tarvikkeet, joita tarvitaan ko. 
-
-projektitehtävän suorittamiseksi ja jotka eivät sisälly IT:n Ryhmälle osoittamiin välineisiin, 
-
-antaa Ryhmälle sen tarvitsemat aineistot sekä tarjota sille sisällöllistä opastusta ja 
-
-koulutusta projektin tavoitteiden saavuttamiseksi. Yrityksen velvollisuutena on myös 
-
-maksaa sille kuuluvat maksut erillisen sopimuksen mukaisesti.
 
 ##3.2 IT
 
