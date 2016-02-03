@@ -1,41 +1,36 @@
 
 ## 1 Description of project and finished product
 
-Tässä dokumentissa kuvataan IIZP2010 Järjestelmäprojekti-kurssin projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.
+This document is part of the IIZP2010 System Project course held by JAMK university of applied sciences. This document describes the backgrounds, goals, assigments, stages, resources and organization of the project.
 
 ## 1.1 Background and starting points
 
-Projektin tavoitteena on kehittää lääkeaineiden tunnistuspeli tukemaan hoitoalan opiskelijoiden oppimista. Projektin asiakas on Jyväskylän ammattikorkeakoulun hyvinvointiyksikkö. Projekti toteutetaan osana Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin IIZP2010 Järjestelmäprojekti-kurssia.
+The goal of the project is to develop an educational game to support the learning of nursing students. The client of the project is JAMK School of Health and social studies. This project is done as a part of the IIZP2010 System Project course held by JAMK university of applied sciences.
 
 ## 1.2 Goals and assignments
 
-Projektin tavoitteena on luoda hoitoalan opiskelijoiden oppimista hyvin tukeva oppimispeli. Peli toteutetaan verkkoympäristössä toimivaksi ja on näin pelattavissa käyttäjän verkkoselaimella.
+The goal of the project is to create an educational game to support the learning of nursing students. The game will be available online and is playable from the users network browser.
 
-Projektissa pyritään huomioimaan jatkokehitys siten, että peliin voidaan lisätä vaikeusastetta tukemaan myös pidemmällä opinnoissaan olevaa opiskelijaa.
-
-Projektiryhmä on vuorovaikutuksessa asiakkaan ja ohjausryhmän kanssa ja pitää nämä tahot ajan tasalla projektin tilanteesta. Projektin aikana noudatetaan ennalta määrättyä aikataulua ja sen mukaisia tehtäviä. Kukin projektiryhmän pitää kirjaa projektiin käyttämästään ajasta.
+The project group is in contact with the client and executive committee and keeps them up to date with the project status. The project will follow a pre-determined schedule and its assigments. Each member of the project keeps track of the time spent working on the project.
 
 ## 1.3 License
 
-Eri osapuolten oikeudet on määritelty projektisopimuksessa.
+Licences of different parties are defined in the project contract.
 
 ## 1.5 Terms and definitions
-
 
 # 2. Project organization
 
 ## 2.1 Presentation of organization
 
-Projektiin kuuluu neljä Jyväskylän ammattikorkeakoulun IT-instituutin ohjelmistotekniikan opiskelijaa, projektiryhmän ohjaajat sekä toimeksiantajan edustajat.
+The project group consists of four software engineering students, the execute committee and the representatives of the client.
 
 ### Project group
-
-Projektiryhmän jäsenet on esitelty projektiwikin sivulla [ryhmän jäsenet](https://github.com/jannehakala/catastrophic_games/wiki/Team-introduction). Ryhmän päällikkö toimii virassaan koko projektin elinkaaren. Sihteerin virka kiertää jäsenten välillä.
+The members of the project are introduced on the wiki-page [team introduction](https://github.com/jannehakala/catastrophic_games/wiki/Team-introduction).
 
 ### Executive committee
 
-Johtoryhmän muodostavat ohjaajat Rintämäki Marko, Mieskolainen Matti, toimeksiantajan edustajat sekä kunkin projektiryhmän johtajat. Johtoryhmän kokouksiin voidaan kutsua myös muita henkilöitä kuten eri alojen asiantuntijoita.
-
+The members of the executive committee are Rintamäki Marko, Mieskolainen Matti, the representatives of the client and the project managers of each team. Meetings of the committee can also include experts of different areas.
 
 ## 2.2 Responsibilities and decision making process
 
