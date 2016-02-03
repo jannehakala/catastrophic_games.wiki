@@ -22,11 +22,11 @@ contractual obligations on its own behalf (in case making separate contract).
 
 With this contract is agreed IT's program development projects (later Project), which students takes part. Each project's goals are defined in a separated Project plan. 
 
-#3 Parties responsibilities in contract
+#3 Parties' responsibilities in contract
 
 ##3.1 Client
 
-Client's obligation with IT and Group is to specify Project plan concerning particulars, assign special equipment,  software or other equipment and supplies needed for the Project to the Group for the duration of the Project.The Client is also obliged to provide the Team with the necessary resources, substantive guidance and training in order to achieve the Project objectives. The Client also has a duty to pay the contributions allocated to it under a separate agreement.
+Client's obligation with IT and Group is to specify Project plan concerning particulars, assign special equipment,  software or other equipment and supplies needed for the Project to the Group for the duration of the Project. The Client is also obliged to provide the Team with the necessary resources, substantive guidance and training in order to achieve the Project objectives. The Client also has a duty to pay the contributions allocated to it under a separate agreement.
 
 
 ##3.2 IT
@@ -38,7 +38,7 @@ IT has a responsibility to provide environment for the Project, computer equipme
 
 The Group's task is to accomplish the Project within the terms of the project plan and applying the changes agreed in the Management Team. Additionally each member of the Group has a responsibility to participate on the IT's organized guidance for the Project.
 
-#4 Parties permissions in contract 
+#4 Parties' permissions in contract 
 
 ##4.1 Client
 
@@ -50,7 +50,7 @@ IT has a right to use limitedly Project's output as teaching purpose. However th
 
 ##4.3 Group
 
-Student who belongs to the Group has a right to use the Project as a reference. There will be in each Project defined how the Student can benefit Project's yield in its own project's.
+Student who belongs to the Group has a right to use the Project as a reference. There will be in each Project defined how the Student can benefit Project's yield in its own projects.
 
 # 5 Intangible rights
 
