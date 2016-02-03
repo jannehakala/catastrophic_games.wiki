@@ -53,75 +53,41 @@ IT has a right to use limitedly Project's output as teaching purpose. However th
 Student who belongs to the Group has a right to use the Project as a reference. There will be in each Project defined how the Student can benefit Project's yield in its own projects.
 
 # 5 Intangible rights
-
-Projektissa mahdollisesti syntyvät keksinnöt, tekijänoikeuden suojaamat teokset tai 
-
-muiden aineettomien oikeuksien suojaamat aineettomat oikeudet kuuluvat yksinomaan 
-
-Toimeksiantajalle pois lukien kohdassa 4 olevat poikkeukset. Mikäli Projektin aikana 
-
-syntyy siihen liittyviä keksintöjä, maksaa Toimeksiantaja niistä Ryhmän jäsenille 
-
-kohtuullisen korvauksen; tämä korvaus sovitaan erikseen Ryhmän ja Toimeksiantajan 
-
-kesken tehtävällä kirjallisella sopimuksella. 
+All inventions, works under copyright protection or other intangible rights protected by intangible
+rights belong exclusively to the client excluding the exceptions mentioned in section 4. The client
+will provide adequate compensation to the group members for inventions related to the project.
+This compensation will be agreed on separately with a written contract between the project group and
+the client.
 
 # 6 Material's rights
+All rights to the material of the project will be transferred to the client as mentioned in section 4
+when the project is concluded and the client has carried out all payments agreed on a separate
+document. Hardware, software and other tools are handed to the party which purchased them.
 
-Projektin materiaalin ja aineiston omistus-, tekijän- ja muut oikeudet siirtyvät 
+# 7 Payments and billing schedule
+Payments and their schedules will be agreed on separately.
 
-Toimeksiantajalle kohdan 4 mukaisella tavalla, kun Projekti on päättynyt ja 
-
-Toimeksiantaja on maksanut kaikki sille erillisen sopimuksen mukaan kuuluvat maksut. 
-
-Projektia varten hankitut laitteet, ohjelmistot ja muut välineet saa haltuunsa se osapuoli, 
-
-joka on hankinnan tehnyt.
-
-# 7 Payments and payment timetables
-
-Maksut ja niiden aikataulu sovitaan erikseen. 
-
-# 8 Making changes to contract
-
-Tätä Sopimusta voidaan muuttaa vain kirjallisella sopimuksella, joka on Sopimuksen 
-
-kaikkien osapuolten allekirjoitettava. 
+# 8 Altering the contract
+This contract can only be altered by a written contract, which is signed by all parties.
 
 # 9 Reporting
+The team reports about the projects progress to the management team as is agreed in the 
+project plan.
 
-Ryhmä raportoi projektisuunnitelman mukaisesti Projektin edistymisestä Projektin 
+# 10 Project management and its responsibilities
+The composition of the management team is defined separately. The management team monitors,
+approves and decides on the central decisions, resources available to the team and billing
+based on the prepared reports.
 
-johtoryhmälle.
+The project plan can be altered by an unanimous decision of the management team in case the modifications
+do not affect the actual content of the contract or other attachments. The modifications must be
+documented as is to the minutes of the management team meeting or its attachment, which can also
+be the new version of the project plan.
 
-
-# 10 Project's management and mission
-
-Projektin johtoryhmän kokoonpano määritellään erikseen. Johtoryhmä valvoo, hyväksyy 
-
-ja päättää valmisteltujen esittelyjen pohjalta Projektin sisältöön liittyvistä keskeisistä 
-
-valinnoista, Ryhmän käytössä olevista resursseista sekä Projektin laskutuksen 
-
-toimeenpanosta.
-
-Johtoryhmän yksimielisellä päätöksellä voidaan projektisuunnitelmaa muuttaa, mikäli 
-
-muutokset eivät vaikuta varsinaiseen Sopimuksen eivätkä muiden liitteiden sisältöön. 
-
-Muutokset on dokumentoitava sellaisinaan johtoryhmän kokouksen pöytäkirjaan tai sen 
-
-liitteeseen, joka voi myös olla projektisuunnitelman uusi versio.
-
-Johtoryhmän kokous on laillinen, kun kutsu kokoukseen on toimitettu johtoryhmän 
-
-jäsenille vähintään viikkoa ennen kokousta ja päätösvaltainen silloin, kun kaikkien 
-
-osapuolten (oletusarvoisesti Toimeksiantajan, IT:n sekä Ryhmän) vähintään yksi edustaja 
-
-on paikalla. Sopimuksen osapuolien edustajilla on oikeus kutsua johtoryhmän 
-
-kokoukseen kuultavaksi asiantuntijoita.
+The management team meeting is legal when the meeting invitation has been delivered to the
+committee members at least a week before the meeting. The meeting is competent, when at least 
+one member from each party (Client, IT and team) is present. Representatives of the parties
+have the right to invite experts to the meeting.
 
 # 11 Quarentee and support
 IT ja Ryhmä eivät anna tuloksille takuuta eivätkä sitoudu millään tavalla ylläpitämään 
