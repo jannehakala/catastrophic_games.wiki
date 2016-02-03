@@ -134,7 +134,7 @@ joka on hankinnan tehnyt.
 
 Maksut ja niiden aikataulu sovitaan erikseen. 
 
-# 8 Making changes to Contract
+# 8 Making changes to contract
 
 Tätä Sopimusta voidaan muuttaa vain kirjallisella sopimuksella, joka on Sopimuksen 
 
