@@ -137,16 +137,14 @@ https://en.wikipedia.org/wiki/Stakeholder_analysis
 
 Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
 
-  * Mungo consulting Oy, Palvelun tarjoaja
-  * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-  * RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-  * TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-  * SuurAsiakasA, NordMan Oy, yritysasiakas
-  * SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-  * AsiakasRyhmäX, eläkeläiset
-  * AsiakasRyhmäZ, maastamuuttajat
-  * Bad Man, kiusantekijä
-  * Snake Consulting Oy, kilpailija
+  * Employer1, Niilo Kuokkanen
+  * Employer2, Eila Rahunen
+  * financier, JAMK
+  * Workteam, Samuli, Teemu, Vesa and Janne
+  * customers1, Healthcare students
+  * customers2, Others
+  * Bad Man, pain in the ass
+  * Competitor, -
  
 ### 2.2 Stakeholder map
 
