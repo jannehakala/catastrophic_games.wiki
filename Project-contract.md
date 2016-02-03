@@ -28,7 +28,7 @@ With this contract is agreed IT's program development projects (later Project), 
 
 ##3.1 Client
 
-Company's obligation with IT and Group is to specify Project plan concerning particulars, assign special equipment,  software or other equipment and supplies needed for the Project to the Group for the duration of the Project.The Client is also obliged to provide the Team with the necessary resources, substantive guidance and training in order to achieve the Project objectives. The Client also has a duty to pay the contributions allocated to it under a separate agreement.
+Client's obligation with IT and Group is to specify Project plan concerning particulars, assign special equipment,  software or other equipment and supplies needed for the Project to the Group for the duration of the Project.The Client is also obliged to provide the Team with the necessary resources, substantive guidance and training in order to achieve the Project objectives. The Client also has a duty to pay the contributions allocated to it under a separate agreement.
 
 
 ##3.2 IT
@@ -48,11 +48,7 @@ Unless otherwise agreed, the Client will have all the rights including modificat
 
 ##4.2 IT
 
-IT on oikeus käyttää projektin tuotoksia rajoitetusti opetustarkoituksiin. Yrityksellä on 
-
-kuitenkin halutessaan oikeus ennen sopimuksen päättymistä tarkastaa ja rajata IT:lle 
-
-jäävä materiaali. IT:llä on oikeus käyttää Projektia referenssinään.
+IT has a right to use limitedly Project's output as teaching purpose. However the Client has right to define and check the material that will be handed over to IT before ending the contract. IT has a right to use Project as reference. 
 
 ##4.3 Group
 
