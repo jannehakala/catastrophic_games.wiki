@@ -17,6 +17,14 @@ Samuli 15-18
 
 #1 Contract's parties
 
+This project contract (later Contract) is made between X (later 
+
+Client) and Jyvaskyla University of Applies Sciences technoloqy unit as known IT-institute
+
+(later IT). Each project group's (later Group) member is responsible for fulfilling 
+
+contractual obligations on its own behalf(in case making separate contract).
+
 Tämä projektisopimus (jäljempänä Sopimus) on tehty X Oy:n (jäljempänä 
 
 Toimeksiantaja) ja Jyväskylän ammattikorkeakoulun teknologiayksikön IT-instituutin 
