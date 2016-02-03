@@ -15,10 +15,7 @@ Projektissa pyritään huomioimaan jatkokehitys siten, että peliin voidaan lis�
 
 Projektiryhmä on vuorovaikutuksessa asiakkaan ja ohjausryhmän kanssa ja pitää nämä tahot ajan tasalla projektin tilanteesta. Projektin aikana noudatetaan ennalta määrättyä aikataulua ja sen mukaisia tehtäviä. Kukin projektiryhmän pitää kirjaa projektiin käyttämästään ajasta.
 
-## 1.3 Project scope and extensions
-
-
-## 1.4 License
+## 1.3 License
 
 Eri osapuolten oikeudet on määritelty projektisopimuksessa.
 
@@ -47,7 +44,6 @@ Johtoryhmän muodostavat ohjaajat Rintämäki Marko, Mieskolainen Matti, toimeks
 
 ## 3.1 Partition and phasing
 
-Projekti on vaiheistettu neljään etappiin sekä 15 sprint-jaksoon. Etapeilla on tietyt vaatimukset jotka täytyy täyttää etapin hyväksyttävään suoritukseen. Jokaisen sprintin jälkeen tarkastellaan, mitkä tehtävät tuli suoritettua ja mitkä jatkuvat seuraavaan sprinttiin.
 
 # 4. Quality assurance
 
