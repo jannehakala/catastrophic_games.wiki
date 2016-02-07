@@ -3,8 +3,6 @@
 
 Käännä
 
-Vesa 11-14
-
 Samuli 15-18
  
 
