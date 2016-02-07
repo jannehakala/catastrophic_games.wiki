@@ -18,7 +18,7 @@ contractual obligations on its own behalf (in case making separate contract).
 
 #2 Contract's target
 
-With this contract is agreed IT's program development projects (later referred as Project), which students takes part. Each project's goals are defined in a separated Project plan. 
+With this contract is agreed IT's program development projects (later referred as Project), which students takes part. Each project's goals are defined in a separate Project plan. 
 
 #3 Parties' responsibilities in contract
 
@@ -87,14 +87,12 @@ committee members at least a week before the meeting. The meeting is competent, 
 one member from each party (Client, IT and team) is present. Representatives of the parties
 have the right to invite experts to the meeting.
 
-# 11 Quarentee and support
-IT ja Ryhmä eivät anna tuloksille takuuta eivätkä sitoudu millään tavalla ylläpitämään 
-
-tuloksia, ellei niistä erikseen sovita. Sen sijaan Projektin aikana tuloksissa havaitut virheet 
-
-korjataan, mikäli Projektille määritellyt resurssit sen sallivat.
+# 11 Guarentee and support
+IT and the Group do not give any guarantaa to the results and do not commit in any way to maintain the results unless otherwise agreed. Instead, the errors noticed in the results will be repaired provided that the resources specified to the project allow it.
 
 # 12 Damages, responsibility lines and disagreements
+
+The results of the project will be used on 
 
 Projektin tulosten käyttö tapahtuu Toimeksiantajan vastuulla. Sopimuksen osapuolet 
 
