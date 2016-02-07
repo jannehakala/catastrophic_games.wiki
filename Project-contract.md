@@ -87,35 +87,20 @@ committee members at least a week before the meeting. The meeting is competent, 
 one member from each party (Client, IT and team) is present. Representatives of the parties
 have the right to invite experts to the meeting.
 
-# 11 Guarentee and support
-IT and the Group do not give any guarantaa to the results and do not commit in any way to maintain the results unless otherwise agreed. Instead, the errors noticed in the results will be repaired provided that the resources specified to the project allow it.
+# 11 Guarantee and support
+IT and the Group do not give any guarantee to the results and do not commit in any way to maintain the results unless otherwise agreed. Instead, the errors noticed in the results will be repaired provided that the resources specified to the project allow it.
 
 # 12 Damages, responsibility lines and disagreements
 
-The Client shall be responsible for the use of the results of the Project. The Contracting Parties shall not be responsible to one another for any indirect damages. The Contracting Parties shall be independently responsible for potential damages to outsiders. Disagreements over the interpretation of the Agreement shall be primarily resolved through negotiation. Should negotiation not resolve the dispute, the matter shall be handled in the District Court of Jyväskylä.
+The Client shall be responsible for the use of the results of the Project. The contract parties shall not be responsible to one another for any indirect damages. The contract parties shall be independently responsible for potential damages to outsiders. Disagreements over the interpretation of the agreement shall be primarily resolved through negotiation. Should negotiation not resolve the dispute, the matter shall be handled in the District Court of Jyväskylä.
 
 # 13 Confidentiality and secrecy
 
-Sopimuksen osapuolet sitoutuvat pitämään salassa luottamukselliset tiedot siten, kuin 
-
-erikseen laadittavassa ja allekirjoitettavassa luottamuksellisuussopimuksessa sovitaan. 
-
-Sopimuksen osapuolet pitävät huolta siitä, että heidän työntekijänsä sekä mahdolliset 
-
-alihankkijansa tai yhteistyökumppaninsa pitävät salassa luottamukselliset tiedot.
+The contract parties are obliged to maintain secrecy of confidential information in such way as stated in separately formed and signed confidentiality agreement. The contract parties are obliged to take care of the fact that their employees as well as any subcontractors or collaborators keep confidential information as a secret.
 
 # 14 Statement output
 
-Toimeksiantajalla ja IT:n henkilöstöllä ei ole oikeutta Projektin aikana eikä sen jälkeen 
-
-antaa ulkopuolisille tahoille lausuntoa yksittäisen opiskelijan tai Ryhmän Projektissa 
-
-tapahtuvasta työskentelystä ilman opiskelijan erillistä lupaa. Poikkeuksena tähän on IT:n 
-
-opintojakson arvioinnin yhteydessä opintosuoritusrekisteriin kirjattava opiskelijan 
-
-henkilökohtainen arvosana.
-
+The Client and IT have no rights during or after the Project to give statements to external parties regarding the work of an individual student or Group member without a separate permission from the student. An exception to this is the individual grade of each student, entered in the course credit registry.
 
 # 15 Hiring and recompensing
 Toimeksiantaja sitoutuu siihen, että se ei palkkaa Ryhmään kuuluvia henkilöitä 
