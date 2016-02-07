@@ -92,19 +92,7 @@ IT and the Group do not give any guarantaa to the results and do not commit in a
 
 # 12 Damages, responsibility lines and disagreements
 
-The results of the project will be used on 
-
-Projektin tulosten käyttö tapahtuu Toimeksiantajan vastuulla. Sopimuksen osapuolet 
-
-eivät ole vastuussa mistään välillisistä vahingoista toisilleen. Mahdollisista 
-
-vahingonkorvauksista ulkopuolisille sopimuksen osapuolet vastaavat itsenäisesti. 
-
-Sopimuksen tulkinnasta aiheutuvat erimielisyydet ratkaistaan ensisijaisesti neuvotteluin. 
-
-Mikäli näin ei päästä ratkaisuun, Sopimusta koskevat ristiriitaisuudet käsitellään 
-
-Jyväskylän/ käräjäoikeudessa.
+The Client shall be responsible for the use of the results of the Project. The Contracting Parties shall not be responsible to one another for any indirect damages. The Contracting Parties shall be independently responsible for potential damages to outsiders. Disagreements over the interpretation of the Agreement shall be primarily resolved through negotiation. Should negotiation not resolve the dispute, the matter shall be handled in the District Court of Jyväskylä.
 
 # 13 Confidentiality and secrecy
 
