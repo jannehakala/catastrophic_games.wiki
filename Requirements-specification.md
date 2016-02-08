@@ -1,4 +1,4 @@
-## XXXXXX-software requirements specification
+## Scarabeus-software requirements specification
 
 Document version 0.1.
 
