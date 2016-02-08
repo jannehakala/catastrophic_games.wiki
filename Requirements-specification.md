@@ -44,12 +44,12 @@ JAMK ICT students
   
 ### 1.4 Schedule
 
-| Etappi | Alkaa | Loppuu | | | 
+| Etappi | Alkaa | Loppuu | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Ensimmäinen asiakastapaaminen | 27.1.2016 | 27.1.2016 |  | P1 |
-| Mockupin esitys | 15.2.2016 | | 15.2.2016 | P1 |
+| Ensimmäinen asiakastapaaminen | 27.1.2016 | 27.1.2016 | P1 |
+| Mockupin esitys | 15.2.2016 | 15.2.2016 | P1 |
 | Dokumentaation esikatselmointi | 17.2.2016 | | 17.2.2016 | P1 |
-| Projektisopimuksen allekirjoitus | 22.2.2017 | 22.2.2017 |  | P1 |
+| Projektisopimuksen allekirjoitus | 22.2.2017 | 22.2.2017 | P1 |
 
 ## 2 Service and customers
 
