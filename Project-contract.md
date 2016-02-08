@@ -101,45 +101,18 @@ The contract parties are obliged to maintain secrecy of confidential information
 The Client and IT have no rights during or after the Project to give statements to external parties regarding the work of an individual student or Group member without a separate permission from the student. An exception to this is the individual grade of each student, entered in the course credit registry.
 
 # 15 Hiring and recompensing
-Toimeksiantaja sitoutuu siihen, että se ei palkkaa Ryhmään kuuluvia henkilöitä 
-
-palvelukseensa Projektiin liittyviin työtehtäviin Sopimuksen voimassaoloaikana. 
-
-Toimeksiantaja voi halutessaan Projektin päättymisen jälkeen palkata Ryhmään kuuluvia 
-
-henkilöitä. Toimeksiantaja voi halutessaan palkita Projektin päättymisen jälkeen antaa 
-
-Ryhmän jäseniä haluamallaan tavalla. Projektin aikana tavanomaisen vieraanvaraisuuden 
-
-suhteen ei ole rajoituksia.
+The client pledge that it will not recruit persons from the group at its service while the project is running. The client may hire persons from the project after the project has ended. The client may give rewards to group after the project has ended. When the project is running there is no any restrictions for hospitality.
 
 # 16 Contract's transfer
 
-Sopimusta ei saa siirtää ilman Sopimuksen muiden osapuolten etukäteen antamaa 
-
-kirjallista lupaa.
+The Agreement may not be transferred without a prior written permission from the other Contracting Parties.
 
 # 17 Contract's closing
 
-Sopimus päättyy, kun projektisuunnitelmassa kuvattu projektitehtävä on johtoryhmän 
-
-päätöksellä todettu päättyneeksi tai erillisellä sopimuksella. Sopimus voidaan purkaa jo 
-
-aiemmin Sopimuksen osapuolten kirjallisella sopimuksella, mikäli Projektin jatkaminen 
-
-osoittautuu epätarkoituksenmukaiseksi. Sopimuksen purkautuessa ei Sopimuksen 
-
-osapuolille synny vahingonkorvausvelvollisuutta toisilleen eikä aiheutuneiden 
-
-kustannusten takaisinmaksuvelvollisuutta.
+Contract end's when the management has decided that the project task have been completed or by the separated contract declared. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred.
 
 # 18 Signature and date
-
-Tämä Sopimus tulee voimaan, kun kaikki Sopimuksen osapuolet ovat sen 
-
-allekirjoittaneet. Sopimuksesta on tehty kolme samasanaista kappaletta, yksi kullekin 
-
-osapuolelle.
+This Agreement shall become effective upon signing by both Contracting Parties. Two identical copies of the Agreement have been made, one for each Contracting Party.
 
 Xlässä _._.2014 
 
