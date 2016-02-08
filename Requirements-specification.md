@@ -55,18 +55,16 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 
 ### 2.1 Stakeholders
 
-  * Employer1, Niilo Kuokkanen
-  * Employer2, Eila Rahunen
-  * financier, JAMK
-  * Workteam, Samuli, Teemu, Vesa and Janne
-  * customers1, Healthcare students
-  * customers2, Others
-  * Bad Man, pain in the ass
-  * Competitor, -
+  * Clients (Niilo Kuokkanen, Eila Rahunen)
+  * Financier (JAMK)
+  * Student developers (Janne, Samuli, Teemu, Vesa)
+  * End users
+  * Competitor
+  * Bad man
  
 ### 2.2 Stakeholder map
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/stakeholdermap_picture.png)
 
   * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
