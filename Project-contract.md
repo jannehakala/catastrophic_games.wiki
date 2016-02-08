@@ -1,11 +1,6 @@
 
 [Alkuperäinen lähde](https://drive.google.com/open?id=0B-hPgXTXfK9ENkJjRFFDa2N1NVU)
 
-Käännä
-
-Samuli 15-18
- 
-
 
 #Contract of student project collaboration 
 
