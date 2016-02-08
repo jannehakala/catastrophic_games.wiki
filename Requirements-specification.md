@@ -104,10 +104,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## 3 Features
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
-
 ### 3.1 Feature 1
 
   * Pystytään tarkastelemaan lääkkeiden tietoja tietokannasta
@@ -125,9 +121,7 @@ ohjelmiston osa-alueita/lohkoja?
 ### 3.3 Feature 3
 
   * Tietokanta
-  * Suomalaisessa tietokannassa kaikki Suomen markkinoille sallitut lääkkee. 
-Kanadalaisessa laajempi tieto -> ei takeita kaikista tiedoista.
-Harvinaisimmat lääkkeet pois
+  * N. sata ennalta määrättyä lääkettä
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
