@@ -167,13 +167,13 @@ Opettajalle managerointioikeus?
 
 ![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
-### 4.2 Use case 1
+### 4.2 Registration
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/usecase_register_picture.png)
 
-### 4.3 Use case 2
+### 4.3 Changing password
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/usecase_password_picture.png)
 
 ### 4.4 Use case 3
 
