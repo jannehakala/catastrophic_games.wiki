@@ -30,11 +30,6 @@ Document owners, individuals given permissions to the document.
 
 ## 1 Preface
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
-
 ### 1.1 Description
 
 The client wants the product to have both pharmaceutical arithmetics and medicine identification. The product should be able to be used in everyday studies as well as practising for exercises. The product should have, for example, quizzes or practise exams. Medicine identification should comprehend proper medicine dosage, side effects and how the medicine effects, as in for which symptoms it is given. An user should be able to register and view their profile where their success with the quizzes and practise exams should be visible. Their profile should also have options to edit their information or change password or email.
@@ -43,16 +38,11 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 
   * Tilaajat: Niilo Kuokkanen, Eila Rahunen
 
-
 ### 1.3 Deliverer
 
   * JAMK ICT students
   
-
 ### 1.4 Schedule
-
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -79,7 +69,6 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
   * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-
 
 ### 2.3 General Customer Journey
 
