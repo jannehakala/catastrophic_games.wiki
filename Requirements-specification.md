@@ -189,7 +189,7 @@ Opettajalle managerointioikeus?
 
    * [Risk management plan](https://github.com/jannehakala/catastrophic_games/wiki/risk-management-plan)
 
-### 5.2 Functional Requirements
+### 5.2 Technical Requirements
 
   * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
@@ -201,7 +201,7 @@ Opettajalle managerointioikeus?
 
 * P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
 
-### 5.3 Identified Functional Requirements
+### 5.3 Functional Requirements
 
 | Requirement ID | Description | Type | Responsibility | Severity | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -211,7 +211,7 @@ Opettajalle managerointioikeus?
 
 * P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
 
-### 5.4 Identified Non-Functional Requirements
+### 5.4 Non-Functional Requirements
 
   * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
