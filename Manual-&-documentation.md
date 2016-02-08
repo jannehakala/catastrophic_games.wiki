@@ -5,7 +5,7 @@ Manual
 https://www.fluidui.com/editor/live/preview/p_1pqNTUq62W9h3V2dAdNopOvsKvT0GFTW.1454328705341
 
 
-Scarabeus – Medicinal education game
+#Scarabeus – Medicinal education game
 
 About
 •	Game is directed to Health care students
