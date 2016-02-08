@@ -163,23 +163,19 @@ Opettajalle managerointioikeus?
 
 ## 4 Use cases
 
-### 4.1 Most important use cases as image
-
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
-
-### 4.2 Registration
+### 4.1 Registration
 
 ![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/usecase_register_picture.png)
 
-### 4.3 Changing password
+### 4.2 Changing password
 
 ![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/usecase_password_picture.png)
 
-### 4.4 Use case 3
+### 4.3 Use case 3
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### 4.5 Use case 4
+### 4.4 Use case 4
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
