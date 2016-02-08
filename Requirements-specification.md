@@ -66,8 +66,6 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 
 ![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/stakeholdermap_picture.png)
 
-  * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-
 ### 2.3 General Customer Journey
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
