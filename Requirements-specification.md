@@ -162,14 +162,6 @@ Opettajalle managerointioikeus?
 
 ![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/usecase_password_picture.png)
 
-### 4.3 Use case 3
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### 4.4 Use case 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
 ## 5 Risks & requirements
 
 ### 5.1 Risk management plan
