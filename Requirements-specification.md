@@ -77,12 +77,11 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ### 2.4 Customer Profiles
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-  * Asiakas 5, 
-  * Asiakas 6
+  * Customer 1: Brittany, 20,  a first-year student
+
+  * Customer 2: Matt, 23, a third-year student
+
+  * Customer 3: Sharon, 25, a graduated student
 
 ### 2.5 Customer Journey Maps
 
@@ -90,17 +89,9 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ### 2.6 Service Domain areas
 
-The client wants the product to work on as many environments as possible. The product should work at least on the most popular internet browsers, and mobile support is important as well. The client gave somewhat free will to implement the product in the way as the project team sees the best.
+The client wants the product to work on as many environments as possible. The product should work at least on the most popular internet browsers as well as on mobile devices. The client gave somewhat free will to implement the product in the way as the project team sees the best.
 
-**Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa ja onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?**
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+The user needs to register to the service. Registration works as an authentication. After registration the user can check and modify their personal info and also see overall statistics regarding medication quiz results. The user can also view the info of a particular medicine. All medicine data is stored in a database.
 
 ## 3 Features
 
