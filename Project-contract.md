@@ -114,12 +114,18 @@ Contract end's when the management has decided that the project task have been c
 # 18 Signature and date
 This Agreement shall become effective upon signing by both Contracting Parties. Two identical copies of the Agreement have been made, one for each Contracting Party.
 
-Xlässä _._.2014 
+Jyväskylä _._.2016 
 
-Toimeksiantaja XYZ  / IT Projekti Y
+Client University of Applied Sciences Health Care  / IT Project Medicine game
 
-Etunimi Sukunimi Etunimi Sukunimi Etunimi Sukunimi
+Firstname Lastname
 
-Tehtävä/titteli Tehtävä/titteli Projektipäällikkö
+Task/Title
 
-Muut projektiryhmän jäsenet (nimen selvennöksineen):
+Firstname Lastname
+
+Task/Title
+
+
+
+Other project group members (and print name):
