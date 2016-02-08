@@ -36,20 +36,20 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 
 ### 1.2 Client
 
-  * Tilaajat: Niilo Kuokkanen, Eila Rahunen
+Niilo Kuokkanen, Eila Rahunen
 
-### 1.3 Deliverer
+### 1.3 Supplier
 
-  * JAMK ICT students
+JAMK ICT students
   
 ### 1.4 Schedule
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Ensimmäinen asiakastapaaminen | 27.1.2016 | 27.1.2016 |  | P3 |
+| Mockupin esitys | 15.2.2016 | | 15.2.2016 | P4 |
+| Dokumentaation esikatselmointi | 17.2.2016 | | 17.2.2016 | P1 |
+| Projektisopimuksen allekirjoitus | 22.2.2017 | 22.2.2017 |  | P1 |
 
 ## 2 Service and customers
 
