@@ -213,8 +213,7 @@ Opettajalle managerointioikeus?
 
 ### 6.1 Prototype introduction
 
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+[Mockup](https://www.fluidui.com/editor/live/preview/p_1pqNTUq62W9h3V2dAdNopOvsKvT0GFTW.1454328705341)
 
 
 ### 6.2 Service/software architecture
