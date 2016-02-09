@@ -97,60 +97,40 @@ The user needs to register to the service. Registration works as an authenticati
 
 ### 3.1 Feature 1
 
-  * Pystytään tarkastelemaan lääkkeiden tietoja tietokannasta
-  * Tietokanta ja siihen helposti käsiksi pääsy
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Information of the drugs will be viewed from the database
+  * Database and easy to access
 
 ### 3.2 Feature 2
 
-  * Lääkkeen tunnistus
+  * Drug identification
   * Pelkkä muoto ei riitä -> muoto voi muuttua ja olla samankaltainen eri lääkkeillä. Antotapa osana tunnistusta, lääkeainekohtainen annostelutapa ei muutu
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
 
 ### 3.3 Feature 3
 
-  * Tietokanta
-  * N. sata ennalta määrättyä lääkettä
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Approximately one hundred pre defined most common drugs
 
 ### 3.4 Feature 4
 
   * Lääkkeiden luokittelua
   * Särkylääkkeet, antibiootit, reumalääkkeet, sydänsairauslääkkeet jne. Yleisimmin käytetyt lääkkeet.
 Infuusiolääkkeet pois -> ehkä myöhemmin nämä. Suomen lääkekulutuksen mukaan
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
 
 ### 3.5 Feature 5
 
-  * Opiskelutapa
-  * Tenttiin valmistautuminen, yleinen opiskelu (harjoitustentti?), lääkelaskut, sovelluksessa oppimistavoitteita. Oppimisen näkökulmasta lääkeaineen tunnistaminen ja lääkelaskut yhtä tärkeitä, mutta Tunnistaminen kuitenkin ensin (Lääkeaine, vahvuus, annoskoko, kuinka usein annoksia, sivuoireita).
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Practicing for exams and tents as well as in everyday studies
+  * Pharmaceutical arithmetic and medicine identification exercises
+  * Stats and response given by the game
+  * Crucial will be drug agent identification, dosage and side-effects
 
 ### 3.6 Feature 6
 
   * Rajaus opintojakson aiheen mukaan
   * Mahdollisuus laajentaa aihealuetta käyttäjän kokemuksen mukaan.
-Opettajalle managerointioikeus?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
 
 ### 3.7 Feature 7
 
-  * Sovellukseen rekisteröinti (käyttäjätilit).
-  * Opettajille mahdollisuus tarkastella opiskelijoiden käyttäjätilejä
-Opettajalle managerointioikeus?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Registration to application (user accounts)
+  * Giving ability to techers to consider students results 
 
 ## 4 Use cases
 
@@ -170,7 +150,7 @@ Opettajalle managerointioikeus?
 
 ### 5.2 Technical Requirements
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
+  * In this part important requirements can be picked up to keep in mind.
 
 | Requirement ID | Description | Type | Responsibility | Severity | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -281,4 +261,4 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 ### 8.1 Prioritization
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * How the charts will be interpret: P1 = The most severe, P3 = Essential, P5 = Trivial
