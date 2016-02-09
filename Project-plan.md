@@ -17,8 +17,6 @@ The project group is in contact with the client and executive committee and keep
 
 Licences of different parties are defined in the project contract.
 
-## 1.4 Terms and definitions
-
 # 2. Project organization
 
 ## 2.1 Presentation of organization
