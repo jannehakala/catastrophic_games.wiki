@@ -5,7 +5,7 @@ This document is part of the IIZP2010 System Project course held by JAMK univers
 
 ## 1.1 Background and starting points
 
-The goal of the project is to develop an educational game to support the learning of nursing students. The client of the project is JAMK School of Health and social studies. This project is done as a part of the IIZP2010 System Project course held by JAMK university of applied sciences.
+The goal of the project is to develop an educational game to support the learning of nursing students. The client of the project is JAMK School of Health and social studies. This project is done as a part of the IIZP2010 System Project course held by JAMK university of Applied Sciences.
 
 ## 1.2 Goals and assignments
 
