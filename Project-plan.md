@@ -78,7 +78,7 @@ Risk management plan - Vesa Kivistö
 Project contract - All members of the team
 
 ## 4.4 Risk management
-The risks of the project are described in the [risk management table](https://github.com/jannehakala/catastrophic_games/wiki/risks)
+The risks of the project are described in the [risk management table](https://github.com/jannehakala/catastrophic_games/wiki/Risk-management-plan)
 
 ## 4.5 Review procedure
 
@@ -89,7 +89,7 @@ The project has the following reinforcing plans:
 
 [Requirements specification plan](https://github.com/jannehakala/catastrophic_games/wiki/Requirements-specification)
 
-[Risk management plan](https://github.com/jannehakala/catastrophic_games/wiki/Risks)
+[Risk management plan](https://github.com/jannehakala/catastrophic_games/wiki/Risk-management-plan)
 
 ## 4.7 Plan update and inspection dates
 
