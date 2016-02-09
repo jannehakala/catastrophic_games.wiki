@@ -62,9 +62,9 @@ Disband the project group.
 
 ## 4.1 Acceptance procedure of mid-term and end results
 
-## 4.2 Modification management
+Executive committee reviews all written documents before the project group can proceed to the next phase.
 
-## 4.3 Documentation
+## 4.2 Documentation
 All documentation of the project will be saved on the wiki-pages of the github repository.
 
 ### Responsibilities for document translations
@@ -78,12 +78,14 @@ Risk management plan - Vesa Kivistö
 
 Project contract - All members of the team
 
-## 4.4 Risk management
+## 4.3 Risk management
 The risks of the project are described in the [risk management table](https://github.com/jannehakala/catastrophic_games/wiki/Risk-management-plan)
 
-## 4.5 Review procedure
+## 4.4 Review procedure
 
-## 4.6 Reinforcing plans for project plan
+The executive committee reviews documentation together with the respective project group. Any and all errors and/or lacks in the documentation will be fixed and reviewed within the following week.
+
+## 4.5 Reinforcing plans for project plan
 The project has the following reinforcing plans:
 
 [Communication plan](https://github.com/jannehakala/catastrophic_games/wiki/Communication-plan)
@@ -116,5 +118,4 @@ The conclusion event of the project will be held on 25.4.2016. The client, execu
 
 ## 6.5 Project final report
 The final report will be written before the last executive committee meeting.
-
 
