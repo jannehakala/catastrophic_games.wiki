@@ -96,7 +96,7 @@ The project has the following reinforcing plans:
 
 ## 4.7 Plan update and inspection dates
 
-Wednesday 17th February. Reviewing of project plan, risk management plan, communication plan and requirements specification.
+ * Wednesday 17th February. Reviewing of project plan, risk management plan, communication plan and requirements specification.
 
 # 5. Communication and project progress monitoring (Communication plan)
 
