@@ -17,7 +17,7 @@ The project group is in contact with the client and executive committee and keep
 
 Licences of different parties are defined in the project contract.
 
-## 1.5 Terms and definitions
+## 1.4 Terms and definitions
 
 # 2. Project organization
 
@@ -34,6 +34,7 @@ The members of the executive committee are Rintamäki Marko, Mieskolainen Matti,
 
 ## 2.2 Responsibilities and decision making process
 
+The group manager keeps the group members informed about the project schedule. Executive committee keeps group managers and all individual project groups informed about the client meetings, available resources and project review dates. Executive committee reviews all written documents before the project group can proceed to the next phase.
 
 # 3. Time goals of the project
 
