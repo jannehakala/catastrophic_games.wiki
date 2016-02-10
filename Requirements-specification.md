@@ -156,16 +156,13 @@ The user needs to register to the service. Registration works as an authenticati
    * [Risk management plan](https://github.com/jannehakala/catastrophic_games/wiki/risk-management-plan)
 
 ### 5.2 Technical Requirements
-
-  * In this part important requirements can be picked up to keep in mind.
-
 | Requirement ID | Description | Type | Responsibility | Severity | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |FR001| The service must work on as many browsers as possible | Technical | Everyone | P1 |
 |FR002| Mobile support | Technical | Everyone | P1 |
 |FR003| | | | |
 
-* P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
+* P1 = The most severe, P3 = Essential, P5 = Trivial, implemented only if there is extra time and the feature is actually needed.
 
 ### 5.3 Functional Requirements
 
@@ -173,27 +170,20 @@ The user needs to register to the service. Registration works as an authenticati
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |IFR001| The user can register to the service | Functional | Everyone | P1 |
 |IFR002| The user can change their account password if needed | Functional |  Everyone | P3 |
-|IFR003| | | | |
+|IFR003| The user can delete their account and all stored information | Functional | Everyone | P3 |
+|IFR004| | | | |
 
-* P1 = The most severe, P3 = Essential, P5 = Trivial, implement if enough time and is really needed
+* P1 = The most severe, P3 = Essential, P5 = Trivial, implemented only if there is extra time and the feature is actually needed.
 
 ### 5.4 Non-Functional Requirements
 
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+|Requirement ID|Description|Type|Responsibility|Severity|Priority| 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0201|The service must be scalable to 1000 simultaneous users|Scalability|Everyone| P1 |
+|VAL0202|The service must be available during working hours(8 - 16)|Stability|Everyone| P1 |
+|VAL0203|User information must be encrypted|Security|Everyone|P5|
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-### 5.5 Usability
-
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
+* P1 = The most severe, P3 = Essential, P5 = Trivial, implemented only if there is extra time and the feature is actually needed.
 
 ## 6 User interface prototype
 
