@@ -209,9 +209,7 @@ The user needs to register to the service. Registration works as an authenticati
 
 ### 6.5 Sequence Diagram
 
-  * Sekvenssikuvalla on aika kätevä esittää muutakin
-
-![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
+![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/sequence_diagram.png)
 
 ### 6.6 Deployment diagram
 
