@@ -155,7 +155,6 @@ The user needs to register to the service. Registration works as an authenticati
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |FR001| The service must work on as many browsers as possible | Technical | Everyone | P1 |
 |FR002| Mobile support | Technical | Everyone | P1 |
-|FR003| | | | |
 
 * P1 = The most severe, P3 = Essential, P5 = Trivial, implemented only if there is extra time and the feature is actually needed.
 
@@ -166,7 +165,6 @@ The user needs to register to the service. Registration works as an authenticati
 |IFR001| The user can register to the service | Functional | Everyone | P1 |
 |IFR002| The user can change their account password if needed | Functional |  Everyone | P3 |
 |IFR003| The user can delete their account and all stored information | Functional | Everyone | P3 |
-|IFR004| | | | |
 
 * P1 = The most severe, P3 = Essential, P5 = Trivial, implemented only if there is extra time and the feature is actually needed.
 
