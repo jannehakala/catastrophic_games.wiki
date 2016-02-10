@@ -84,11 +84,11 @@ JAMK ICT students
 
 ### 2.4 Customer Profiles
 
-  * Customer 1: Brittany, 20,  a first-year student
+  * Customer 1: Brittany, 20,  a first-year student. Studies more common medicines and takes easier tests.
 
-  * Customer 2: Matt, 23, a third-year student
+  * Customer 2: Matt, 23, a third-year student. Studies less common medicines and takes harder tests.
 
-  * Customer 3: Sharon, 25, a graduated student
+  * Customer 3: Sharon, 25, a graduated student. Mostly rehearsing.
 
 ### 2.5 Customer Journey Maps
 
