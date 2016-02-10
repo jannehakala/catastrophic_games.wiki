@@ -145,7 +145,7 @@ The user needs to register to the service. Registration works as an authenticati
 
 ![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/usecase_register_picture.png)
 
-### 4.2 Changing password
+### 4.2 Changing the password
 
 ![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/usecase_password_picture.png)
 
