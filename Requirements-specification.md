@@ -82,11 +82,6 @@ JAMK ICT students
 
 ![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/customer_journey.png)
 
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
 ### 2.4 Customer Profiles
 
   * Customer 1: Brittany, 20,  a first-year student
