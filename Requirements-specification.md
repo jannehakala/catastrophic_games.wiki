@@ -149,6 +149,10 @@ The user needs to register to the service. Registration works as an authenticati
 
 ![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/usecase_password_picture.png)
 
+### 4.3 Game logic
+
+![](http://student.labranet.jamk.fi/~H3298/game_logic.png)
+
 ## 5 Risks & requirements
 
 ### 5.1 Risk management plan
