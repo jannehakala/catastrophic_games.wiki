@@ -224,11 +224,7 @@ The user needs to register to the service. Registration works as an authenticati
 
 ### 6.6 Deployment diagram
 
-  * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
-  * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
-  * Miten olemassa oleva järjestelmä tulee karkeasti toimimaan
-
-![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
+![](http://student.labranet.jamk.fi/~H8705/systemproject/deplomentdiagram.png)
 
 
 ## 7 Pre-testing plan based on risks
