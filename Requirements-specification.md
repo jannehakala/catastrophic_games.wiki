@@ -1,3 +1,9 @@
+Vesa 2.3 ja 2.5
+Janne 3 ja 4
+Teemu 5
+Samuli 7 ja 8
+6 yhdessä
+
 ## Scarabeus-software requirements specification
 
 Document version 0.1.
