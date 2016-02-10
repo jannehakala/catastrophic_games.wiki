@@ -203,9 +203,7 @@ The user needs to register to the service. Registration works as an authenticati
   
 ### 6.4 Class Diagram
 
-  * Ainoastaan karkea kuvaus tarpeen ?
-
-![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
+![](http://student.labranet.jamk.fi/~H3298/classDiagram.png)
 
 ### 6.5 Sequence Diagram
 
