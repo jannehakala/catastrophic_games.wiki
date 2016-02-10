@@ -47,6 +47,7 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 ### 1.2 Client
 
 Kuokkanen Niilo, Senior Lecturer, School of Health and Social Studies
+
 Rahunen Eila, Senior Lecturer, School of Health and Social Studies
 
 ### 1.3 Supplier
@@ -55,12 +56,12 @@ JAMK ICT students
   
 ### 1.4 Schedule
 
-| Etappi | Alkaa | Loppuu | Vakavuus |
+| Task| Starts| Ends| Severity|
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Ensimmäinen asiakastapaaminen | 27.1.2016 | 27.1.2016 | P1 |
-| Mockupin esitys | 15.2.2016 | 15.2.2016 | P1 |
-| Dokumentaation esikatselmointi | 17.2.2016 | 17.2.2016 | P1 |
-| Projektisopimuksen allekirjoitus | 22.2.2016 | 22.2.2016 | P1 |
+| First Client meeting | 27.1.2016 | 27.1.2016 | P1 |
+| Presentation of the MockUp | 15.2.2016 | 15.2.2016 | P1 |
+| Documentation prereview | 17.2.2016 | 17.2.2016 | P1 |
+| Signing the Project contract | 22.2.2016 | 22.2.2016 | P1 |
 
 ## 2 Service and customers
 
@@ -129,7 +130,7 @@ The user needs to register to the service. Registration works as an authenticati
   * Practicing for exams and tents as well as in everyday studies
   * Pharmaceutical arithmetic and medicine identification exercises
   * Stats and response given by the game
-  * Crucial will be the drug agent identification, dosages and side-effects
+  * Crucial will be the drug agent identification, dosages and the side-effects
 
 ### 3.6 Feature 5: Additional
 
