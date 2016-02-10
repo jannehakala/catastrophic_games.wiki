@@ -90,11 +90,7 @@ JAMK ICT students
 
   * Customer 3: Sharon, 25, a graduated student. Mostly rehearsing.
 
-### 2.5 Customer Journey Maps
-
-  * Tarkennetaan kuvausta  ?
-
-### 2.6 Service Domain areas
+### 2.5 Service Domain areas
 
 The client wants the product to work on as many environments as possible. The product should work at least on the most popular internet browsers as well as on mobile devices. The client gave somewhat free will to implement the product in the way as the project team sees the best.
 
