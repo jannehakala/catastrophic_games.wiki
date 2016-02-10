@@ -14,7 +14,7 @@ Document version 0.1.
 
 ### Material classification
 
-Private/public(?)
+Public
 
 ### Permissions
 
@@ -46,7 +46,8 @@ The client wants the product to have both pharmaceutical arithmetics and medicin
 
 ### 1.2 Client
 
-Niilo Kuokkanen, Eila Rahunen
+Kuokkanen Niilo, Senior Lecturer, School of Health and Social Studies
+Rahunen Eila, Senior Lecturer, School of Health and Social Studies
 
 ### 1.3 Supplier
 
@@ -67,7 +68,7 @@ JAMK ICT students
 
   * Clients (Niilo Kuokkanen, Eila Rahunen)
   * Financier (JAMK)
-  * Student developers (Janne, Samuli, Teemu, Vesa)
+  * Student developers (Janne Hakala, Samuli Rasmus, Teemu Tuomela, Vesa Kivistö)
   * End users
   * Competitor
   * Bad man
@@ -105,42 +106,37 @@ The user needs to register to the service. Registration works as an authenticati
 
 ## 3 Features
 
-### 3.1 Feature 1
+### 3.1 Feature 1: Basic
 
   * Information of the drugs will be viewed from the database
   * Database and easy to access
+  * Registration to application (user accounts)
 
-### 3.2 Feature 2
+### 3.2 Feature 2: Definition
 
   * Drug identification
-  * Pelkkä muoto ei riitä -> muoto voi muuttua ja olla samankaltainen eri lääkkeillä. Antotapa osana tunnistusta, lääkeainekohtainen annostelutapa ei muutu
+  * Approximately one hundred predefined most common drugs
+  * Drug's form can variate and be similar to other drugs -> only the from identification will not be a valid method
+  * Dosage as part of the identification
 
-### 3.3 Feature 3
+### 3.4 Feature 3: Drugs
 
-  * Approximately one hundred pre defined most common drugs
+  * Classification of the drugs
+  * Painkillers, antibiotics, heart disease medicines and most common drugs
 
-### 3.4 Feature 4
-
-  * Lääkkeiden luokittelua
-  * Särkylääkkeet, antibiootit, reumalääkkeet, sydänsairauslääkkeet jne. Yleisimmin käytetyt lääkkeet.
-Infuusiolääkkeet pois -> ehkä myöhemmin nämä. Suomen lääkekulutuksen mukaan
-
-### 3.5 Feature 5
+### 3.5 Feature 4: In practice
 
   * Practicing for exams and tents as well as in everyday studies
   * Pharmaceutical arithmetic and medicine identification exercises
   * Stats and response given by the game
-  * Crucial will be drug agent identification, dosage and side-effects
+  * Crucial will be the drug agent identification, dosages and side-effects
 
-### 3.6 Feature 6
+### 3.6 Feature 5: Additional
 
-  * Rajaus opintojakson aiheen mukaan
-  * Mahdollisuus laajentaa aihealuetta käyttäjän kokemuksen mukaan.
+  * Limiting based on study module's topic
+  * Possibility to expand topics based on the user experience
+  * Giving ability to teachers to consider students results 
 
-### 3.7 Feature 7
-
-  * Registration to application (user accounts)
-  * Giving ability to techers to consider students results 
 
 ## 4 Use cases
 
