@@ -13,7 +13,11 @@ The goal of the project is to create an educational game to support the learning
 
 The project group is in contact with the client and executive committee and keeps them up to date with the project status. The project will follow a pre-determined schedule and its assigments. Each member of the project keeps track of the time spent working on the project.
 
-## 1.3 License
+## 1.3 Scope and restrictions
+
+Official brand names cannot be used due to copyright protection. The product will only contain the most important and frequently used drugs.
+
+## 1.4 License
 
 Licences of different parties are defined in the project contract.
 
