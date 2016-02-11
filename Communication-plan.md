@@ -11,7 +11,7 @@ The meaning of this communication plan is to define communication methods and ch
   2.	Streeing group of the project (Marko Rintamäki, Matti Mieskolainen, Tuula Kotikoski, Paavo Nelimarkka)
   3.	Client's representatives (Eila Rahunen, Niilo Kuokkanen)
 
-In this plan the base for the communication between the two stakeholders will be created.
+In this plan the base for the communication between the project group and the two stakeholders will be created.
 
 #	Usual communication channels
 
