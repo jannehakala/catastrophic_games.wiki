@@ -38,4 +38,4 @@ Viestinnässä ulkopuolisten kanssa käytetään projektiryhmäläisten omaa har
 
 #	Communication monitoring and reporting
 
-Viestinnän onnistumista arvioidaan projektin aikana jatkuvasti ja erityisesti viikko- ja ohjaajapalavereissä sekä viestintäopintojen yhteydessä. Mahdollisiin epäkohtiin puututaan välittömästi ja viestintäsuunnitelmaa muutetaan tarpeen niin vaatiessa.
+The success of communication will be estimated during the entire life cycle of the project and particularly in the week - and streering group meetings. Possible grievances will be intervened immediately and if necessary the communication plan will be changed targeted to those parts.
