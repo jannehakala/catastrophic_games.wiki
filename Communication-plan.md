@@ -20,8 +20,8 @@ Scarabeus -project group will have the following communication methods: telephon
 
 #	Inside communication
 
-Sisäisellä viestinnällä tarkoitetaan tässä viestintää projektiryhmän sisällä. Sen tavoitteena on välittää projektiin liittyvää informaatiota kaikille ryhmän jäsenille ja näin tukea ryhmän yhteistyötä ja edesauttaa ryhmän identiteetin muodostumista. Lisäksi sisäinen viestintä toimii kaiken ulkoisen viestinnän perustana.
-Scarabeus projektin sisäisessä viestinnässä käytetään sekä formaaleja että epävirallisia kanavia. Projektiryhmä kokoontuu maanantai-iltapäivisin ensimmäiseen tapaamiseen, jossa suunnitellaan tulevan viikon tehtävät ja kerrataan läpi edellisen viikon tapahtumat. Projektipäällikkö valmistelee viikon tulevat tehtävät ennalta määriteltyjen Sprint -aikataulutuksen mukaisesti. Kaikki projektiin liittyvä dokumentaatio säilytetään Github -wikissä, jota ryhmäläisten tulee aktiivisesti seurata ja päivittää.
+
+Internal communication refers to communication within the project group. Its aim is to convey information related to the project to all members of the group and thus to support group collaboration and contribute to the formation of the identity of the group. In addition, internal communication is the basis for all external communications. Communication about Scarabeus -project there is used both formal and informal channels. The project group will meet on Monday afternoons for the first meeting, which is planned  for taking look at the upcoming tasks for the week. The project manager prepares the coming weeks according to the Sprint tasks with pre-defined schedule. All documentation relating to the project is stored in the Github -wikis, which group members will actively monitor and update.
 
 #	Communication with the mentors
 
