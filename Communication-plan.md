@@ -21,7 +21,7 @@ Scarabeus -project group will have the following communication methods: telephon
 #	Inside communication
 
 
-Internal communication refers to communication within the project group. Its aim is to convey information related to the project to all members of the group and thus to support group collaboration and contribute to the formation of the identity of the group. In addition, internal communication is the basis for all external communications. Communication about Scarabeus -project there is used both formal and informal channels. The project group will meet on Monday afternoons for the first meeting, which is planned  for taking look at the upcoming tasks for the week. The project manager prepares the coming weeks according to the Sprint tasks with pre-defined schedule. All documentation relating to the project is stored in the Github -wikis, which group members will actively monitor and update.
+Internal communication refers to communication within the project group. Its aim is to convey information related to the project to all members of the group and thus to support group collaboration and contribute to the formation of the identity of the group. In addition, internal communication is the basis for all external communications. Communication about Scarabeus -project there is used both formal and informal channels. The project group will meet on Monday afternoons for the first meeting, which is planned  for taking look at the upcoming tasks for the week. The project manager prepares the coming weeks according to the Sprint tasks with pre-defined schedule. All documentation related to the project is stored in the Github -wikis, which group members will actively monitor and update.
 
 #	Communication with the mentors
 
