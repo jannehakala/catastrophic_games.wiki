@@ -16,7 +16,6 @@ In this plan the base for the communication between the two stakeholders will be
 
 Scarabeus -project group will have the following communication methods: telephone, email and the most common different writing and verbal communication forms. 
 
-# Models you use in textual communication
 
 #	Inside communication
 
