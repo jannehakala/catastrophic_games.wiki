@@ -25,7 +25,7 @@ Scarabeus projektin sisäisessä viestinnässä käytetään sekä formaaleja et
 
 #	Communication with the mentors
 
-The main channel of communication will be Github, Trello and Wednesdays director meetings. In addition to the above-mentioned communication channels, the most important means of communication is e-mail, other methods are used wherever possible and appropriate. Events related to the project from all crucial changes or informed of the directors at least with one of the above-mentioned channels. The most important events about the project will be informed to the directors with at least one of the above-mentioned channels.
+The main channel of communication will be Github, Trello and Wednesdays director meetings. In addition to the above-mentioned communication channels, the most important means of communication is e-mail, other methods are used wherever possible and appropriate. The most important events about the project will be informed to the directors with at least one of the above-mentioned channels.
 
 #	Communication with clients spokeperson
 Communication between the project group and client's representatives have a key role in a various meetings and appointments. These the regular ones are with the Executive Committee, which project manager prepares the agenda. In addition to the above is communication with email and telephone the primary channel. 
