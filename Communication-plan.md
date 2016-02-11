@@ -28,8 +28,7 @@ Scarabeus projektin sisäisessä viestinnässä käytetään sekä formaaleja et
 Projektiryhmän ja ohjaajien välisen viestinnän tehtävä on mahdollistaa ohjaajille esteetön ja täydellinen projektin seuranta ja sitä kautta antaa heille riittävät resurssit tukea projektin etenemistä. Keskeisin viestintäkanava tulee olemaan Github, Trello sekä keskiviikkoiset ohjaajapalaverit. Edellä mainittujen viestintäkanavien lisäksi tärkein viestintätapa on sähköposti, muita tapoja käytetään mahdollisuuksien mukaan ja tarvittaessa. Kaikista keskeisistä projektiin liittyvistä tapahtumista tiedotetaan ohjaajille ainakin yhdellä edellä mainituista kanavista.
 
 #	Communication with clients spokeperson
-
-Projektiryhmän ja toimeksiantajan edustajien välisessä viestinnässä ovat keskeisessä asemassa erilaiset kokoukset ja tapaamiset. Näistä säännöllisiä ovat johtoryhmän kokoukset, joihin esityslistan valmistelee projektipäällikkö. Edellisten lisäksi käytetään ensisijaisena viestintäkanavana sähköpostia ja toissijaisena puhelinta.
+Communication between the project group and client's representatives have a key role in a various meetings and appointments. These the regular ones are with the Executive Committee, which project manager prepares the agenda. In addition to the above is communication with email and telephone as the primary channel. 
 
 #Communication with third party
 
