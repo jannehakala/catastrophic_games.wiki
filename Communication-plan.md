@@ -7,7 +7,7 @@ The meaning of this communication plan is to define communication methods and ch
 #	Project sides
 
 ## We can separate projects sides for three different groups:
-  1.	Members of the Project group (Janne Hakala, Teemu Tuomela, Samuli Rasmus, Vesa Kivistö)
+  1.	Members of the project group (Janne Hakala, Teemu Tuomela, Samuli Rasmus, Vesa Kivistö)
   2.	Streeing group of the project (Marko Rintamäki, Matti Mieskolainen, Tuula Kotikoski, Paavo Nelimarkka)
   3.	Client's representatives (Eila Rahunen, Niilo Kuokkanen)
 
