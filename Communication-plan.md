@@ -33,7 +33,7 @@ Projektiryhmän ja toimeksiantajan edustajien välisessä viestinnässä ovat ke
 
 #Communication with third party
 
-Viestinnässä ulkopuolisten kanssa käytetään projektiryhmäläisten omaa harkintaa. Osalle ulkopuolisista sidosryhmistä (muut projektit, osa laitoksen henkilökunnasta) on mahdollisuus viestiä. Lisäksi ulkopuolisille sidosryhmille on tarjolla informaatiota Scarabeus -projektin www -sivustossa.
+Communication with externals will be considered inside the project group. For some of the external stakeholders it is possible to communicate. In addition to external stakeholders there are information available about Scarabeus -project on its web site.
 
 
 #	Communication monitoring and reporting
