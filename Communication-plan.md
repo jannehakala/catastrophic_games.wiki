@@ -2,8 +2,7 @@
 
 #	Introduction
 
-Tämä viestintäsuunnitelman tarkoituksena on määritellä Scarabeus -projektin yhteydessä käytetyt viestintämenetelmät ja  kanavat. Selkeällä ja yhdenmukaisella viestinnällä varmistetaan informaation kulku ja vaikutetaan projektin 
-laatutavoitteiden toteutumiseen.
+The meaning of this communication plan is to define communication methods and channels that are used in Scarabeus -project. Clear and uniform communication ensures that information will make its way through to all parties that are part of this project.
 
 #	Project sides
 
