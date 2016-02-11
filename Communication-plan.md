@@ -6,15 +6,16 @@ The meaning of this communication plan is to define communication methods and ch
 
 #	Project sides
 
-## We can separate projects sides for four different groups:
-  1.	Projektiryhmän jäsenet (Janne Hakala, Teemu Tuomela, Samuli Rasmus, Vesa Kivistö)
-  2.	Projektin ohjaajat (Marko Rintamäki, Matti Mieskolainen, Tuula Kotikoski, Paavo Nelimarkka)
-  3.	Toimeksiantajan edustajat (Eila Rahunen, Niilo Kuokkanen)
-Tässä suunnitelmassa luodaan pohja projektiryhmän ja kahden muun projektin sidosryhmän väliselle viestinnälle. 
+## We can separate projects sides for three different groups:
+  1.	Members of the Project group (Janne Hakala, Teemu Tuomela, Samuli Rasmus, Vesa Kivistö)
+  2.	Streeing group of the project (Marko Rintamäki, Matti Mieskolainen, Tuula Kotikoski, Paavo Nelimarkka)
+  3.	Client's representatives (Eila Rahunen, Niilo Kuokkanen)
+In this plan the base for the communication between the two stakeholders will be created.
 
 #	Usual communication channels
 
-Scarabeus projektilla on käytettävissään viestintää varten: puhelin, sähköposti sekä luonnollisesti erilaiset kirjallisen ja verbaalisen viestinnän muodot. 
+Scarabeus -project group will have the following communication methods: telephone, email and the most common different writing and verbal communication forms. 
+
 # Models you use in textual communication
 
 #	Inside communication
