@@ -209,8 +209,10 @@ The user needs to register to the service. Registration works as an authenticati
 
 ### 7.1 Identified risks and test targets
 
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
+  * Product are not available on time. -> Timetable
+  * End-user/Customer insists on new requirements. -> Testing and contract
+  * Team members do not work together efficiently 
+  * Amount of paperwork results in slower progress than expected
 
 
 ## 8 Publication plan and prioritization
