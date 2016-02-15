@@ -217,10 +217,7 @@ The user needs to register to the service. Registration works as an authenticati
 
 ## 8 Publication plan and prioritization
 
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
 
-Toiminnallisuudet ja toteuttamisjärjestys
 
   * Databases and UI-  February 2016 P1
   * UI and functionality - March 2016 P1
