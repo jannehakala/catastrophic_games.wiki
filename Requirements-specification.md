@@ -174,7 +174,7 @@ The user needs to register to the service. Registration works as an authenticati
 
 ### 6.1 Prototype introduction
 
-[Mockup](https://www.fluidui.com/editor/live/preview/p_1pqNTUq62W9h3V2dAdNopOvsKvT0GFTW.1455522093448)
+[Mockup](https://www.fluidui.com/editor/live/preview/p_1pqNTUq62W9h3V2dAdNopOvsKvT0GFTW.1455532149477)
 
 
 ### 6.2 Service/software architecture
