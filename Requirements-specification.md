@@ -222,11 +222,11 @@ Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.
 
 Toiminnallisuudet ja toteuttamisjärjestys
 
-  * Ominaisuus 1 - Maaliskuu 2019
-  * Ominaisuus 3 - Huhtikuu 2019
-  * Ominaisuus 5 - Toukokuu 2019
-  * Ominaisuus 2 - Syyskuu 2019
+  * Databases and UI-  February 2016 P1
+  * UI and functionality - March 2016 P1
+  * Working project and project release day  - April 2016 P1
 
 ### 8.1 Prioritization
 
   * How the charts will be interpret: P1 = The most severe, P3 = Essential, P5 = Trivial
+  * all the task are the most severe 
