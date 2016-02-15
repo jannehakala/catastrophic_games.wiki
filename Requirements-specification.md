@@ -33,7 +33,7 @@ Document owners, individuals given permissions to the document.
 
 ### 1.1 Description
 
-The client wants the product to have both pharmaceutical arithmetics and medicine identification. The product should be able to be used in everyday studies as well as practising for exercises. The product should have, for example, quizzes or practise exams. Medicine identification should comprehend proper medicine dosage, side effects and how the medicine effects, as in for which symptoms it is given. An user should be able to register and view their profile where their success with the quizzes and practise exams should be visible. Their profile should also have options to edit their information or change password or email.
+This document describes System project course's task. On this course project group will develope medicinal education game for Health care students. The client wants the product to have both pharmaceutical arithmetics and medicine identification. The product should be able to be used in everyday studies as well as practising for exercises. The product should have, for example, quizzes or practise exams. Medicine identification should comprehend proper medicine dosage, side effects and how the medicine effects, as in for which symptoms it is given. An user should be able to register and view their profile where their success with the quizzes and practise exams should be visible. Their profile should also have options to edit their information or change password or email.
 
 ### 1.2 Client
 
