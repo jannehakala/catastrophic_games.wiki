@@ -42,8 +42,7 @@ The group manager keeps the group members informed about the project schedule. E
 
 ## 3.1 Partition and phasing
 
-The project is divided in stages as follows:
-
+The project is roughly divided in stages as follows:
 
 ### Founding
 Establish a working group. The group creates a github repository, which will contain the source codes and documentation of the project.
@@ -59,6 +58,40 @@ Last tests and modifications will be made. The final documentation and possible 
 
 ### Conclusion
 Disband the project group.
+
+The project will be carried out in sprints. A sprint is one week long. After each sprint the team checks what tasks were completed during the sprint and which tasks carry on to the next one.
+
+
+The project also has predefined waypoints. The waypoints have the following requirements that have to be met to pass each waypoint:
+
+### Waypoint 0
+* Team established
+* Wiki in working order
+* Trello set up
+
+### Waypoint 1
+* Project plan including risk management plan and communication plan ready for review
+* Requirements specification ready for review
+* Mockup presented to client
+* Project contract ready to be signed
+* Flaws in documentation noted and checked on a later date
+* Testing areas mapped beforehand
+
+### Waypoint 2
+* Management team meeting + mid-term review
+* Fixes to project plan and requirements specification accepted
+* Project contract signed
+* Risk management plan updated to reflect changes
+* Requirements specification updated to reflect changes
+* Technical documentation in the making
+* Manual in the making
+* Accurate description of database
+* Source code organized in github
+
+### Waypoint 3
+* Selected version handed out for testing
+* Collect and document feedback from test group
+
 
 # 4. Quality assurance
 
