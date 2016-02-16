@@ -1,7 +1,7 @@
 
 ## 1 Description of project and finished product
 
-This document is part of the IIZP2010 System Project course held by JAMK university of applied sciences. This document describes the backgrounds, goals, assigments, stages, resources and organization of the project.
+This document is part of the IIZP2010 System Project course held by JAMK university of applied sciences. This document describes the backgrounds, goals, assignments, stages, resources and organization of the project.
 
 ## 1.1 Background and starting points
 
@@ -11,7 +11,7 @@ The goal of the project is to develop an educational game to support the learnin
 
 The goal of the project is to create an educational game to support the learning of nursing students. The game will be available online and is playable from the users network browser.
 
-The project group is in contact with the client and executive committee and keeps them up to date with the project status. The project will follow a pre-determined schedule and its assigments. Each member of the project keeps track of the time spent working on the project.
+The project group is in contact with the client and executive committee and keeps them up to date with the project status. The project will follow a pre-determined schedule and its assignments. Each member of the project keeps track of the time spent working on the project.
 
 ## 1.3 Scope and restrictions
 
@@ -25,18 +25,32 @@ Licences of different parties are defined in the project contract.
 
 ## 2.1 Presentation of organization
 
-The project group consists of four software engineering students, the execute committee and the representatives of the client.
+The project organization consists of four software engineering students, the execute committee and the representatives of the client.
 
 ### Project group
 The members of the project are introduced on the wiki-page [team introduction](https://github.com/jannehakala/catastrophic_games/wiki/Team-introduction).
 
 ### Executive committee
+The members of the executive committee are:
+* Rintamäki Marko
+* Mieskolainen Matti
+* Paavo Nelimarkka
+* Tuula Kotikosti
+* Representative of the client
+Meetings of the committee can also include experts of different areas.
 
-The members of the executive committee are Rintamäki Marko, Mieskolainen Matti, the representatives of the client and the project managers of each team. Meetings of the committee can also include experts of different areas.
+### Client
+JAMK School of Health and social studies.
 
 ## 2.2 Responsibilities and decision making process
 
 The group manager keeps the group members informed about the project schedule. Executive committee keeps group managers and all individual project groups informed about the client meetings, available resources and project review dates. Executive committee reviews all written documents before the project group can proceed to the next phase.
+
+### Committee responsibilities
+* Rintamäki Marko    - Course contents, process, schedules
+* Mieskolainen Matti - Meetings, reviews, quality assurance
+* Paavo Nelimarkka   - Github, mockup, web
+* Tuula Kotikosti    - English, communication, documentation
 
 # 3. Time goals of the project
 
@@ -93,6 +107,9 @@ The project has predefined waypoints. The waypoints have the following requireme
 * Selected version handed out for testing
 * Collect and document feedback from test group
 
+## 3.3 Gantt-chart
+Gantt-chart can be found as excel-document from the following link:
+[http://student.labranet.jamk.fi/~H8705/systemproject/ganttcg.xlsx](http://student.labranet.jamk.fi/~H8705/systemproject/ganttcg.xlsx)
 
 # 4. Quality assurance
 
