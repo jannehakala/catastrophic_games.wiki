@@ -42,6 +42,8 @@ The group manager keeps the group members informed about the project schedule. E
 
 ## 3.1 Partition and phasing
 
+The project will be carried out in sprints. A sprint is one week long. After each sprint the team checks what tasks were completed during the sprint and which tasks carry on to the next one.
+
 The project is roughly divided in stages as follows:
 
 ### Founding
@@ -59,10 +61,9 @@ Last tests and modifications will be made. The final documentation and possible 
 ### Conclusion
 Disband the project group.
 
-The project will be carried out in sprints. A sprint is one week long. After each sprint the team checks what tasks were completed during the sprint and which tasks carry on to the next one.
+## 3.2 Waypoints
 
-
-The project also has predefined waypoints. The waypoints have the following requirements that have to be met to pass each waypoint:
+The project has predefined waypoints. The waypoints have the following requirements that have to be met to pass each waypoint:
 
 ### Waypoint 0
 * Team established
