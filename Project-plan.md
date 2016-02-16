@@ -37,6 +37,7 @@ The members of the executive committee are:
 * Paavo Nelimarkka
 * Tuula Kotikosti
 * Representative of the client
+
 Meetings of the committee can also include experts of different areas.
 
 ### Client
