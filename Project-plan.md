@@ -158,19 +158,10 @@ The project has the following reinforcing plans:
 
 # 6. Project conclusion
 
+The project will be concluded on 25.4.2016. The client, executive committee and all members of the project should attend the conclusion event. The final report will be written before the last executive committee meeting. Final review and feedback are given 27-28.4.2016.
+
 ## 6.1 Transfer of end product, deployment
-The end product will be usable online and doesn't require installation from the client. Manuals and the final documentation can be found at the project wiki-pages.
+The end product is handed over to the client on 25.4.2016. The end product will be usable online and doesn't require installation from the client. Manuals and the final documentation can be found at the project wiki-pages.
 
 ## 6.2 Capturing, archiving and preservation of material produced by the project
 All material of the project will be saved on the github repository.
-
-## 6.3 Official conclusion of the project
-
-The end product is handed over to the client on 25.4.2016. The project end after review and feedback on 27-28.4.2016.
-
-## 6.4 Conclusion event
-The conclusion event of the project will be held on 25.4.2016. The client, executive committee and all members of the project attend this event.
-
-## 6.5 Project final report
-The final report will be written before the last executive committee meeting.
-
