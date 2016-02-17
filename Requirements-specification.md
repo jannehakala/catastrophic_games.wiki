@@ -224,4 +224,6 @@ The user needs to register to the service. Registration works as an authenticati
 
   * Databases and UI-  February 2016 P1
   * UI and functionality - March 2016 P1
-  * Working project and project release day  - April 2016 P1
+  * Testing project and project release day  - April 2016 P1
+
+ P1 = The most severe, P3 = Essential, P5 = Trivial, implemented only if there is extra time and the feature is actually needed.
