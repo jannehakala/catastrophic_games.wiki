@@ -229,6 +229,7 @@ The user needs to register to the service. Registration works as an authenticati
   * MockUp presentation to client and feedback - February P1
   * Finishing the documents and signing the project contract - February P1
   * Databases and UI - February 2016 P1
+  * Actual work starts - March 2016 P1
   * First prototype testing - March 2016 P1
   * Fixes - March 2016 P3
   * Testing project and project release day - April 2016 P1
