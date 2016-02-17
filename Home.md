@@ -17,8 +17,8 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Project plan](project-plan) | Teemu | | | |
 | [Communication plan](communication-plan)| Samuli | | | |
 | [Risk management plan](risk-management-plan) | Vesa | | | |
-| [Project contract](project-contract) | All | | | |
 | [Requirements specification](requirements-specification) | Janne | | | |
+| [Project contract](project-contract) | All | | | |
 | [Technical documentation](technical-documentation) | | | | |
 | [Manual & documentation](manual-&-documentation) | | | | |
 | [Checklist](checklist) | | | | |
