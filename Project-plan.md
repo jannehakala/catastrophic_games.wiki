@@ -1,30 +1,26 @@
 
 ## 1 Description of project and finished product
-
 This document is part of the IIZP2010 System Project course held by JAMK university of applied sciences. This document describes the backgrounds, goals, assignments, stages, resources and organization of the project.
 
 ## 1.1 Background and starting points
-
 The goal of the project is to develop an educational game to support the learning of nursing students. The client of the project is JAMK School of Health and social studies. This project is done as a part of the IIZP2010 System Project course held by JAMK university of Applied Sciences.
 
 ## 1.2 Goals and assignments
-
 The goal of the project is to create an educational game to support the learning of nursing students. The game will be available online and is playable from the users network browser.
 
 The project group is in contact with the client and executive committee and keeps them up to date with the project status. The project will follow a pre-determined schedule and its assignments. Each member of the project keeps track of the time spent working on the project.
 
 ## 1.3 Scope and restrictions
-
 Official brand names cannot be used due to copyright protection. The product will only contain the most important and frequently used drugs.
 
-## 1.4 License
+## 1.4 Workload and price estimates
+Each member is tasked with 100 hours or work as per course recommendation. This totals to around 400 hours. Work is valued at 50€ per hour. Final cost estimate is 20 000€.
 
+## 1.5 License
 Licences of different parties are defined in the project contract.
 
 # 2. Project organization
-
 ## 2.1 Presentation of organization
-
 The project organization consists of four software engineering students, the execute committee and the representatives of the client.
 
 ### Project group
@@ -44,7 +40,6 @@ Meetings of the committee can also include experts of different areas.
 JAMK School of Health and social studies.
 
 ## 2.2 Responsibilities and decision making process
-
 The group manager keeps the group members informed about the project schedule. Executive committee keeps group managers and all individual project groups informed about the client meetings, available resources and project review dates. Executive committee reviews all written documents before the project group can proceed to the next phase.
 
 ### Responsibilities of group members
@@ -60,12 +55,7 @@ The group manager keeps the group members informed about the project schedule. E
 * Tuula Kotikosti    - English, communication, documentation
 
 # 3. Time goals of the project
-
-## 3.1 Workload estimates
-Each member is tasked with 100 hours or work as per course recommendation.
-
-## 3.2 Partition and phasing
-
+## 3.1 Partition and phasing
 The project will be carried out in sprints. A sprint is one week long. After each sprint the team checks what tasks were completed during the sprint and which tasks carry on to the next one.
 
 The project is roughly divided in stages as follows:
@@ -85,8 +75,7 @@ Last tests and modifications will be made. The final documentation and possible 
 ### Conclusion
 Disband the project group.
 
-## 3.3 Waypoints
-
+## 3.2 Waypoints
 The project has predefined waypoints. The waypoints have the following requirements that have to be met to pass each waypoint:
 
 ### Waypoint 0
@@ -117,14 +106,13 @@ The project has predefined waypoints. The waypoints have the following requireme
 * Selected version handed out for testing
 * Collect and document feedback from test group
 
-## 3.4 Gantt-chart
+## 3.3 Gantt-chart
 Gantt-chart can be found as excel-document from the following link:
 [http://student.labranet.jamk.fi/~H8705/systemproject/ganttcg.xlsx](http://student.labranet.jamk.fi/~H8705/systemproject/ganttcg.xlsx)
 
 # 4. Quality assurance
 
 ## 4.1 Acceptance procedure of mid-term and end results
-
 Executive committee reviews all written documents before the project group can proceed to the next phase.
 
 ## 4.2 Documentation
