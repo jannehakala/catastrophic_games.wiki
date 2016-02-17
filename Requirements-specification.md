@@ -222,12 +222,6 @@ The user needs to register to the service. Registration works as an authenticati
 ## 8 Publication plan and prioritization
 
 
-
   * Databases and UI-  February 2016 P1
   * UI and functionality - March 2016 P1
   * Working project and project release day  - April 2016 P1
-
-### 8.1 Prioritization
-
-  * How the charts will be interpret: P1 = The most severe, P3 = Essential, P5 = Trivial
-  * all the task are the most severe 
