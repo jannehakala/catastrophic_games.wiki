@@ -111,7 +111,9 @@ Jyväskylä _._.2016
 
 Client University of Applied Sciences Health Care  / IT Project Medicine game
 
-Firstname Lastname
+Clients
+Firstname 
+Lastname
 
 
 Task/Title
@@ -119,7 +121,8 @@ Task/Title
 ***
 
 
-Firstname Lastname
+Firstname 
+Lastname
 
 
 Task/Title
