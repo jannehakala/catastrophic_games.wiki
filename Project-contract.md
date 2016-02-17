@@ -112,11 +112,10 @@ Jyväskylä _._.2016
 Client University of Applied Sciences Health Care  / IT Project Medicine game
 
 Clients
-Firstname 
-Lastname
+
+Niilo Kuokkanen
 
 
-Task/Title
 
 ***
 
