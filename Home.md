@@ -14,11 +14,11 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Time management](time-management) | | | | |
 | [Team introduction](team-introduction) | | | | |
 | [Schedule & resources](schedule-&-resources) | | | | |
-| [Project plan](project-plan) | | | | |
-| [Communication plan](communication-plan)| | | | |
+| [Project plan](project-plan) | Teemu | | | |
+| [Communication plan](communication-plan)| Samuli | | | |
 | [Risk management plan](risk-management-plan) | Vesa | | | |
-| [Project contract](project-contract) | | | | |
-| [Requirements specification](requirements-specification) | | | | |
+| [Project contract](project-contract) | All | | | |
+| [Requirements specification](requirements-specification) | Janne | | | |
 | [Technical documentation](technical-documentation) | | | | |
 | [Manual & documentation](manual-&-documentation) | | | | |
 | [Checklist](checklist) | | | | |
