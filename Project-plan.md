@@ -47,6 +47,12 @@ JAMK School of Health and social studies.
 
 The group manager keeps the group members informed about the project schedule. Executive committee keeps group managers and all individual project groups informed about the client meetings, available resources and project review dates. Executive committee reviews all written documents before the project group can proceed to the next phase.
 
+### Responsibilities of group members
+* Hakala Janne - Team management, documentation
+* Kivistö Vesa - Programming, documentation
+* Rasmus Samuli - Database, documentation
+* Tuomela Teemu - Programming, documentation
+
 ### Committee responsibilities
 * Rintamäki Marko    - Course contents, process, schedules
 * Mieskolainen Matti - Meetings, reviews, quality assurance
