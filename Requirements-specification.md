@@ -213,20 +213,21 @@ The user needs to register to the service. Registration works as an authenticati
 
 ### 7.1 Identified risks and test targets
 
-  * Product are not available on time. -> Timetable
-  * End-user/Customer insists on new requirements. -> Testing and contract
+  * Product is not available on time -> timetable
+  * End-user/Client insists for new requirements -> changing and testing 
   * Team members do not work together efficiently 
+  * Team member decides to quit the project
+  * All data for the game suddenly lost
   * Amount of paperwork results in slower progress than expected
 
 
 ## 8 Publication plan and prioritization
 
   * Forming project group - January P1
-  * Mergin together with group - January P3
+  * Mergin together with the group - January P3
   * Writing first documents on GitHub P1
-  * Finishing documents - February P1
   * MockUp presentation to client and feedback - February P1
-  * Finishing documents and signing the project contract - February P1
+  * Finishing the documents and signing the project contract - February P1
   * Databases and UI - February 2016 P1
   * First prototype testing - March 2016 P1
   * Fixes - March 2016 P3
