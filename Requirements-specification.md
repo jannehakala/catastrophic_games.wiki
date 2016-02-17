@@ -40,9 +40,7 @@ This document describes System project course's task. On this course project gro
 Kuokkanen Niilo, Senior Lecturer, School of Health and Social Studies
 
 niilo.kuokkanen@jamk.fi
-
 Rahunen Eila, Senior Lecturer, School of Health and Social Studies
-
 eila.rahunen@jamk.fi
 
 ### 1.3 Supplier
