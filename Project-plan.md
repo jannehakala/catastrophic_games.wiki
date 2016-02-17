@@ -61,18 +61,23 @@ The project will be carried out in sprints. A sprint is one week long. After eac
 The project is roughly divided in stages as follows:
 
 ### Founding
+Sprint 0
 Establish a working group. The group creates a github repository, which will contain the source codes and documentation of the project.
 
 ### Design
+Sprint 1-6
 The group gets familiar with the given assignment and carries out background research on the subject. The requirements specification plan is written based on client interviews. Other created documents are project plan, risk management plan, communication plan and project contract.
 
 ### Production
+Sprint 7-12
 Start developing the product based on the requirements specification. Testing will be conducted during the production phase. The requirements specification can be altered based on client interviews and testing.
 
 ### Deployment
+Sprint 13-14
 Last tests and modifications will be made. The final documentation and possible manuals will be written during this phase. The end product is presented and handed over to the client for use.
 
 ### Conclusion
+Sprint 15
 Disband the project group.
 
 ## 3.2 Waypoints
