@@ -61,7 +61,10 @@ The group manager keeps the group members informed about the project schedule. E
 
 # 3. Time goals of the project
 
-## 3.1 Partition and phasing
+## 3.1 Workload estimates
+Each member is tasked with 100 hours or work as per course recommendation.
+
+## 3.2 Partition and phasing
 
 The project will be carried out in sprints. A sprint is one week long. After each sprint the team checks what tasks were completed during the sprint and which tasks carry on to the next one.
 
@@ -82,7 +85,7 @@ Last tests and modifications will be made. The final documentation and possible 
 ### Conclusion
 Disband the project group.
 
-## 3.2 Waypoints
+## 3.3 Waypoints
 
 The project has predefined waypoints. The waypoints have the following requirements that have to be met to pass each waypoint:
 
@@ -114,7 +117,7 @@ The project has predefined waypoints. The waypoints have the following requireme
 * Selected version handed out for testing
 * Collect and document feedback from test group
 
-## 3.3 Gantt-chart
+## 3.4 Gantt-chart
 Gantt-chart can be found as excel-document from the following link:
 [http://student.labranet.jamk.fi/~H8705/systemproject/ganttcg.xlsx](http://student.labranet.jamk.fi/~H8705/systemproject/ganttcg.xlsx)
 
