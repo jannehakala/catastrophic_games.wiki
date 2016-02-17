@@ -221,9 +221,15 @@ The user needs to register to the service. Registration works as an authenticati
 
 ## 8 Publication plan and prioritization
 
-
-  * Databases and UI-  February 2016 P1
-  * UI and functionality - March 2016 P1
-  * Testing project and project release day  - April 2016 P1
+  * Forming project group - January P1
+  * Mergin together with group - January P3
+  * Writing first documents on GitHub P1
+  * Finishing documents - February P1
+  * MockUp presentation to client and feedback - February P1
+  * Finishing documents and signing the project contract - February P1
+  * Databases and UI - February 2016 P1
+  * First prototype testing - March 2016 P1
+  * Fixes - March 2016 P3
+  * Testing project and project release day - April 2016 P1
 
  P1 = The most severe, P3 = Essential, P5 = Trivial, implemented only if there is extra time and the feature is actually needed.
