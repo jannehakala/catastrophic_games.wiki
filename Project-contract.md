@@ -113,11 +113,9 @@ Client University of Applied Sciences Health Care  / IT Project Medicine game
 
 Clients
 
+_____________________________________________
+
 Niilo Kuokkanen
-
-
-
-***
 
 
 Firstname 
