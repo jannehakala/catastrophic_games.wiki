@@ -231,4 +231,5 @@ The user needs to register to the service. Registration works as an authenticati
   * First prototype testing - March 2016 P1
   * Fixes - March 2016 P3
   * Testing project and project release day - April 2016 P1
-P1 = The most severe, P3 = Essential, P5 = Trivial, implemented only if there is extra time and the feature is actually needed.
+
+**P1 = The most severe, P3 = Essential, P5 = Trivial, implemented only if there is extra time and the feature is actually needed.
