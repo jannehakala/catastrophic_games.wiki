@@ -146,7 +146,7 @@ The user needs to register to the service. Registration works as an authenticati
    * [Risk management plan](https://github.com/jannehakala/catastrophic_games/wiki/risk-management-plan)
 
 ### 5.2 Technical Requirements
-| Requirement ID | Description | Type | Responsibility | Severity | Priority | 
+| Requirement ID | Description | Type | Responsibility | Severity|
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |FR001| The service must work on as many browsers as possible | Technical | Everyone | P1 |
 |FR002| Mobile support | Technical | Everyone | P1 |
@@ -155,7 +155,7 @@ The user needs to register to the service. Registration works as an authenticati
 
 ### 5.3 Functional Requirements
 
-| Requirement ID | Description | Type | Responsibility | Severity | Priority | 
+| Requirement ID | Description | Type | Responsibility | Severity |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |IFR001| The user can register to the service | Functional | Everyone | P1 |
 |IFR002| The user can change their account password if needed | Functional |  Everyone | P3 |
@@ -165,7 +165,7 @@ The user needs to register to the service. Registration works as an authenticati
 
 ### 5.4 Non-Functional Requirements
 
-|Requirement ID|Description|Type|Responsibility|Severity|Priority| 
+|Requirement ID|Description|Type|Responsibility|Severity|
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAL0201|The service must be scalable to 1000 simultaneous users|Scalability|Everyone| P1 |
 |VAL0202|The service must be available during working hours(8 - 16)|Stability|Everyone| P1 |
