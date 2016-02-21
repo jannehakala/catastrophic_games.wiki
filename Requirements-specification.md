@@ -226,7 +226,7 @@ The user needs to register to the service. Registration works as an authenticati
 ![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/roadmap.png)
 
   * Forming project group - January P1
-  * Mergin together with the group - January P3
+  * Merging together with the group - January P3
   * Writing first documents on GitHub P1
   * MockUp presentation to client and feedback - February P1
   * Finishing the documents and signing the project contract - February P1
