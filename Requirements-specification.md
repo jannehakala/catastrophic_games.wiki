@@ -223,6 +223,8 @@ The user needs to register to the service. Registration works as an authenticati
 
 ## 8 Publication plan and prioritization
 
+![](http://student.labranet.jamk.fi/~H9073/ohjelmistoprojekti/roadmap.png)
+
   * Forming project group - January P1
   * Mergin together with the group - January P3
   * Writing first documents on GitHub P1
