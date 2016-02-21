@@ -117,8 +117,8 @@ The project has predefined waypoints. The waypoints have the following requireme
 * Collect and document feedback from test group
 
 ## 3.3 Gantt-chart
-Gantt-chart can be found as excel-document from the following link:
-[http://student.labranet.jamk.fi/~H8705/systemproject/ganttcg.xlsx](http://student.labranet.jamk.fi/~H8705/systemproject/ganttcg.xlsx)
+![Gantt](http://student.labranet.jamk.fi/~H8705/systemproject/ganttscrempty.PNG)
+
 
 # 4. Quality assurance
 
