@@ -130,7 +130,3 @@ Vesa Kivistö			Samuli Rasmus
 
 ***
 
-
-
-
-Other project group members (and print name):
