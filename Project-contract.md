@@ -105,24 +105,26 @@ The Agreement may not be transferred without a prior written permission from the
 Contract end's when the management has decided that the project task have been completed or by the separated contract declared. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred.
 
 # 18 Signature and date
-This Agreement shall become effective upon signing by both Contracting Parties. Two identical copies of the Agreement have been made, one for each Contracting Party.
+This Agreement shall become effective upon signing by both Contracting Parties. Three identical copies of the Agreement have been made, one for each Contracting Party.
 
 Jyväskylä _._.2016 
 
-Client University of Applied Sciences Health Care  / IT Project Medicine game
+Client University of Applied Sciences Health Care / IT Project Medicine game
+Client			Management team representative
 
-Clients
+_____________________		_____________________
+Niilo Kuokkanen		        Marko Rintamäki
 
-_____________________________________________
-
-Niilo Kuokkanen
-
-
-Firstname 
-Lastname
+Project group
 
 
-Task/Title
+_____________________		_____________________
+Janne Hakala			Teemu Tuomela
+
+
+_____________________		_____________________
+Vesa Kivistö			Samuli Rasmus	
+
 
 
 ***
