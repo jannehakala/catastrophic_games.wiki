@@ -111,7 +111,7 @@ In Jyväskylä 22nd February 2016
 
 Client University of Applied Sciences Health Care / IT Project Medicine game
 
-Client&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Management team representative
+Client Management team representative
 
 _____________________		_____________________
 Niilo Kuokkanen                 Marko Rintamäki
