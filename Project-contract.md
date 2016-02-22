@@ -1,6 +1,6 @@
 
 
-#Contract of student project collaboration 
+#Contract of student project collaboration of Scarabeus project
 
 #1 Contract's parties
 
