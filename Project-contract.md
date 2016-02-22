@@ -110,11 +110,11 @@ This Agreement shall become effective upon signing by both Contracting Parties. 
 In Jyväskylä 22nd February 2016 
 
 Client University of Applied Sciences Health Care / IT Project Medicine game
-
-Client			Management team representative
+//
+Client			        Management team representative
 
 _____________________		_____________________
-Niilo Kuokkanen		        Marko Rintamäki
+Niilo Kuokkanen                 Marko Rintamäki
 
 Project group
 
@@ -127,6 +127,6 @@ _____________________		_____________________
 Vesa Kivistö			Samuli Rasmus	
 
 
-
+//
 ***
 
