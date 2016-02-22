@@ -107,9 +107,10 @@ Contract end's when the management has decided that the project task have been c
 # 18 Signature and date
 This Agreement shall become effective upon signing by both Contracting Parties. Three identical copies of the Agreement have been made, one for each Contracting Party.
 
-Jyväskylä _._.2016 
+In Jyväskylä 22nd February 2016 
 
 Client University of Applied Sciences Health Care / IT Project Medicine game
+
 Client			Management team representative
 
 _____________________		_____________________
