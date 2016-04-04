@@ -43,11 +43,12 @@ Määritetään, mitä järjestelmä tässä ympäristössä tekee, ja käyttä�
 
 ### 2.3		Laitteistoympäristö
 
-Kuvataan laitteistoympäristö, jossa järjestelmä toimii. Esimerkiksi mitä oheislaitteita tarvitaan, mitä keskusyksiköltä odotetaan, mitä laitteiden ominaisuuksia ohjelma hyödyntää, mitkä laitteiston ominaisuudet ra-joittavat teknisiä ratkaisuja ja millaiset ovat liittymät muihin tietoko-neisiin.
+This software runs on Heroku appserver and pulls the code files from Github repository. Therefore this app will run basically on any computer with newest browser version. There is not any special libraries used that needs to be installed or anything else.
 
 ### 2.4		Ohjelmistoympäristö
 
-Esitetään järjestelmän ohjelmistoympäristö tarkkoine versioineen: käyt-töjärjestelmä, kääntäjä, muut apuvälineet, tietokantaohjelmisto, tieto-liikenneohjelmisto, www-selain, liittymät muihin ohjelmistoihin ja so-velluksiin sekä muut laitteistossa yhtä aikaa ajettavat ohjelmat. Tarvit-taessa voidaan selittää myös kehitys- ja testausympäristö. 
+Software has been tested on Windows 10 -system with Google Chrome -browser (Version 49.0.2623.110) and with Mozilla Firefox -browser (Version 45.0.1). All the code files has been written with PHP, SQL, HTML and CSS. 
+
 
 ### 2.5		Toteutuksen keskeiset reunaehdot
 
