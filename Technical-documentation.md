@@ -53,6 +53,10 @@ Software has been tested on Windows 10 -system with Google Chrome -browser (Vers
 
 - Function and variable names have to be descriptive
 
+- Product has to work on computer, tablet and mobile
+
+- User's password must be crypted with some algorithm
+
 
 Mainitaan tärkeät reunaehdot. Ne ovat usein asiakkaalta vaatimuksia.  Niitä voivat olla esimerkiksi toteutuslaitteisto, ohjelmisto, lait tai ase-tukset, vasteajat, kriittisyys, oikeellisuus, turvallisuus ja ohjelmointikie-li.
 Tässä voidaan mainita myös ohje dokumentin sekä koodin komment-tien, muuttujien ja funktioiden yms. kielisyydestä.
