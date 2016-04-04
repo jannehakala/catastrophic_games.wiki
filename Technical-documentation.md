@@ -18,6 +18,18 @@ This Scarabeus -product is pointed towards Health care students who need some te
 Describes how the software works, how it has been tested, what is the basic user's environment and what
 languages has been used. 
 
+**Chapter 3:**
+
+**Chapter 4:**
+
+**Chapter 5:**
+
+**Chapter 6:**
+
+**Chapter 7:**
+
+**Chapter 8:**
+
 Kohdassa kuvataan dokumentin rakenne, sisältö ja organisointi; mitä missäkin luvussa käsitellään. Tämä on tärkeää varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
 Mikäli ensimmäinen luku on kokonaisuudessaan samalla sivulla kuin tämä kohta (1.5 yleiskatsaus) tai se on kovin lyhyt, ei sitä tarvitse tässä kohdassa mainita, vaan voidaan aloittaa luvun 2 asioista.
 Kunkin luvun sisältöä kuvataan enemmän kuin mitä pelkkä sisällysluet-telon selaaminen kertoo.
