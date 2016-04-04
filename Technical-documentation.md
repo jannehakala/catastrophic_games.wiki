@@ -34,28 +34,25 @@ Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät 
 
 User's environment in this software is based on login and registration screens and then main screen. User can do some exercises and finally an exam to test their knowledge on current subject. User can check some old exercises and system will draw some graphical diagram about how the user managed on those exercises.
 
-### 2.1		Sovellusalueen kuvaus
-Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n opintotoimiston salivarausjärjestelmä.
+### 2.1		Software area description
 
-### 2.2		Järjestelmän liittyminen ympäristöönsä
+This software is included in Health care students teaching methods.
 
-Määritetään, mitä järjestelmä tässä ympäristössä tekee, ja käyttääkö kuvattu järjestelmä muita ohjelmia tai järjestelmiä, eli onko se jonkin suuremman järjestelmän osa.
-
-### 2.3		Laitteistoympäristö
+### 2.2		Hardware environment
 
 This software runs on Heroku appserver and pulls the code files from Github repository. Therefore this app will run basically on any computer with newest browser version. There is not any special libraries used that needs to be installed or anything else.
 
-### 2.4		Ohjelmistoympäristö
+### 2.3		Software environment
 
 Software has been tested on Windows 10 -system with Google Chrome -browser (Version 49.0.2623.110) and with Mozilla Firefox -browser (Version 45.0.1). All the code files has been written with PHP, SQL, HTML and CSS. 
 
 
-### 2.5		Toteutuksen keskeiset reunaehdot
+### 2.4		Toteutuksen keskeiset reunaehdot
 
 Mainitaan tärkeät reunaehdot. Ne ovat usein asiakkaalta vaatimuksia.  Niitä voivat olla esimerkiksi toteutuslaitteisto, ohjelmisto, lait tai ase-tukset, vasteajat, kriittisyys, oikeellisuus, turvallisuus ja ohjelmointikie-li.
 Tässä voidaan mainita myös ohje dokumentin sekä koodin komment-tien, muuttujien ja funktioiden yms. kielisyydestä.
 
-### 2.6		Sopimukset ja standardit
+### 2.5		Sopimukset ja standardit
 
 Jos käytetään standardien ja/tai eri sopimusten mukaisia suunnittelu-menetelmiä, kuvaustapoja, dokumentointimalleja tms., niin ne maini-taan. Kuvataan myös mahdollisesti valmisosien käyttö ja niiden ni-meämissäännöt (tarvittaessa viittaus liitteeseen tai omaan dokument-tiinsa).
 Myös erilaiset direktiivit, viranomaismääräykset ja ohjeistot mainitaan, mikäli ne vaikuttavat suunnitteluun. Tässä ne voi mainita nimeltä ja kohdassa 1.5 esitetään koko lähde tarkasti.
