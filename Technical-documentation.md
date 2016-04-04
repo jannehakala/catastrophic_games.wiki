@@ -10,27 +10,18 @@ Document is pointed to subcontractor's coders.
 ### 1.2		Product and environment
 This Scarabeus -product is pointed towards Health care students who need some testing about their knowledge on common drug agents and drug identification and also drug calculation. Software can be used on Windows, Linux and OS X with newest version of the browser (In example: Google Chrome/Mozilla Firefox). Mobile support is also available.
 
-### 1.3		Määritelmät, merkintätavat ja lyhenteet 
 
-Selitetään aakkosjärjestyksessä sanat ja käsitteet, jotka eivät ole lukijal-le tuttuja, tai joiden voidaan ajatella tuottavan sekaannuksia erikoisella käytöllään tai jotka eivät yleisesti ole tiedossa. Nämä kannattaa esittää aakkosjärjestyksessä. Esim. ASCII-merkistöstä ilmoitetaan, onko se 7-bittinen (esim. ISO 10646) tai 8-bittinen (esim. ISO 8859-1).
-### 1.4		Viitteet
-Luetellaan viittaukset muihin lähteisiin (dokumentit, standardit, käsi-kirjat, tyyliohjeet, jne.) viitteen mukaan aakkosjärjestyksessä. Viitteistä ilmoitetaan nimi, versio, päiväys ja mistä ne ovat löydettävis-sä. Viitteiksi voidaan laittaa esimerkiksi:
+### 1.3 	Overview to document
 
-  * dokumentit, joihin on viitattu (esim. määrittely)
-  * dokumentit, jotka liittyvät systeemiin tai sen rakentamiseen
-  * lisätiedot
-  * (koodaus)tyyliohjeet. 
-  * Mikäli suunnittelu ei kata koko määrittelyä, se mainitaan tässä. Samalla selvitetään, mitä muita suunnitteluvaiheen dokumentteja on olemassa. 
-  * Esimerkiksi tietokannan tai käyttöliittymän suunnittelu on voitu irrot-taa omaksi dokumentikseen).
-
-### 1.5		Yleiskatsaus dokumenttiin 
+Chapter 2: Describes how the software works, how it has been tested, what is the basic user's environment and what
+languages has been used. 
 
 Kohdassa kuvataan dokumentin rakenne, sisältö ja organisointi; mitä missäkin luvussa käsitellään. Tämä on tärkeää varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
 Mikäli ensimmäinen luku on kokonaisuudessaan samalla sivulla kuin tämä kohta (1.5 yleiskatsaus) tai se on kovin lyhyt, ei sitä tarvitse tässä kohdassa mainita, vaan voidaan aloittaa luvun 2 asioista.
 Kunkin luvun sisältöä kuvataan enemmän kuin mitä pelkkä sisällysluet-telon selaaminen kertoo.
 Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät järjestelmän pääosien luokkakaaviot.
 
-## 2.		System's outline
+## 2.		Software's outline
 
 User's environment in this software is based on login and registration screens and then main screen. User can do some exercises and finally an exam to test their knowledge on current subject. User can check some old exercises and system will draw some graphical diagram about how the user managed on those exercises.
 
@@ -57,15 +48,7 @@ Software has been tested on Windows 10 -system with Google Chrome -browser (Vers
 
 - User's password must be crypted with some algorithm
 
-
-Mainitaan tärkeät reunaehdot. Ne ovat usein asiakkaalta vaatimuksia.  Niitä voivat olla esimerkiksi toteutuslaitteisto, ohjelmisto, lait tai ase-tukset, vasteajat, kriittisyys, oikeellisuus, turvallisuus ja ohjelmointikie-li.
-Tässä voidaan mainita myös ohje dokumentin sekä koodin komment-tien, muuttujien ja funktioiden yms. kielisyydestä.
-
-### 2.5		Sopimukset ja standardit
-
-Jos käytetään standardien ja/tai eri sopimusten mukaisia suunnittelu-menetelmiä, kuvaustapoja, dokumentointimalleja tms., niin ne maini-taan. Kuvataan myös mahdollisesti valmisosien käyttö ja niiden ni-meämissäännöt (tarvittaessa viittaus liitteeseen tai omaan dokument-tiinsa).
-Myös erilaiset direktiivit, viranomaismääräykset ja ohjeistot mainitaan, mikäli ne vaikuttavat suunnitteluun. Tässä ne voi mainita nimeltä ja kohdassa 1.5 esitetään koko lähde tarkasti.
-Otetaan kantaa myös projektin aineiston luottamuksellisuuteen mikäli siitä on aiheellista mainita. Luottamuksellisuuteen liittyviä asioita ovat esimerkiksi: jakelu, säilytys, vanhojen versioiden hävittäminen jne.
+- Programming language is not restricted
 
 ## 3.		ARKKITEHTUURIN KUVAUS
 
