@@ -30,8 +30,9 @@ Mikäli ensimmäinen luku on kokonaisuudessaan samalla sivulla kuin tämä kohta
 Kunkin luvun sisältöä kuvataan enemmän kuin mitä pelkkä sisällysluet-telon selaaminen kertoo.
 Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät järjestelmän pääosien luokkakaaviot.
 
-## 2.		JÄRJESTELMÄN YLEISKUVAUS
-Luvussa esitetään toteutettavan järjestelmän yleiskuvaus, johdatus asi-akkaan ympäristöön ja sovellusalueeseen.
+## 2.		System's outline
+
+User's environment in this software is based on login and registration screens and then main screen. User can do some exercises and finally an exam to test their knowledge on current subject. User can check some old exercises and system will draw some graphical diagram about how the user managed on those exercises.
 
 ### 2.1		Sovellusalueen kuvaus
 Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n opintotoimiston salivarausjärjestelmä.
