@@ -6,7 +6,7 @@ Esitetään dokumentin tarkoitus, miksi se on tehty ja mihin tarkoituk-seen ja k
 Luetellaan, mitä asioita dokumentissa kuvataan; varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
 Määritetään suunnittelun kattavuus suhteessa määrittelyyn. Mikäli suunnittelu ei kata koko määrittelyä tulee se mainita tässä (eli mitä muita suunnitteluvaiheen dokumentteja on olemassa, esim. jos käyttö-liittymän tai tietokannan suunnittelu on irrotettu omiksi dokumenteik-seen).
 ### 1.2		Product and environment
-This Scarabeus -product is pointed towards Health care students who need some testing about their knowledge on common drugs agents and drug identification and also drug calculation. Software can be used on Windows, Linux and OS X with newest version of browser (In example: Google Chrome/Mozilla Firefox). Mobile support is also available.
+This Scarabeus -product is pointed towards Health care students who need some testing about their knowledge on common drug agents and drug identification and also drug calculation. Software can be used on Windows, Linux and OS X with newest version of the browser (In example: Google Chrome/Mozilla Firefox). Mobile support is also available.
 
 ### 1.3		Määritelmät, merkintätavat ja lyhenteet 
 Selitetään aakkosjärjestyksessä sanat ja käsitteet, jotka eivät ole lukijal-le tuttuja, tai joiden voidaan ajatella tuottavan sekaannuksia erikoisella käytöllään tai jotka eivät yleisesti ole tiedossa. Nämä kannattaa esittää aakkosjärjestyksessä. Esim. ASCII-merkistöstä ilmoitetaan, onko se 7-bittinen (esim. ISO 10646) tai 8-bittinen (esim. ISO 8859-1).
