@@ -47,8 +47,9 @@ This software runs on Heroku appserver and pulls the code files from Github repo
 Software has been tested on Windows 10 -system with Google Chrome -browser (Version 49.0.2623.110) and with Mozilla Firefox -browser (Version 45.0.1). All the code files has been written with PHP, SQL, HTML and CSS. 
 
 
-### 2.4		Toteutuksen keskeiset reunaehdot
+### 2.4		Boundary conditions
 
+- All the code files is written in english
 Mainitaan tärkeät reunaehdot. Ne ovat usein asiakkaalta vaatimuksia.  Niitä voivat olla esimerkiksi toteutuslaitteisto, ohjelmisto, lait tai ase-tukset, vasteajat, kriittisyys, oikeellisuus, turvallisuus ja ohjelmointikie-li.
 Tässä voidaan mainita myös ohje dokumentin sekä koodin komment-tien, muuttujien ja funktioiden yms. kielisyydestä.
 
