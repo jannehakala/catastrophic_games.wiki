@@ -30,14 +30,10 @@ languages has been used.
 
 **Chapter 8:**
 
-Kohdassa kuvataan dokumentin rakenne, sisältö ja organisointi; mitä missäkin luvussa käsitellään. Tämä on tärkeää varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
-Mikäli ensimmäinen luku on kokonaisuudessaan samalla sivulla kuin tämä kohta (1.5 yleiskatsaus) tai se on kovin lyhyt, ei sitä tarvitse tässä kohdassa mainita, vaan voidaan aloittaa luvun 2 asioista.
-Kunkin luvun sisältöä kuvataan enemmän kuin mitä pelkkä sisällysluet-telon selaaminen kertoo.
-Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät järjestelmän pääosien luokkakaaviot.
 
 ## 2.		Software's outline
 
-User's environment in this software is based on login and registration screens and then main screen. User can do some exercises and finally an exam to test their knowledge on current subject. User can check some old exercises and system will draw some graphical diagram about how the user managed on those exercises.
+User's environment in this software is based on login and registration screens and then main screen. User can do some exercises and finally an exam to test their knowledge on the current subject. User can check some old exercises and system will draw some graphical diagram about how the user managed on those exercises.
 
 ### 2.1		Software area description
 
