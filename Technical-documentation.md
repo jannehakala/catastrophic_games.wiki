@@ -49,7 +49,11 @@ Software has been tested on Windows 10 -system with Google Chrome -browser (Vers
 
 ### 2.4		Boundary conditions
 
-- All the code files is written in english
+- All the code files are written in english
+
+- Function and variable names have to be descriptive
+
+
 Mainitaan tärkeät reunaehdot. Ne ovat usein asiakkaalta vaatimuksia.  Niitä voivat olla esimerkiksi toteutuslaitteisto, ohjelmisto, lait tai ase-tukset, vasteajat, kriittisyys, oikeellisuus, turvallisuus ja ohjelmointikie-li.
 Tässä voidaan mainita myös ohje dokumentin sekä koodin komment-tien, muuttujien ja funktioiden yms. kielisyydestä.
 
