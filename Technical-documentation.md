@@ -13,7 +13,8 @@ This Scarabeus -product is pointed towards Health care students who need some te
 
 ### 1.3 	Overview to document
 
-Chapter 2: Describes how the software works, how it has been tested, what is the basic user's environment and what
+**Chapter 2:** 
+Describes how the software works, how it has been tested, what is the basic user's environment and what
 languages has been used. 
 
 Kohdassa kuvataan dokumentin rakenne, sisältö ja organisointi; mitä missäkin luvussa käsitellään. Tämä on tärkeää varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
