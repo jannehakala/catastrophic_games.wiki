@@ -2,7 +2,7 @@
 
 | Sprint | Time | Tasks |
 |:----:|:----:|:----:|
-| 0 | 0h 52min | Creating team name and repository building focus chain |
+| 0 | 0h 52min | |
 | 1 |  | |
 | 2 |  h | |
 | 3 |  h | |
@@ -17,7 +17,7 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | h | Estimated workin time h |
+| Total hours | 46h 50min | Estimated workin time h |
 
 ## Samuli Rasmus
 
@@ -37,7 +37,7 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | h | Estimated workin time h |
+| Total hours | 49h 5min | Estimated workin time h |
 
 ## Teemu Tuomela
 
@@ -57,7 +57,7 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | h | Estimated workin time h |
+| Total hours | 42h 12min | Estimated workin time h |
 
 ## Vesa Kivistö
 
@@ -77,4 +77,4 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | h | Estimated workin time h |
+| Total hours | 39h 20min | Estimated workin time h |
