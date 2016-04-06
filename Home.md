@@ -12,15 +12,15 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Schedule](schedule) | | | | 
 | [Project review](project-review) | | | | 
 | [Time management](time-management) | | | | 
-| [Team introduction](team-introduction) | 
+| [Team introduction](team-introduction) | | |
 | [Schedule & resources](schedule-&-resources) | | | | 
 | [Project plan](project-plan) | Teemu | Done | | 
 | [Communication plan](communication-plan)| Samuli | Done | | 
 | [Risk management plan](risk-management-plan) | Vesa | Done | | 
 | [Requirements specification](requirements-specification) | Janne | Done | | 
 | [Project contract](project-contract) | All | Done | | 
-| [Technical documentation](technical-documentation) | | | | 
-| [User manual & documentation](user-manual-&-documentation) | | | | 
+| [Technical documentation](technical-documentation) | Janne | In progress | | 
+| [User manual & documentation](user-manual-&-documentation) | All | In progress | | 
 | [Checklist](checklist) | | | | 
 
 
