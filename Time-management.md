@@ -2,7 +2,7 @@
 
 | Sprint | Time | Tasks |
 |:----:|:----:|:----:|
-| 0 | 0h 52min | Creating team name and repository |
+| 0 | 0h 52min | Creating team name and repository building focus chain |
 | 1 |  | |
 | 2 |  h | |
 | 3 |  h | |
