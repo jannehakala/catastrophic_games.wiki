@@ -12,7 +12,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Schedule](schedule) | | | | 
 | [Project review](project-review) | | | | 
 | [Time management](time-management) | | | | 
-| [Team introduction](team-introduction) | | | | 
+| [Team introduction](team-introduction) | 
 | [Schedule & resources](schedule-&-resources) | | | | 
 | [Project plan](project-plan) | Teemu | Done | | 
 | [Communication plan](communication-plan)| Samuli | Done | | 
