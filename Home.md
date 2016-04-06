@@ -20,7 +20,7 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Requirements specification](requirements-specification) | Janne | | | 
 | [Project contract](project-contract) | All | | | 
 | [Technical documentation](technical-documentation) | | | | 
-| [Manual & documentation](manual-&-documentation) | | | | 
+| [User manual& documentation](user-manual-&-documentation) | | | | 
 | [Checklist](checklist) | | | | 
 
 
