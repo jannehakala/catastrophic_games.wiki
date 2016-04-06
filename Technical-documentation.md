@@ -172,8 +172,6 @@ Esimerkiksi pystyykö ohjelma toipumaan automaattisesti sähkökatkois-ta tai k�
 
 MySQL relation database was firstly thinked as software's own database but restriction with JAMK network was in way.
 
-Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunni-telman loppuun.
-
 ## 7.	About future
 
 Kerätään matkan varrella mieleen tulleita hyödyllisiä ajatuksia, joita ei tämän projektin puitteissa kuitenkaan suunnitella tarkemmin tai toteu-teta; esimerkiksi ajan puutteen, rahan puutteen, resurssien puutteen tai taitojen ja osaamisen takia.
