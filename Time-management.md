@@ -2,8 +2,8 @@
 
 | Sprint | Time | Tasks |
 |:----:|:----:|:----:|
-| 0 | 0h 52min | |
-| 1 |  | |
+| 0 | h | |
+| 1 | h  | |
 | 2 |  h | |
 | 3 |  h | |
 | 4 |  h | |
@@ -17,12 +17,13 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | 47h | Estimated workin time h |
+| Total hours | 47h | |
 
 ## Samuli Rasmus
 
 | Sprint | Time | Tasks |
 |:----:|:----:|:----:|
+| 0 | h | |
 | 1 |   |  |
 | 2 |  h | |
 | 3 |  h | |
@@ -37,11 +38,12 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | 49h  | Estimated workin time h |
+| Total hours | 49h  | |
 
 ## Teemu Tuomela
 
 | Sprint | Time | Tasks |
+| 0 | h | |
 |:----:|:----:|:----:|
 | 1 |  h | |
 | 2 |  h | |
@@ -57,12 +59,13 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | 42h | Estimated workin time h |
+| Total hours | 42h | |
 
 ## Vesa Kivistö
 
 | Sprint | Time | Tasks |
 |:----:|:----:|:----:|
+| 0 | h | |
 | 1 |  h | |
 | 2 |  h | |
 | 3 |  h | |
@@ -77,4 +80,4 @@
 | 13 |  h | |
 | 14 |  h | |
 | 15 |  h | |
-| Total hours | 39h | Estimated workin time h |
+| Total hours | 39h | |
