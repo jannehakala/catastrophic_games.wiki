@@ -43,8 +43,8 @@
 ## Teemu Tuomela
 
 | Sprint | Time | Tasks |
-| 0 | h | |
 |:----:|:----:|:----:|
+| 0 |  h | |
 | 1 |  h | |
 | 2 |  h | |
 | 3 |  h | |
