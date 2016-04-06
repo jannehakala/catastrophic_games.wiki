@@ -2,7 +2,8 @@
 
 | Sprint | Time | Tasks |
 |:----:|:----:|:----:|
-| 1 |  h | |
+| 0 | 0h 52min | Creating team name and repository |
+| 1 |  | |
 | 2 |  h | |
 | 3 |  h | |
 | 4 |  h | |
@@ -22,7 +23,7 @@
 
 | Sprint | Time | Tasks |
 |:----:|:----:|:----:|
-| 1 |  0h 52min | Creating team name and repository |
+| 1 |   |  |
 | 2 |  h | |
 | 3 |  h | |
 | 4 |  h | |
