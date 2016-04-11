@@ -139,18 +139,6 @@ translateSubstance
 * Postcondition: -
 * Errors: No errors should be given. The defined translation array consists only of substance names that can be fetched from the database.
 
-### 4.1.4	 	Moduulin toteutus
-
-Tarvittaessa voidaan antaa ohjeita toteutusta varten, esimerkiksi:
-  * Ajatuksia moduulin sisäisten tietorakenteiden toteutuksesta.
-  * Ajatuksia käytettävistä algoritmeista. 
-  * Tiedossa olevat mahdollisesti uudelleenkäytettävät komponen-tit.
-  * Mikäli moduuli on monimutkainen, voidaan käyttää pseudokoodia, ak-tiviteettikaavioita yms. Tarvittaessa voidaan tehdä erillinen moduuli-suunnitteludokumentti.
-
-### 4.1.5	 	Virhekäsittely
-
-Kuvataan virheiden ja poikkeusten käsittely moduulitasolla.
-
 ## 5.		External components
 
 ### 5.1 Bootstrap framework
