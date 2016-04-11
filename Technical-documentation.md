@@ -125,6 +125,7 @@ Description: Generates all the questions in the software using defined templates
 * Postcondition: Executes the printQuestion function.
 * Errors: Unless the database is empty or doesn't exist, no error should be given when executing this function.
 
+
 * Function: printQuestion
 * Parameters and return: Uses generated question. Prints the question and an answer form to the user.
 * Functionality: Prints the question using the chosen template and data fetched from database. Iterates through answer choices and generates a radio button for each. Does this for each question.
@@ -132,20 +133,13 @@ Description: Generates all the questions in the software using defined templates
 * Postcondition: -
 * Errors: Unless the database is empty or doesn't exist, no error should be given when executing this function.
 
+
 * Function: translateSubstance
 * Parameters and return: Uses a given substance string as a parameter. Returns substance translated to English.
 * Functionality: Defines an array consisting of Finnish substance names (key) and English substance names (value). Uses given parameter as an array key and returns the value found.
 * Precondition: The user must have started doing any of the exercises available in the software.
 * Postcondition: -
 * Errors: No errors should be given. The defined translation array consists only of substance names that can be fetched from the database.
-
-Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
-  * Funktion nimi
-  * Funktion parametrit ja paluuarvo
-  * Toiminta: mitä funktio tekee
-  * Esiehdot: kuvataan, mikä ohjelman tilan pitää olla ennen funk-tion kutsua.
-  * Jälkiehdot: kuvataan, mikä ohjelman tila on funktion kutsun jäl-keen (mm. sivuvaikutukset).
-  * Virhetilanteet: poikkeukset ja muut virhetilanteet, toiminta kun esiehdot eivät kutsuttaessa pidä paikkaansa
 
 ### 4.1.4	 	Moduulin toteutus
 
