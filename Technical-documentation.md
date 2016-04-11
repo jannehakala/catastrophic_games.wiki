@@ -98,18 +98,12 @@ Tietokantaratkaisusta ja tiedostoista kuvataan:
   * varmistusnäkökohdat
   * suojausnäkökohdat.
 	
-### 3.4	Virhe- ja poikkeusmenettelyt
+### 3.4	Error and exception procedures
 
-Virhe- ja poikkeusmenettelyt yleisellä (arkkitehtuuri) tasolla. Luvussa 4 kuvataan tarkemmin moduulitasolla. 
-Virheilmoitusten tekstit tulee kiinnittää viimeistään suunnittelussa (oli-si parempi miettiä ne jo määrittelyvaiheessa). Virheenkäsittelystä ote-taan huomioon seuraavanlaisia asioita:
-  * yleiset virhekäsittelysäännöt
-  * yleiset moduulit virheiden käsittelemiseksi
-  * virheilmoitusten tunnistaminen
-  * virheilmoitusten tallettaminen (muistiin, levylle)
-  * virheilmoitusten ryhmittely (vakavuus, käyttäjän vai jär-jestelmän)
-  * virheilmoitustekstit.
-Toiminta epänormaaleissa tilanteissa kuuluu määrittelydokumenttiin, mutta viimeistään suunnittelussa on asiaan otettava kantaa. Esimerkiksi miten järjestelmä käyttäytyy virtakatkoksissa: "nouseeko itse pystyyn" vai "jääkö jumiin".
-. 
+Errors encountered during registration and log in are handled by showing the user and error message. These errors are caused by faulty username, password or email during registration or faulty username and password combination when logging in, and for each error a descriptive error message is given to the user.
+
+For other parts of the product, error and exception procedures are relatively simple. For example, if the user tries to go to a page that he/she isn't allowed to: eg. an user not logged in trying to access statistics will be redirected to the log in screen instead.
+ 
 ## 4.		MODUULI /LUOKKA/PROSESSI-KUVAUKSET
 
 Tämän luvun lukurakenne suunnitellaan ohjelman arkkitehtuurin mukaiseksi: Jos yksitasoinen jaottelu riittää, käytetään tässä esitettyä tapaa (4.1 Moduuli X, 4.2 Moduuli Y…). Jos ohjelma jakaantuu esi-merkiksi pakkauksiin, joiden sisällä on useita luokkia, kannattaa kulle-kin pakkaukselle tehdä oma kohtansa, jonka alakohdissa kukin luokka kuvataan. Pakkauksen kaikille luokille yhteiset asiat kuvataan luvun alussa, ja jos pakkauksella on rajapinta, myös se kuvataan tässä. Laa-joissa hankkeissa kunkin pakkauksen tai osajärjestelmän sisäisestä ra-kenteesta kirjoitetaan erillinen suunnitteludokumentti.
