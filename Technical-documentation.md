@@ -109,18 +109,35 @@ For other parts of the product, error and exception procedures are relatively si
 Tämän luvun lukurakenne suunnitellaan ohjelman arkkitehtuurin mukaiseksi: Jos yksitasoinen jaottelu riittää, käytetään tässä esitettyä tapaa (4.1 Moduuli X, 4.2 Moduuli Y…). Jos ohjelma jakaantuu esi-merkiksi pakkauksiin, joiden sisällä on useita luokkia, kannattaa kulle-kin pakkaukselle tehdä oma kohtansa, jonka alakohdissa kukin luokka kuvataan. Pakkauksen kaikille luokille yhteiset asiat kuvataan luvun alussa, ja jos pakkauksella on rajapinta, myös se kuvataan tässä. Laa-joissa hankkeissa kunkin pakkauksen tai osajärjestelmän sisäisestä ra-kenteesta kirjoitetaan erillinen suunnitteludokumentti.
 Jokaisesta moduulista kuvataan sen tehtävä, liittymät muihin osiin, ra-japinta sekä toteutusnäkökohdat. Tekniset yksityiskohdat täytyy selit-tää niin tarkasti, että kuvauksen perusteella pystytään suorittamaan moduulin testaus mustalaatikkotestauksena.
 
-### 4.1		Moduuli X (kustakin moduulista oma alakohtansa 4.i)
+### 4.1 Question class
 
-### 4.1.1		Yleiskuvaus 
-Moduulin nimi:
-Moduulin tyyppi: (luokka, funktio, prosessi, pakkaus, alijärjestelmä, kirjasto)
-Yleiskuvaus: Lyhyt kuvaus moduulista – miksi se on olemassa, mitä se tekee.
-Asiakkaat: mitkä/minkä tyyppiset osat järjestelmästä tarvitsevat tämän osan palveluita (yleiskäyttöisen komponentin tapauksessa tämä kohta puuttuu).
-Riippuvuudet ja liittymät muihin moduuleihin: Kuvataan lyhyesti, mi-ten moduuli käyttää hyväkseen muita moduuleita ja palveluita ympä-ristössään (voi usein yhdistää yleiskuvaukseen).
-### 4.1.2		Rajapinta yleisesti
-Kuvataan yleisesti moduulin tarjoamat palvelut ja rajapintafunktioiden yhteiset ominaisuudet (esimerkiksi virhetilanteiden käsittely). Joissain tapauksissa kannattaa antaa esimerkkejä moduulin käytöstä kuvaamalla asiakkaan ja moduulin välinen kommunikointi esimerkiksi tapahtuma-sekvenssikaaviona. Tässä mainitaan myös rajapinnasta mahdollisesti ulos näkyvät vakiot yms. määrittelyt, mahdolliset kapasiteettirajoituk-set ja niiden muuttaminen, moduulin tallettamat tilatiedot jne.
+### 4.1.1 Overview
+Module name: Question class
+Module type: Class
+Description: Generates all the questions in the software using defined templates and data fetched from database. Has seven different question types, and one exam, which consists of questions from all question types.
 
-### 4.1.3	 	Rajapintafunktiot
+### 4.1.2 Functions
+
+Function: makeQuestion
+Parameters and return: Uses database connection. Executes the printQuestion function.
+Functionality: Depending on the question type either fetches data from database and assigns fetched data to variables or generates random, but sensible, variables and calculates the correct answer. Variable generating is used with drug calculations and unit conversions, while data fetching is used with drug identification. Data is assigned to variables defined in a randomly chosen template.
+Precondition: The user must have started doing any of the exercises available in the software.
+Postcondition: Executes the printQuestion function.
+Errors: Unless the database is empty or doesn't exist, no error should be given when executing this function.
+
+Function: printQuestion
+Parameters and return: Uses generated question. Prints the question and an answer form to the user.
+Functionality: Prints the question using the chosen template and data fetched from database. Iterates through answer choices and generates a radio button for each. Does this for each question.
+Precondition: The user must have started doing any of the exercises available in the software.
+Postcondition: -
+Errors: Unless the database is empty or doesn't exist, no error should be given when executing this function.
+
+Function: translateSubstance
+Parameters and return: Uses a given substance string as a parameter. Returns substance translated to English.
+Functionality: Defines an array consisting of Finnish substance names (key) and English substance names (value). Uses given parameter as an array key and returns the value found.
+Precondition: The user must have started doing any of the exercises available in the software.
+Postcondition: -
+Errors: No errors should be given. The defined translation array consists only of substance names that can be fetched from the database.
 
 Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
   * Funktion nimi
