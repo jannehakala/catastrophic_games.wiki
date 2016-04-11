@@ -118,23 +118,21 @@ Description: Generates all the questions in the software using defined templates
 
 ### 4.1.2 Functions
 
-* Function: makeQuestion
+makeQuestion
 * Parameters and return: Uses database connection. Executes the printQuestion function.
 * Functionality: Depending on the question type either fetches data from database and assigns fetched data to variables or generates random, but sensible, variables and calculates the correct answer. Variable generating is used with drug calculations and unit conversions, while data fetching is used with drug identification. Data is assigned to variables defined in a randomly chosen template.
 * Precondition: The user must have started doing any of the exercises available in the software.
 * Postcondition: Executes the printQuestion function.
 * Errors: Unless the database is empty or doesn't exist, no error should be given when executing this function.
 
-
-* Function: printQuestion
+printQuestion
 * Parameters and return: Uses generated question. Prints the question and an answer form to the user.
 * Functionality: Prints the question using the chosen template and data fetched from database. Iterates through answer choices and generates a radio button for each. Does this for each question.
 * Precondition: The user must have started doing any of the exercises available in the software.
 * Postcondition: -
 * Errors: Unless the database is empty or doesn't exist, no error should be given when executing this function.
 
-
-* Function: translateSubstance
+translateSubstance
 * Parameters and return: Uses a given substance string as a parameter. Returns substance translated to English.
 * Functionality: Defines an array consisting of Finnish substance names (key) and English substance names (value). Uses given parameter as an array key and returns the value found.
 * Precondition: The user must have started doing any of the exercises available in the software.
