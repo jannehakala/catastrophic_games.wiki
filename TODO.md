@@ -1,8 +1,8 @@
--Help ja johdanto etusivulle
+- Help ja johdanto etusivulle
 - statsi linkit ja dropdown logout
--korjaukset kahteen lääkelaksuun (mikrohomma ja prosenttihomma)
--fonttikokoa tehtäviin
--interaktiivinen vastaus
--textarea lääkelaskuihin
--mobiililla se ettei voi muuttaa kokoa
--loginiin virheilmotukset
+- korjaukset kahteen lääkelaksuun (mikrohomma ja prosenttihomma)
+- fonttikokoa tehtäviin
+- interaktiivinen vastaus
+- textarea lääkelaskuihin
+- mobiililla se ettei voi muuttaa kokoa
+- loginiin virheilmotukset
