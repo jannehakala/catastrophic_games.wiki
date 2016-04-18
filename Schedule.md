@@ -15,6 +15,6 @@
   * 7.3.2016 Actual work starts 
   * 15.3 Send invitation to management group meeting
   * 23.3.2016 Management group meeting
-  * 6.4.2016 Project testing with client
+  * 13.4.2016 Project testing with client
   * 18.4.2016 Project release
  
