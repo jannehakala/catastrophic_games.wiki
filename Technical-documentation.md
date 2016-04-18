@@ -85,26 +85,30 @@ Used Database and Server to run this software can be changed on modification. Ou
 
 ![Database](http://student.labranet.jamk.fi/~H9577/Apu/lopullinentaulu.PNG)
 
-Tässä kohdassa kuvataan tiedostot ja tietokannat, mm. jako tiedostoi-hin ja/tai tietokantoihin, tiedostojen ja tietokantojen väliset liittymät, tiedostojen ja tietokantojen organisointi, käytettävät tietokantaohjel-mistot (jos on), suojaukset, toipuminen, varmistukset, huolto, ylläpito. 
-Tiedostoista ja tietokannoista esitetään rakenne (esim. taulut eli relaa-tiokuvaukset, mikäli toteutus tehdään relaatiotietokannalla). Suunnitte-ludokumentissa määrittelydokumentin tietosisältökuvaukset muunne-taan fyysisen tietokannan kuvauksiksi. Esimerkiksi relaatio¬tieto¬kantaa käytettäessä määrittelydokumentin tietosisältökuvauksessa mahdolli-sesti olevat periytymissuhteet ja monta-moneen –yhteydet puretaan. Lisäksi määritellään navigointia varten tarvittavat indeksit. Kuvauksen perusteella pitäisi pystyä kirjoittamaan tietokantaa luotaessa tarvittavat SQL-kielen create table- ja create index -lauseet. 
-Tietokantaratkaisusta ja tiedostoista kuvataan:
-  * ratkaisun yleiskuva, tietokannat, tiedostot ja niiden väliset liittymät
-  * tietokantaa käyttävät muut ohjelmistot tai järjestelmät
-  * tietokannan tukiohjelmisto (esim. varmistukset, toipuminen, testaus)
-  * tietokannoista ja tiedostoista
-  * tietokannan rakenne (luokkakaavio selityksineen)
-  * tiedoston tietueiden kenttien ja tietokannan taulujen sarakkeiden kuvaukset:
-  * kentän nimi tai tunniste
-  * kentän merkitys
-  * kentän pituus ja muoto
-  * sallitut arvot tyyppi
-  * käsittely- tai laskentasäännöt
-  * suhteet muihin tietoihin
-  * päivityskriteerit ja -tavat
-  * tilavaatimukset
-  * ylläpitonäkökohdat
-  * varmistusnäkökohdat
-  * suojausnäkökohdat.
+This database includes 3 tables. users, exercises and exercise_id. In these tables there are variables and every variable is marked with mark. explanation for the marks:
+* yellow exclamation mark means that variable is primary key and it increment automatically. That mark cannot be null. 
+* blue square means that mark cannot be null
+* red exclamation mark means that variable is foreign key.
+
+**In users table there is variables: **
+
+* id which is users id. Every user have their own individual id. id's form is int. id cannot be null.
+* name which is users username. name's form is VARCHAR(45) which means it's 45 letter long. name cannot be null.
+* password which is users password. password's form is VARCHAR(255) which means it's 255 letter long it's so long because crypt will grow password's length a lot. password cannot be null.
+
+**in exercise_id table there is variables:**
+
+* user_id which is foreign key from users table. user_id's form is INT.
+* exercise_id which is foreign key from exercise table. exercise_id's form is INT.
+* points which is points that you got from exercise. point's form is INT and it cannot be null.
+* solve_date which is date when you did the exercise. solve_date's form is DATE and it cannot be NULL.
+
+**in exercise table there is variables:**
+
+* id which is primary key and cannot be null. it will also increment automatically. id is exercises id and every exercise have their individual id. id's form is INT.
+* info which is info about the exercise. It's form is VARCHAR(45) and it cannot be NULL.
+
+
 	
 ### 3.4	Error and exception procedures
 
