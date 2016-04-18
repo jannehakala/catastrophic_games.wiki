@@ -159,7 +159,7 @@ MySQL relation database was firstly thinked as software's own database but restr
 ## 7.	About the future
 
 
-**Future plans would be that the database would run on separated server with MySQL.**
-**Make UI more professional**
-**Market product to different clients**
+- Future plans would be that the database would run on separated server with MySQL.
+- Make UI more professional
+- Market product to different clients
  
