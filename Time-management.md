@@ -16,7 +16,9 @@
 ## Vesa Kivistö
 | Total  hours | 
 |:----:|
-| 39h | 
+| 39h |
+
+##Group  
 | Group total hours | 
 |:----:|
 | 200 h |
