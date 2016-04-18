@@ -1,5 +1,3 @@
-Manual
-
 
 ## Mockup
 https://www.fluidui.com/editor/live/preview/p_1pqNTUq62W9h3V2dAdNopOvsKvT0GFTW.1454328705341
@@ -31,9 +29,9 @@ https://www.fluidui.com/editor/live/preview/p_1pqNTUq62W9h3V2dAdNopOvsKvT0GFTW.1
 
 •	After starting exercise: there will be 10 multiple choice questions and then results 
 
-## Usermanual
+## User manual
 
-### how i start to use it and what i can do with it?
+### How i start to use it and what i can do with it?
 
 **Sign up**: 
 
