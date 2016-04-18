@@ -19,8 +19,8 @@ This wiki contains project environment of the System Project -course in JAMK Uni
 | [Risk management plan](risk-management-plan) | Vesa | Done | | 
 | [Requirements specification](requirements-specification) | Janne | Done | | 
 | [Project contract](project-contract) | All | Done | | 
-| [Technical documentation](technical-documentation) | Janne | In progress | | 
-| [User manual & documentation](user-manual-&-documentation) | All | In progress | | 
+| [Technical documentation](technical-documentation) | Janne | Done | | 
+| [User manual & documentation](user-manual-&-documentation) | Samuli | Done | | 
 | [Checklist](checklist) | | | | 
 
 
