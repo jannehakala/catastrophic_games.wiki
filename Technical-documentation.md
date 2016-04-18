@@ -112,10 +112,9 @@ Errors encountered during registration and log in are handled by showing the use
 
 For other parts of the product, error and exception procedures are relatively simple. For example, if the user tries to go to a page that he/she isn't allowed to: eg. an user not logged in trying to access statistics will be redirected to the log in screen instead.
  
-## 4.		MODUULI /LUOKKA/PROSESSI-KUVAUKSET
+## 4.		Classes and functions
 
-Tämän luvun lukurakenne suunnitellaan ohjelman arkkitehtuurin mukaiseksi: Jos yksitasoinen jaottelu riittää, käytetään tässä esitettyä tapaa (4.1 Moduuli X, 4.2 Moduuli Y…). Jos ohjelma jakaantuu esi-merkiksi pakkauksiin, joiden sisällä on useita luokkia, kannattaa kulle-kin pakkaukselle tehdä oma kohtansa, jonka alakohdissa kukin luokka kuvataan. Pakkauksen kaikille luokille yhteiset asiat kuvataan luvun alussa, ja jos pakkauksella on rajapinta, myös se kuvataan tässä. Laa-joissa hankkeissa kunkin pakkauksen tai osajärjestelmän sisäisestä ra-kenteesta kirjoitetaan erillinen suunnitteludokumentti.
-Jokaisesta moduulista kuvataan sen tehtävä, liittymät muihin osiin, ra-japinta sekä toteutusnäkökohdat. Tekniset yksityiskohdat täytyy selit-tää niin tarkasti, että kuvauksen perusteella pystytään suorittamaan moduulin testaus mustalaatikkotestauksena.
+This chapter describes used classes and functions.
 
 ### 4.1 Question class
 
