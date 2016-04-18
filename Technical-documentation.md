@@ -20,15 +20,23 @@ languages has been used.
 
 **Chapter 3:**
 
+Describes how program's architecture has been built. Includes a model from the database structure and some error handling.
+
 **Chapter 4:**
+
+Describes used Question -class and its functions.
 
 **Chapter 5:**
 
+Describes used external components.
+
 **Chapter 6:**
+
+Describes abandoned decisions.
 
 **Chapter 7:**
 
-**Chapter 8:**
+Describes what the future looks like.
 
 
 ## 2.		Software's outline
