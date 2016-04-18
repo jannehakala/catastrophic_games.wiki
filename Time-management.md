@@ -1,22 +1,22 @@
 ## Janne Hakala
-|  | Hours | 
-|:----:|:----:|
-| Total hours | 47h | 
+| Total  hours | 
+|:----:|
+| 47h | 
 
 ## Samuli Rasmus
-|  | Hours | 
-|:----:|:----:|
-| Total hours | 49h  | 
+| Total  hours | 
+|:----:|
+| 49h | 
 
 ## Teemu Tuomela
-|  | Hours | 
-|:----:|:----:|
-| Total hours | 42h | 
+| Total  hours | 
+|:----:|
+| 42h | 
 
 ## Vesa Kivistö
-|  | Hours | 
-|:----:|:----:|
-| Total hours | 39h | 
-|  | Hours | 
-|:----:|:----:|
-| Group total hours | 200 h |
+| Total  hours | 
+|:----:|
+| 39h | 
+| Group total hours | 
+|:----:|
+| 200 h |
