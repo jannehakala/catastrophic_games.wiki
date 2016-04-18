@@ -1,6 +1,6 @@
 ##User database structure
 
-![User database structure](http://student.labranet.jamk.fi/~H9577/apu/lopullinentaulu.PNG)
+![User database structure](http://student.labranet.jamk.fi/~H9577/Apu/lopullinentaulu.PNG)
 
 ##Medicin database structure
 
