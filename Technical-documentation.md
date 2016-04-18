@@ -5,7 +5,7 @@
 
 Point of this document is to give a new user / coder right aspects about the software and how it is planned and built.
 Therefore new coder will easily get inside the code and modify it. 
-Document is pointed to contractor's coders.
+Document is pointed to client's coders.
 
 ### 1.2		Product and environment
 This Scarabeus -product is pointed towards Health care students who need some testing about their knowledge on common drug agents and drug identification and also drug calculation. Software can be used on Windows, Linux and OS X with newest version of the browser (In example: Google Chrome/Mozilla Firefox). Mobile support is also available.
