@@ -90,7 +90,7 @@ This database includes 3 tables. users, exercises and exercise_id. In these tabl
 * blue square means that mark cannot be null
 * red exclamation mark means that variable is foreign key.
 
-**In users table there is variables: **
+**In users table there is variables:**
 
 * id which is users id. Every user have their own individual id. id's form is int. id cannot be null.
 * name which is users username. name's form is VARCHAR(45) which means it's 45 letter long. name cannot be null.
